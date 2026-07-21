@@ -1,0 +1,3001 @@
+CustomerID,Age,Gender,SubscriptionType,MonthlyCharges,TenureMonths,SupportTickets,PaymentMethod,SatisfactionScore,UsageHoursPerWeek,Churn
+1001,36,Female,Standard,1855.34,22,10,Debit Card,5,21.0,Yes
+1002,40,Female,Standard,760.15,8,6,Credit Card,5,4.3,No
+1003,28,Female,Premium,576.3,58,1,UPI,4,19.3,No
+1004,28,Female,Standard,1727.27,49,10,Credit Card,5,37.4,Yes
+1005,41,Female,Standard,1830.83,42,0,Debit Card,2,29.1,Yes
+1006,53,Male,Standard,1174.87,27,1,Net Banking,3,4.0,No
+1007,57,Male,Standard,1332.96,39,2,Debit Card,4,9.7,No
+1008,41,Female,Standard,662.45,19,10,UPI,1,27.3,No
+1009,20,Female,Basic,1641.44,25,1,Credit Card,5,35.9,Yes
+1010,39,Male,Standard,1337.82,38,10,UPI,2,2.3,Yes
+1011,19,Female,Premium,1106.32,21,2,Net Banking,2,32.7,No
+1012,41,Female,Standard,308.2,24,9,UPI,3,22.9,No
+1013,61,Female,Basic,1848.68,24,10,Credit Card,2,22.3,Yes
+1014,47,Male,Standard,1307.81,60,10,Net Banking,5,38.4,No
+1015,55,Male,Premium,546.84,60,8,UPI,5,30.2,No
+1016,19,Female,Basic,1291.5,19,3,Credit Card,2,34.2,No
+1017,38,Female,Premium,1419.43,50,8,Credit Card,5,14.8,No
+1018,50,Male,Premium,1146.39,47,10,Debit Card,5,22.6,No
+1019,29,Male,Standard,1492.58,2,2,UPI,1,25.0,Yes
+1020,39,Female,Premium,1246.62,14,0,Net Banking,4,13.5,No
+1021,61,Female,Premium,1905.99,53,10,Debit Card,5,23.2,Yes
+1022,42,Male,Premium,296.65,32,4,UPI,5,10.2,No
+1023,66,Male,Standard,391.24,42,9,UPI,3,6.6,Yes
+1024,44,Male,Basic,512.61,32,9,Net Banking,4,15.6,No
+1025,59,Female,Basic,1442.31,28,1,Debit Card,4,29.8,No
+1026,45,Male,Standard,1362.07,48,3,Debit Card,4,36.7,No
+1027,33,Female,Basic,1805.71,39,1,Net Banking,2,18.9,Yes
+1028,32,Male,Standard,1519.18,40,1,Debit Card,1,26.1,Yes
+1029,64,Male,Premium,1115.04,42,2,Credit Card,1,5.0,No
+1030,68,Male,Premium,1985.3,47,4,Net Banking,3,36.3,Yes
+1031,61,Male,Standard,678.99,40,3,UPI,4,23.2,No
+1032,69,Female,Premium,1699.74,13,1,Net Banking,4,31.4,Yes
+1033,20,Female,Premium,968.22,12,10,Credit Card,5,32.0,No
+1034,54,Male,Standard,1367.72,8,9,Net Banking,2,11.0,Yes
+1035,68,Female,Basic,1509.08,15,1,UPI,2,21.6,Yes
+1036,24,Male,Standard,1340.76,26,5,UPI,3,38.5,No
+1037,38,Male,Standard,452.91,12,6,Net Banking,1,4.5,No
+1038,26,Male,Standard,997.31,43,9,Net Banking,4,27.6,No
+1039,56,Male,Standard,1210.59,51,5,Credit Card,3,38.5,No
+1040,35,Female,Basic,1728.28,46,6,Credit Card,2,12.7,Yes
+1041,21,Male,Standard,998.56,27,0,UPI,2,34.6,No
+1042,42,Male,Premium,1853.75,18,5,Debit Card,2,37.4,Yes
+1043,31,Female,Standard,992.67,45,10,Debit Card,4,30.1,No
+1044,67,Male,Premium,1187.8,36,2,Debit Card,4,10.0,No
+1045,26,Male,Premium,1633.31,49,0,Debit Card,4,14.0,Yes
+1046,43,Male,Premium,1249.52,51,7,UPI,5,2.4,Yes
+1047,19,Female,Premium,1928.39,27,3,Debit Card,1,33.4,Yes
+1048,37,Male,Premium,1388.6,9,9,Debit Card,2,34.1,Yes
+1049,45,Female,Standard,1140.88,55,7,Net Banking,2,25.7,No
+1050,64,Male,Basic,242.47,39,9,Debit Card,5,14.7,No
+1051,24,Male,Standard,944.72,1,10,Net Banking,2,4.0,Yes
+1052,61,Female,Standard,738.65,7,3,UPI,2,30.4,Yes
+1053,25,Male,Basic,1546.59,26,3,Net Banking,4,29.3,Yes
+1054,64,Male,Basic,574.9,7,9,Credit Card,4,36.6,No
+1055,52,Female,Premium,569.4,52,3,Net Banking,1,29.5,No
+1056,31,Female,Premium,541.13,7,5,Debit Card,2,33.3,Yes
+1057,34,Female,Premium,426.11,8,8,Net Banking,3,30.1,No
+1058,53,Female,Standard,759.81,16,4,Net Banking,2,25.6,No
+1059,67,Female,Basic,1794.66,3,9,UPI,2,17.7,Yes
+1060,57,Male,Basic,1594.87,45,7,UPI,1,36.2,Yes
+1061,21,Female,Basic,1523.45,10,7,Debit Card,3,26.4,Yes
+1062,19,Male,Basic,1635.21,50,3,Credit Card,2,16.5,Yes
+1063,23,Male,Basic,684.95,7,10,Credit Card,3,4.3,Yes
+1064,59,Male,Premium,1797.4,21,9,Net Banking,4,12.3,Yes
+1065,21,Female,Standard,447.15,53,8,Credit Card,4,22.2,No
+1066,46,Female,Basic,805.42,37,8,UPI,3,11.7,No
+1067,35,Male,Basic,1256.15,31,4,Debit Card,2,9.6,No
+1068,43,Female,Standard,385.23,23,5,Debit Card,3,21.6,No
+1069,61,Female,Basic,1514.23,57,4,UPI,3,7.6,Yes
+1070,51,Female,Premium,897.04,27,2,Debit Card,4,32.2,No
+1071,27,Female,Standard,1611.93,56,10,Net Banking,3,19.9,Yes
+1072,53,Male,Standard,1087.21,22,7,Debit Card,5,23.4,No
+1073,31,Male,Basic,525.57,39,8,Credit Card,5,6.7,Yes
+1074,48,Female,Basic,1522.57,57,3,Debit Card,4,13.7,Yes
+1075,65,Male,Standard,653.86,27,8,Debit Card,2,17.0,No
+1076,32,Female,Standard,1083.46,54,8,UPI,2,32.5,No
+1077,25,Female,Standard,335.96,49,6,UPI,4,31.0,No
+1078,31,Male,Basic,1312.16,4,7,Credit Card,2,9.7,Yes
+1079,40,Male,Standard,1398.54,24,2,UPI,1,25.0,No
+1080,57,Male,Standard,881.61,23,4,Credit Card,5,10.5,No
+1081,38,Female,Premium,1917.96,48,2,Net Banking,1,39.5,Yes
+1082,33,Male,Basic,1773.5,19,6,Credit Card,1,38.1,Yes
+1083,62,Female,Basic,1474.29,42,5,Debit Card,1,23.0,No
+1084,35,Male,Standard,1484.57,3,10,Credit Card,4,28.3,No
+1085,64,Male,Standard,654.32,27,2,Net Banking,1,32.3,No
+1086,41,Female,Standard,1382.27,3,8,Debit Card,3,29.1,No
+1087,43,Female,Standard,556.77,28,0,Credit Card,2,28.3,No
+1088,42,Female,Standard,459.21,17,9,UPI,4,38.4,No
+1089,62,Female,Premium,1999.04,31,2,UPI,3,24.3,Yes
+1090,58,Female,Standard,1320.28,10,10,UPI,3,25.8,No
+1091,46,Female,Premium,975.78,49,9,Credit Card,5,34.1,No
+1092,32,Female,Standard,718.7,22,10,Credit Card,5,27.1,No
+1093,62,Female,Premium,1287.06,30,6,Net Banking,3,29.6,No
+1094,18,Male,Premium,289.27,49,2,Debit Card,5,10.1,No
+1095,42,Female,Basic,370.43,21,2,Debit Card,2,15.5,No
+1096,24,Female,Premium,259.14,36,1,Debit Card,2,6.7,No
+1097,26,Male,Basic,1098.51,53,8,Debit Card,5,20.7,No
+1098,41,Female,Premium,1281.09,23,10,Credit Card,1,18.8,No
+1099,18,Male,Standard,312.46,38,3,Credit Card,3,39.9,No
+1100,61,Male,Basic,1498.2,12,9,Net Banking,2,24.8,No
+1101,25,Female,Standard,614.71,25,5,Debit Card,5,31.7,No
+1102,41,Male,Premium,1433.36,54,1,Credit Card,5,14.0,No
+1103,28,Female,Basic,1967.41,57,8,Credit Card,2,33.4,Yes
+1104,68,Male,Standard,1443.99,20,6,Credit Card,2,25.0,No
+1105,34,Male,Standard,1789.75,49,9,Credit Card,1,28.2,Yes
+1106,25,Male,Premium,1906.76,49,4,Debit Card,5,12.5,Yes
+1107,52,Female,Standard,1076.15,42,6,Debit Card,5,22.4,No
+1108,52,Female,Basic,1464.18,7,3,Credit Card,4,25.7,No
+1109,50,Male,Basic,1733.54,29,9,UPI,1,24.0,Yes
+1110,22,Male,Standard,841.9,48,6,Net Banking,2,36.7,No
+1111,59,Female,Standard,670.52,29,1,Debit Card,2,36.0,No
+1112,56,Female,Premium,1903.88,13,6,Debit Card,3,38.9,Yes
+1113,58,Male,Basic,1507.35,3,3,UPI,2,27.0,Yes
+1114,45,Male,Standard,595.43,2,3,Debit Card,5,38.9,No
+1115,24,Female,Basic,1008.35,16,0,UPI,2,33.5,No
+1116,26,Female,Basic,1633.61,30,2,UPI,5,11.6,Yes
+1117,25,Female,Standard,1184.71,38,4,Credit Card,5,17.7,No
+1118,29,Female,Standard,1369.91,6,4,Debit Card,1,10.3,Yes
+1119,51,Female,Standard,1556.78,45,1,Net Banking,2,1.2,Yes
+1120,50,Male,Premium,1319.62,7,3,UPI,1,8.3,Yes
+1121,65,Female,Standard,1172.14,5,0,Net Banking,5,1.2,No
+1122,40,Male,Premium,1549.31,56,8,Credit Card,2,29.1,Yes
+1123,41,Female,Premium,1509.61,7,0,Debit Card,2,17.6,Yes
+1124,54,Male,Standard,1333.77,34,5,Credit Card,1,13.2,No
+1125,52,Female,Premium,847.62,32,6,Credit Card,1,30.7,No
+1126,61,Female,Standard,930.46,49,2,Net Banking,5,33.5,No
+1127,57,Male,Basic,1946.79,13,0,Net Banking,5,39.0,Yes
+1128,39,Male,Standard,402.29,30,6,UPI,2,26.0,No
+1129,44,Female,Basic,683.31,25,2,Debit Card,2,19.0,No
+1130,52,Female,Standard,1086.32,21,9,Credit Card,4,12.9,No
+1131,18,Female,Standard,1706.11,60,5,UPI,4,9.7,Yes
+1132,52,Female,Basic,494.62,59,5,UPI,3,9.3,No
+1133,54,Female,Basic,698.52,21,3,Credit Card,5,17.0,No
+1134,64,Male,Premium,318.44,28,10,Credit Card,3,39.7,No
+1135,31,Male,Standard,1470.77,48,5,UPI,3,1.0,No
+1136,20,Female,Basic,628.78,58,10,Credit Card,1,8.7,Yes
+1137,18,Male,Standard,899.61,20,9,Credit Card,1,8.3,Yes
+1138,22,Male,Standard,998.66,34,3,Net Banking,4,29.0,No
+1139,43,Male,Standard,1804.37,5,7,Debit Card,3,14.7,Yes
+1140,31,Female,Premium,940.39,18,8,UPI,4,18.8,No
+1141,56,Male,Standard,461.41,60,1,Credit Card,5,6.8,No
+1142,44,Female,Basic,1143.77,39,6,UPI,2,16.8,No
+1143,26,Male,Premium,1933.32,43,8,Debit Card,1,5.0,Yes
+1144,32,Female,Premium,1293.83,57,8,UPI,5,21.8,No
+1145,32,Male,Basic,1970.1,57,4,UPI,5,4.8,Yes
+1146,43,Female,Basic,1713.99,11,0,UPI,1,31.8,Yes
+1147,59,Female,Basic,264.74,54,5,Net Banking,1,23.1,No
+1148,30,Male,Standard,1385.12,17,7,Debit Card,3,29.2,No
+1149,68,Female,Standard,716.18,48,0,Debit Card,4,17.3,No
+1150,49,Female,Standard,1207.31,45,1,UPI,5,15.9,No
+1151,56,Female,Premium,702.82,22,0,UPI,3,4.8,No
+1152,66,Female,Premium,827.97,37,4,Debit Card,3,21.4,No
+1153,69,Female,Basic,1861.7,20,1,Credit Card,5,21.1,Yes
+1154,49,Female,Basic,571.96,48,9,Net Banking,5,19.3,No
+1155,21,Female,Standard,1773.4,60,9,Debit Card,2,29.9,Yes
+1156,47,Female,Basic,254.82,54,3,UPI,4,33.5,No
+1157,54,Male,Standard,363.58,54,0,Credit Card,5,30.3,No
+1158,40,Male,Premium,1738.42,48,6,Credit Card,1,6.6,Yes
+1159,56,Female,Basic,1335.0,48,7,Credit Card,2,25.3,No
+1160,62,Female,Standard,1545.03,46,4,Net Banking,4,4.1,Yes
+1161,32,Male,Premium,576.95,6,1,Net Banking,1,28.1,Yes
+1162,60,Male,Standard,1166.75,34,7,Debit Card,1,15.9,No
+1163,46,Male,Basic,1526.99,14,0,Debit Card,4,6.2,Yes
+1164,53,Female,Standard,1329.17,48,6,Debit Card,2,34.6,No
+1165,30,Male,Basic,1049.06,23,0,Debit Card,1,24.9,No
+1166,49,Female,Premium,1927.61,20,5,UPI,3,14.8,Yes
+1167,24,Female,Basic,1417.08,13,5,Net Banking,4,2.2,No
+1168,68,Male,Standard,1833.95,47,4,Credit Card,4,22.0,Yes
+1169,39,Female,Standard,1513.59,44,1,UPI,5,37.0,Yes
+1170,45,Female,Premium,1523.83,41,1,Debit Card,2,24.3,Yes
+1171,19,Female,Basic,344.03,32,8,Debit Card,3,38.9,No
+1172,59,Female,Basic,847.04,26,4,UPI,3,6.3,No
+1173,62,Male,Basic,1745.06,50,4,Credit Card,5,23.2,Yes
+1174,23,Male,Basic,618.69,53,6,Net Banking,1,32.1,No
+1175,45,Female,Basic,407.91,14,5,Net Banking,1,21.5,No
+1176,45,Female,Standard,786.99,52,1,Credit Card,3,4.6,No
+1177,61,Male,Basic,596.79,57,10,Net Banking,2,23.7,No
+1178,61,Female,Basic,1865.52,36,0,Debit Card,1,24.9,Yes
+1179,37,Male,Premium,1762.34,8,4,Debit Card,4,29.4,Yes
+1180,47,Female,Basic,1099.43,40,3,Debit Card,5,30.7,No
+1181,28,Female,Basic,310.42,22,2,Debit Card,2,31.1,No
+1182,45,Male,Basic,1486.21,22,1,Credit Card,1,26.9,No
+1183,42,Male,Premium,1322.14,16,9,Net Banking,3,9.4,Yes
+1184,56,Male,Basic,1947.0,27,1,Net Banking,5,16.8,Yes
+1185,50,Male,Premium,1206.12,56,3,UPI,1,31.3,No
+1186,18,Female,Premium,805.51,60,1,Credit Card,3,38.2,No
+1187,44,Male,Basic,1134.24,60,3,Net Banking,1,4.1,No
+1188,69,Female,Premium,1962.67,10,2,Net Banking,5,21.9,Yes
+1189,30,Male,Basic,1453.45,25,8,UPI,4,13.2,No
+1190,58,Male,Basic,1409.56,31,6,Debit Card,4,9.8,No
+1191,20,Female,Premium,633.23,21,10,Net Banking,3,20.7,No
+1192,56,Male,Standard,1538.48,27,2,Debit Card,4,24.6,Yes
+1193,23,Male,Standard,1550.49,17,7,UPI,5,1.4,Yes
+1194,25,Male,Basic,771.12,33,8,Net Banking,3,31.4,No
+1195,44,Male,Standard,1070.68,31,6,Debit Card,1,33.0,No
+1196,26,Female,Premium,730.29,50,5,Credit Card,2,38.7,No
+1197,54,Female,Basic,665.67,42,3,Debit Card,1,8.0,No
+1198,50,Male,Basic,246.61,26,4,Debit Card,5,24.2,No
+1199,68,Male,Basic,713.38,21,7,Debit Card,3,17.6,No
+1200,59,Male,Basic,1197.15,36,2,Debit Card,1,14.1,No
+1201,61,Female,Premium,202.88,1,1,Credit Card,3,23.1,No
+1202,41,Female,Standard,709.79,4,2,UPI,4,31.5,No
+1203,32,Female,Premium,1786.54,4,6,Debit Card,2,1.9,Yes
+1204,49,Female,Basic,1268.57,26,7,Debit Card,5,38.8,No
+1205,49,Male,Standard,1294.15,4,0,Net Banking,1,32.6,Yes
+1206,41,Male,Basic,926.06,49,6,Net Banking,2,30.3,No
+1207,58,Male,Basic,1417.65,9,8,Credit Card,5,30.7,No
+1208,69,Female,Basic,541.88,30,2,Credit Card,5,16.2,No
+1209,66,Male,Basic,1673.74,51,2,Credit Card,4,30.3,Yes
+1210,66,Female,Standard,410.04,45,7,Net Banking,3,16.1,No
+1211,69,Female,Premium,1380.8,4,3,Debit Card,3,36.0,No
+1212,29,Male,Standard,814.07,5,7,Net Banking,2,7.9,Yes
+1213,56,Male,Basic,1545.52,45,4,UPI,4,12.4,Yes
+1214,19,Male,Basic,1189.58,23,2,Credit Card,5,22.5,No
+1215,20,Female,Basic,1014.24,16,3,Credit Card,4,13.4,No
+1216,66,Female,Standard,504.96,22,3,Credit Card,4,17.5,No
+1217,54,Male,Premium,1346.28,37,7,UPI,2,20.2,No
+1218,66,Male,Premium,1954.59,8,5,Debit Card,3,34.4,Yes
+1219,34,Female,Basic,1686.09,48,6,Debit Card,4,21.4,Yes
+1220,66,Male,Standard,308.01,33,8,Debit Card,4,15.1,No
+1221,19,Female,Standard,877.21,55,5,Credit Card,4,10.7,No
+1222,19,Female,Standard,1866.05,60,2,Debit Card,1,16.9,Yes
+1223,45,Male,Standard,1105.48,38,2,Net Banking,4,21.1,No
+1224,40,Male,Standard,1391.8,43,10,Credit Card,4,30.1,No
+1225,54,Male,Standard,1842.68,16,2,UPI,5,5.7,Yes
+1226,49,Male,Basic,1772.83,5,9,UPI,1,9.6,Yes
+1227,50,Female,Premium,1103.28,16,1,Debit Card,4,15.8,No
+1228,18,Female,Basic,987.76,7,0,Credit Card,4,15.1,No
+1229,36,Female,Standard,811.45,51,10,Net Banking,2,16.3,No
+1230,19,Male,Standard,1494.23,1,9,Net Banking,2,31.9,Yes
+1231,61,Female,Standard,716.58,9,0,Credit Card,1,13.6,Yes
+1232,43,Male,Premium,649.8,18,3,Debit Card,5,20.6,No
+1233,49,Male,Premium,841.25,45,2,UPI,1,25.3,No
+1234,23,Male,Premium,518.99,58,4,UPI,1,10.1,No
+1235,49,Male,Standard,1451.22,47,8,Net Banking,2,29.0,No
+1236,21,Male,Standard,1309.23,3,7,Net Banking,2,22.3,Yes
+1237,28,Male,Standard,1069.18,24,8,Net Banking,5,18.4,No
+1238,34,Female,Premium,902.59,28,4,UPI,4,32.6,No
+1239,55,Male,Standard,1836.31,10,7,Net Banking,5,10.5,Yes
+1240,41,Female,Premium,252.42,9,3,UPI,4,35.4,No
+1241,22,Female,Premium,1584.39,13,4,UPI,3,22.9,Yes
+1242,69,Male,Standard,1823.44,48,2,Debit Card,2,24.8,Yes
+1243,51,Male,Basic,1003.44,35,4,Debit Card,3,35.1,No
+1244,23,Male,Basic,1191.24,54,2,Debit Card,3,32.9,No
+1245,39,Female,Premium,1900.03,23,4,Net Banking,2,24.5,Yes
+1246,28,Male,Basic,582.1,47,10,UPI,3,30.4,No
+1247,65,Female,Premium,1136.24,17,4,Net Banking,1,17.9,No
+1248,33,Male,Standard,1054.5,46,5,UPI,4,22.3,No
+1249,50,Male,Standard,665.11,7,8,Debit Card,5,3.4,Yes
+1250,26,Female,Premium,1673.47,52,0,Debit Card,2,4.5,Yes
+1251,23,Female,Standard,1819.28,16,9,Net Banking,1,33.3,Yes
+1252,33,Male,Standard,1607.48,53,5,UPI,5,3.3,Yes
+1253,46,Female,Standard,551.65,40,0,Net Banking,5,7.6,No
+1254,20,Female,Basic,356.15,36,5,Credit Card,5,32.0,No
+1255,37,Female,Premium,1289.8,20,1,Net Banking,3,1.0,No
+1256,53,Female,Basic,302.77,24,7,Debit Card,3,12.0,No
+1257,36,Female,Premium,1411.09,47,10,UPI,3,23.8,No
+1258,43,Male,Premium,1154.76,5,2,UPI,3,24.2,No
+1259,20,Male,Basic,1393.01,45,9,Net Banking,1,31.3,No
+1260,36,Female,Standard,1262.31,6,5,Debit Card,3,20.7,No
+1261,37,Male,Standard,960.86,28,5,Credit Card,2,20.9,No
+1262,49,Male,Basic,561.58,59,3,Net Banking,5,29.3,No
+1263,24,Female,Premium,750.26,5,4,UPI,1,20.4,Yes
+1264,69,Male,Basic,1144.1,49,1,Debit Card,3,24.7,No
+1265,58,Female,Basic,1373.36,39,9,UPI,5,36.0,No
+1266,50,Female,Standard,1603.07,38,9,UPI,1,16.7,Yes
+1267,57,Male,Standard,1580.91,2,7,UPI,5,16.0,Yes
+1268,56,Female,Standard,1950.84,43,9,UPI,1,1.1,Yes
+1269,35,Female,Premium,714.51,39,6,Credit Card,4,24.9,No
+1270,57,Female,Standard,328.0,54,9,Debit Card,1,2.2,Yes
+1271,18,Female,Standard,822.18,21,5,Net Banking,3,20.7,No
+1272,28,Female,Basic,1537.93,40,6,Debit Card,5,32.4,Yes
+1273,45,Male,Basic,988.6,37,0,Debit Card,5,22.4,No
+1274,42,Male,Basic,1672.02,59,4,Debit Card,5,11.5,Yes
+1275,67,Female,Basic,1188.79,18,6,Net Banking,2,31.7,No
+1276,40,Female,Standard,1873.63,54,0,Debit Card,2,11.5,Yes
+1277,48,Male,Basic,1906.15,48,1,Net Banking,3,29.6,Yes
+1278,47,Female,Basic,324.75,46,8,Net Banking,4,24.8,No
+1279,59,Male,Basic,1021.54,12,2,Credit Card,2,7.6,No
+1280,52,Female,Premium,1297.44,17,5,UPI,1,36.3,No
+1281,24,Female,Premium,660.57,37,6,Net Banking,3,8.8,No
+1282,33,Female,Standard,932.74,46,8,UPI,4,39.6,No
+1283,43,Female,Premium,1419.83,38,4,Debit Card,1,1.3,No
+1284,65,Female,Premium,608.12,15,3,UPI,5,11.3,No
+1285,69,Female,Standard,1283.57,7,10,UPI,2,8.8,Yes
+1286,66,Female,Basic,1455.41,14,1,UPI,1,1.5,No
+1287,19,Male,Premium,362.89,50,2,Debit Card,4,29.6,No
+1288,18,Male,Standard,1095.55,1,4,Debit Card,3,28.0,No
+1289,65,Male,Standard,673.54,38,10,Net Banking,1,31.9,No
+1290,29,Female,Premium,1503.9,3,1,Net Banking,3,11.0,Yes
+1291,22,Female,Standard,541.2,37,3,Credit Card,5,18.3,No
+1292,54,Female,Standard,1806.03,44,0,Debit Card,4,26.7,Yes
+1293,49,Female,Premium,975.69,31,3,Credit Card,4,18.2,No
+1294,26,Female,Basic,556.41,43,6,Debit Card,2,28.2,No
+1295,58,Female,Standard,988.44,13,2,UPI,4,25.7,No
+1296,52,Female,Standard,935.74,48,9,Credit Card,1,5.5,Yes
+1297,36,Male,Standard,972.05,18,7,Credit Card,1,31.5,No
+1298,65,Female,Premium,1254.01,17,5,Credit Card,1,29.1,No
+1299,33,Male,Basic,1138.11,17,5,Debit Card,5,26.6,No
+1300,20,Male,Standard,469.6,11,0,Net Banking,4,7.0,No
+1301,37,Female,Basic,318.04,20,4,Credit Card,4,11.5,No
+1302,41,Female,Standard,1512.95,10,2,Net Banking,1,16.3,Yes
+1303,50,Male,Standard,1207.49,29,9,Debit Card,2,11.9,No
+1304,41,Male,Premium,846.2,48,0,Credit Card,2,9.9,No
+1305,69,Female,Basic,1655.04,34,7,Debit Card,4,32.4,Yes
+1306,28,Female,Standard,898.51,17,6,Net Banking,4,25.9,No
+1307,66,Male,Basic,1632.74,54,6,Net Banking,3,23.1,Yes
+1308,25,Female,Premium,750.36,52,9,Credit Card,4,9.8,Yes
+1309,53,Female,Premium,331.12,42,9,Net Banking,1,36.8,No
+1310,55,Female,Premium,1878.75,13,9,UPI,5,8.5,Yes
+1311,57,Male,Premium,910.19,44,3,UPI,4,32.0,No
+1312,37,Male,Premium,1626.85,47,10,Credit Card,4,38.7,Yes
+1313,52,Male,Basic,702.46,39,5,Debit Card,1,29.4,No
+1314,65,Female,Basic,1363.46,27,8,Debit Card,3,39.7,No
+1315,42,Female,Standard,1771.96,54,2,Debit Card,4,26.4,Yes
+1316,52,Male,Premium,274.96,53,8,UPI,2,9.5,Yes
+1317,42,Male,Premium,1695.14,26,3,Net Banking,2,8.9,Yes
+1318,46,Male,Basic,1228.4,28,4,UPI,2,13.7,No
+1319,35,Female,Premium,1293.45,13,6,Net Banking,5,1.3,No
+1320,63,Male,Standard,1141.68,12,5,UPI,5,27.6,No
+1321,35,Male,Standard,1774.06,44,9,Debit Card,4,11.5,Yes
+1322,19,Female,Basic,278.18,28,7,Debit Card,4,32.8,No
+1323,52,Female,Basic,669.85,2,7,Debit Card,4,15.0,No
+1324,33,Female,Standard,1776.37,37,7,Credit Card,5,19.7,Yes
+1325,58,Male,Standard,1554.22,57,2,Credit Card,4,38.7,Yes
+1326,53,Female,Basic,231.76,57,9,Net Banking,1,10.4,No
+1327,50,Female,Standard,1130.61,34,5,Credit Card,3,29.1,No
+1328,21,Male,Premium,1153.23,23,6,UPI,2,30.4,No
+1329,50,Female,Premium,921.59,58,8,UPI,2,9.6,Yes
+1330,31,Male,Premium,735.31,52,9,Net Banking,1,20.5,No
+1331,38,Male,Basic,1427.1,45,9,Net Banking,4,14.7,No
+1332,65,Female,Basic,574.02,29,3,Debit Card,5,31.1,No
+1333,37,Female,Standard,1638.11,35,4,Credit Card,4,25.3,Yes
+1334,25,Female,Standard,1645.47,11,7,Debit Card,4,19.6,Yes
+1335,24,Female,Basic,947.47,48,0,Credit Card,2,31.4,No
+1336,20,Female,Basic,710.39,33,5,Credit Card,2,10.2,No
+1337,34,Female,Standard,710.98,51,3,Net Banking,5,30.4,No
+1338,50,Male,Basic,1068.12,11,4,Debit Card,2,34.7,Yes
+1339,65,Male,Basic,1495.24,9,10,Debit Card,4,35.3,No
+1340,29,Female,Basic,845.96,14,4,Credit Card,1,31.6,No
+1341,68,Male,Basic,1298.08,9,1,Credit Card,5,16.9,No
+1342,39,Female,Standard,888.47,39,7,Net Banking,1,39.3,No
+1343,39,Male,Standard,748.14,48,1,UPI,4,15.8,No
+1344,63,Male,Standard,244.75,3,3,Debit Card,5,25.9,No
+1345,47,Male,Basic,207.05,29,4,Debit Card,1,7.3,No
+1346,55,Female,Basic,608.97,19,0,Net Banking,5,39.2,No
+1347,55,Male,Standard,931.53,36,5,Net Banking,4,28.5,No
+1348,62,Female,Standard,1732.27,32,1,Debit Card,5,30.4,Yes
+1349,68,Male,Standard,1637.27,7,4,Debit Card,4,3.6,Yes
+1350,25,Male,Basic,680.9,55,5,Credit Card,5,30.8,No
+1351,44,Male,Premium,640.17,28,10,UPI,5,31.2,No
+1352,44,Male,Basic,609.18,44,7,Debit Card,2,27.2,No
+1353,51,Male,Standard,810.63,18,8,Net Banking,4,12.4,No
+1354,38,Female,Standard,1096.76,60,5,Credit Card,3,20.1,No
+1355,47,Female,Standard,989.6,5,4,Credit Card,5,5.3,No
+1356,50,Male,Basic,592.89,23,3,Net Banking,1,19.4,No
+1357,45,Male,Standard,434.81,55,1,Net Banking,2,10.5,No
+1358,64,Male,Premium,222.64,22,1,Credit Card,2,14.6,No
+1359,50,Male,Basic,477.13,26,6,Net Banking,5,7.3,No
+1360,22,Female,Basic,1469.64,42,4,Credit Card,3,10.0,No
+1361,65,Male,Basic,638.55,12,6,Net Banking,2,4.0,No
+1362,36,Female,Premium,1043.48,40,10,Credit Card,4,36.9,No
+1363,21,Male,Basic,1264.34,19,0,Debit Card,5,21.7,No
+1364,52,Female,Premium,1796.31,47,0,Debit Card,5,16.5,Yes
+1365,66,Male,Standard,1799.94,1,4,Net Banking,3,21.9,Yes
+1366,34,Male,Premium,1542.32,3,1,UPI,4,25.5,Yes
+1367,61,Female,Premium,263.28,27,7,Debit Card,4,37.0,No
+1368,45,Male,Standard,1235.13,18,2,Credit Card,3,8.0,No
+1369,47,Male,Basic,1615.85,50,0,UPI,1,12.5,Yes
+1370,46,Male,Basic,231.12,30,1,Credit Card,4,39.1,No
+1371,63,Female,Basic,1189.43,2,9,Credit Card,1,15.5,Yes
+1372,23,Male,Standard,1743.98,5,9,Debit Card,1,1.9,Yes
+1373,52,Male,Basic,1053.38,29,6,Net Banking,5,6.8,No
+1374,58,Female,Basic,207.39,33,5,Net Banking,5,2.0,No
+1375,54,Female,Standard,219.82,42,7,Credit Card,2,39.6,No
+1376,41,Female,Premium,949.94,20,6,Debit Card,5,11.9,No
+1377,46,Male,Basic,479.02,30,9,Credit Card,4,37.0,No
+1378,66,Male,Basic,1396.01,42,7,UPI,4,39.8,No
+1379,63,Male,Basic,1475.84,5,2,Credit Card,1,24.4,Yes
+1380,48,Female,Premium,520.18,50,5,Debit Card,4,2.3,No
+1381,52,Male,Standard,1799.36,21,6,Credit Card,5,4.2,Yes
+1382,50,Male,Basic,995.43,58,9,Debit Card,5,19.8,No
+1383,69,Female,Basic,457.12,15,10,Net Banking,5,16.8,No
+1384,38,Female,Basic,1575.65,20,0,Debit Card,3,24.6,Yes
+1385,49,Female,Basic,1621.95,8,0,UPI,4,18.1,Yes
+1386,40,Female,Premium,1350.73,49,6,Debit Card,2,37.4,No
+1387,50,Female,Premium,1736.24,31,10,UPI,4,21.9,Yes
+1388,20,Male,Standard,1527.27,12,2,UPI,4,28.1,Yes
+1389,35,Female,Premium,1787.97,21,2,Credit Card,3,36.0,Yes
+1390,42,Male,Basic,981.0,30,4,UPI,4,6.7,No
+1391,59,Male,Standard,1545.67,27,10,Debit Card,1,10.0,Yes
+1392,48,Female,Premium,1999.55,44,5,Net Banking,5,5.2,Yes
+1393,20,Female,Basic,1504.88,26,1,Debit Card,5,6.4,Yes
+1394,57,Female,Premium,405.53,33,2,Net Banking,3,21.0,No
+1395,63,Male,Basic,1132.97,26,5,UPI,5,13.5,No
+1396,41,Female,Basic,1257.23,26,2,Credit Card,1,17.5,No
+1397,67,Female,Basic,513.58,36,4,UPI,3,39.3,No
+1398,49,Female,Standard,1933.2,40,8,UPI,2,7.1,Yes
+1399,64,Female,Standard,516.04,1,2,Net Banking,5,22.1,No
+1400,39,Female,Premium,519.6,59,10,Debit Card,4,4.9,Yes
+1401,40,Male,Standard,1847.3,15,5,Credit Card,1,13.4,Yes
+1402,19,Male,Premium,1037.37,50,10,Credit Card,1,21.6,No
+1403,44,Male,Premium,313.74,1,4,Credit Card,5,37.9,No
+1404,59,Female,Basic,1276.74,11,4,Credit Card,2,16.3,Yes
+1405,19,Female,Standard,1283.29,55,10,Debit Card,4,3.5,Yes
+1406,43,Female,Basic,316.1,2,5,Credit Card,2,16.1,Yes
+1407,34,Male,Standard,1950.54,1,5,Net Banking,2,6.7,Yes
+1408,57,Female,Premium,1179.25,31,0,Net Banking,5,10.0,No
+1409,50,Female,Basic,1207.63,44,10,Credit Card,4,25.1,No
+1410,26,Female,Standard,1136.21,16,8,Credit Card,5,3.6,Yes
+1411,60,Male,Standard,1299.32,54,4,Debit Card,5,19.1,No
+1412,65,Female,Standard,675.74,22,0,Debit Card,1,24.8,No
+1413,56,Male,Basic,717.03,42,7,Credit Card,5,17.5,No
+1414,46,Female,Basic,1120.41,18,6,Debit Card,3,1.7,No
+1415,59,Male,Basic,1652.03,47,6,UPI,4,39.4,Yes
+1416,43,Male,Basic,289.76,17,4,Credit Card,1,15.3,No
+1417,52,Male,Basic,1286.13,30,0,Debit Card,4,31.4,No
+1418,67,Female,Standard,1652.2,10,8,Net Banking,1,13.7,Yes
+1419,42,Female,Basic,482.45,35,10,Credit Card,3,19.5,No
+1420,41,Male,Premium,227.04,58,8,Credit Card,5,16.2,No
+1421,30,Male,Standard,762.88,21,7,Net Banking,1,14.4,No
+1422,24,Female,Standard,1258.66,16,4,Net Banking,1,1.9,No
+1423,53,Female,Standard,448.91,6,2,Debit Card,1,15.0,Yes
+1424,62,Male,Standard,967.02,3,7,Net Banking,3,35.7,No
+1425,37,Female,Premium,1194.18,41,0,UPI,4,27.9,No
+1426,18,Female,Basic,1277.99,43,2,Credit Card,3,6.7,No
+1427,25,Female,Basic,693.94,21,10,UPI,1,24.1,No
+1428,63,Female,Premium,920.05,13,6,Debit Card,1,35.8,No
+1429,33,Male,Basic,1601.01,18,3,Net Banking,5,28.3,Yes
+1430,31,Female,Basic,1894.19,58,6,Credit Card,3,6.8,Yes
+1431,29,Female,Basic,1751.38,54,10,Net Banking,3,34.8,Yes
+1432,68,Male,Basic,1215.71,60,4,Net Banking,2,12.8,No
+1433,40,Male,Standard,938.53,24,5,Debit Card,4,18.7,No
+1434,32,Female,Basic,799.32,27,6,Debit Card,2,21.5,No
+1435,45,Female,Premium,424.92,54,9,Debit Card,2,34.2,No
+1436,51,Female,Premium,391.79,4,6,Debit Card,4,37.3,No
+1437,19,Female,Standard,1439.04,22,6,Credit Card,5,37.3,No
+1438,49,Male,Standard,667.63,24,6,UPI,5,1.3,No
+1439,40,Male,Premium,658.39,40,10,UPI,4,37.0,No
+1440,39,Male,Basic,1996.75,45,6,Credit Card,4,3.1,Yes
+1441,68,Female,Premium,538.27,10,2,Net Banking,3,11.4,No
+1442,42,Female,Premium,466.51,2,2,Credit Card,3,21.1,No
+1443,39,Female,Standard,377.63,40,6,UPI,3,19.7,No
+1444,39,Female,Standard,1243.65,6,1,UPI,3,24.6,No
+1445,66,Male,Basic,1330.15,48,1,Credit Card,1,19.7,No
+1446,69,Male,Standard,857.41,18,2,Debit Card,1,37.4,No
+1447,59,Female,Premium,1163.74,17,3,Net Banking,5,10.4,No
+1448,23,Male,Basic,1619.12,38,5,Credit Card,1,11.7,Yes
+1449,32,Female,Premium,1672.59,45,7,UPI,1,36.9,Yes
+1450,60,Female,Basic,1924.24,23,9,Debit Card,3,4.0,Yes
+1451,54,Male,Basic,1683.68,46,9,Net Banking,3,24.8,Yes
+1452,50,Female,Basic,1216.71,30,6,UPI,4,27.6,No
+1453,25,Female,Basic,523.38,58,3,Net Banking,3,20.7,No
+1454,61,Male,Standard,379.57,21,1,Debit Card,4,28.1,No
+1455,61,Female,Basic,298.12,10,1,UPI,4,7.7,No
+1456,22,Female,Premium,1399.75,56,3,Debit Card,1,34.3,No
+1457,56,Male,Standard,1653.57,43,5,Credit Card,3,6.5,Yes
+1458,21,Female,Basic,1115.63,13,2,Credit Card,1,16.6,No
+1459,23,Male,Standard,298.49,12,5,Net Banking,3,3.9,No
+1460,62,Female,Premium,1163.85,9,4,Debit Card,1,22.3,Yes
+1461,49,Male,Standard,1884.35,4,4,Debit Card,1,27.1,Yes
+1462,69,Male,Basic,1275.7,39,1,Net Banking,1,37.7,No
+1463,47,Male,Premium,1656.97,24,7,Net Banking,5,29.8,Yes
+1464,64,Female,Premium,1640.27,54,4,Net Banking,1,22.1,Yes
+1465,52,Male,Basic,1877.83,34,10,Credit Card,2,37.4,Yes
+1466,57,Male,Basic,1586.41,39,1,Net Banking,2,19.7,Yes
+1467,69,Male,Standard,1545.86,41,6,Credit Card,2,22.9,Yes
+1468,33,Male,Basic,621.38,5,8,Net Banking,4,24.2,No
+1469,30,Male,Premium,307.87,15,8,Debit Card,1,17.0,No
+1470,67,Female,Basic,1131.68,50,0,Debit Card,2,33.7,No
+1471,59,Female,Premium,423.98,4,6,Net Banking,4,8.2,No
+1472,47,Female,Standard,1931.95,51,8,Net Banking,2,22.6,Yes
+1473,36,Female,Basic,721.86,52,5,Credit Card,3,29.2,No
+1474,34,Female,Basic,1735.3,58,0,UPI,5,36.3,Yes
+1475,36,Female,Standard,897.72,39,1,Credit Card,1,35.5,No
+1476,45,Female,Premium,781.75,58,3,Debit Card,5,20.8,No
+1477,43,Male,Premium,1883.29,8,3,Net Banking,5,26.1,Yes
+1478,54,Female,Basic,853.98,49,1,Debit Card,3,16.4,No
+1479,43,Male,Basic,902.52,45,7,UPI,3,19.3,No
+1480,40,Male,Basic,390.97,24,1,Credit Card,3,36.3,No
+1481,26,Female,Standard,1406.8,53,2,Debit Card,4,37.3,No
+1482,29,Male,Basic,719.91,28,3,Credit Card,2,35.9,No
+1483,18,Male,Standard,1254.09,55,8,Net Banking,1,6.4,Yes
+1484,18,Male,Standard,1264.43,43,9,Debit Card,3,34.2,No
+1485,64,Male,Premium,1494.56,27,0,UPI,1,38.0,No
+1486,51,Female,Basic,1541.43,1,7,Credit Card,1,15.1,Yes
+1487,49,Female,Basic,1126.01,34,4,Credit Card,1,21.2,No
+1488,65,Female,Standard,795.79,17,6,UPI,3,31.4,No
+1489,42,Female,Standard,1707.41,37,7,Debit Card,3,22.9,Yes
+1490,57,Female,Basic,757.76,38,4,Debit Card,2,39.7,No
+1491,62,Female,Premium,1113.52,26,7,Credit Card,3,18.8,No
+1492,18,Female,Premium,922.25,57,9,UPI,3,28.8,No
+1493,33,Female,Basic,1739.14,24,10,Credit Card,1,31.9,Yes
+1494,56,Female,Basic,977.45,39,7,Credit Card,2,20.3,No
+1495,22,Female,Standard,894.98,60,8,Net Banking,5,34.4,No
+1496,39,Male,Premium,1441.68,21,1,Debit Card,3,22.3,No
+1497,46,Female,Basic,1284.39,30,2,Debit Card,3,17.1,No
+1498,20,Male,Standard,393.04,47,0,Net Banking,5,5.2,No
+1499,29,Male,Standard,1114.7,51,3,Debit Card,1,16.3,No
+1500,43,Male,Basic,1523.86,48,4,Debit Card,2,29.6,Yes
+1501,33,Male,Standard,1985.73,57,10,Debit Card,1,36.9,Yes
+1502,68,Female,Premium,1332.46,13,0,UPI,4,10.8,No
+1503,54,Male,Basic,866.53,37,7,Net Banking,3,14.9,No
+1504,39,Female,Basic,607.07,3,1,Credit Card,4,7.0,No
+1505,46,Female,Standard,1771.09,32,0,UPI,3,27.9,Yes
+1506,31,Male,Premium,1666.22,35,1,Credit Card,4,38.4,Yes
+1507,45,Female,Premium,621.06,19,4,Net Banking,5,26.0,No
+1508,22,Male,Standard,561.14,14,8,Net Banking,3,25.1,No
+1509,64,Male,Premium,1487.25,48,8,Net Banking,3,22.6,No
+1510,66,Female,Standard,766.91,22,1,Debit Card,4,4.4,No
+1511,47,Female,Standard,751.52,17,1,UPI,2,29.5,No
+1512,63,Male,Basic,474.12,59,2,Net Banking,4,24.5,No
+1513,69,Female,Basic,675.16,4,6,Credit Card,3,26.8,No
+1514,22,Female,Basic,969.51,45,10,Debit Card,3,36.1,No
+1515,29,Female,Standard,1519.11,40,2,Debit Card,2,31.6,Yes
+1516,33,Male,Basic,805.35,19,0,UPI,1,31.5,No
+1517,43,Male,Premium,791.49,37,5,UPI,2,37.2,No
+1518,43,Female,Basic,712.84,2,2,UPI,1,39.6,Yes
+1519,65,Female,Basic,1060.91,15,0,Debit Card,3,23.7,No
+1520,38,Female,Standard,525.15,2,3,Net Banking,5,5.2,No
+1521,56,Female,Standard,1074.14,11,0,Credit Card,5,18.9,No
+1522,53,Female,Basic,1467.52,45,0,Net Banking,4,31.7,No
+1523,50,Male,Basic,253.62,23,1,Credit Card,2,2.1,No
+1524,47,Female,Premium,217.6,10,9,Net Banking,2,3.2,Yes
+1525,54,Male,Basic,335.22,3,7,UPI,5,3.6,Yes
+1526,40,Female,Basic,1164.19,5,1,Credit Card,1,29.5,Yes
+1527,27,Male,Premium,1738.02,3,10,Debit Card,2,20.5,Yes
+1528,22,Female,Basic,208.79,38,1,Credit Card,1,15.4,No
+1529,53,Male,Standard,1885.99,13,10,Debit Card,1,5.1,Yes
+1530,51,Female,Basic,391.3,42,10,Net Banking,1,29.6,No
+1531,69,Male,Basic,1715.57,19,9,UPI,1,13.5,Yes
+1532,48,Male,Basic,1069.14,40,9,Credit Card,4,11.3,No
+1533,27,Male,Basic,1386.84,50,7,Debit Card,4,26.4,No
+1534,36,Male,Basic,1119.23,35,5,Net Banking,5,22.8,No
+1535,49,Male,Basic,1058.69,24,10,UPI,4,15.1,No
+1536,18,Male,Premium,1702.82,24,3,UPI,2,26.0,Yes
+1537,22,Female,Basic,1560.6,17,2,UPI,4,11.6,Yes
+1538,62,Male,Standard,1070.12,40,0,Net Banking,2,32.0,No
+1539,21,Female,Premium,400.94,10,10,Net Banking,2,9.9,Yes
+1540,33,Female,Standard,407.73,2,2,Net Banking,1,7.2,Yes
+1541,41,Female,Basic,1642.77,44,8,UPI,5,31.5,Yes
+1542,33,Female,Premium,1152.9,23,4,Credit Card,1,28.6,No
+1543,19,Female,Basic,1066.86,6,5,Debit Card,1,8.1,Yes
+1544,66,Male,Basic,1425.02,2,4,Net Banking,4,5.5,No
+1545,45,Male,Premium,1745.91,21,0,Credit Card,4,33.7,Yes
+1546,49,Male,Standard,1331.97,55,9,Debit Card,2,31.3,No
+1547,44,Female,Standard,1573.13,56,0,UPI,4,13.8,Yes
+1548,37,Male,Basic,1577.49,35,3,Credit Card,4,26.7,Yes
+1549,41,Male,Standard,841.27,49,2,UPI,3,5.8,No
+1550,29,Male,Basic,693.35,29,10,Debit Card,2,20.8,No
+1551,67,Male,Premium,1642.1,7,7,Net Banking,2,1.7,Yes
+1552,52,Male,Basic,878.92,29,6,UPI,3,16.3,No
+1553,50,Female,Premium,1826.0,53,10,Credit Card,2,3.9,Yes
+1554,50,Male,Standard,325.44,37,6,Net Banking,5,19.5,No
+1555,68,Female,Premium,304.79,23,7,Credit Card,5,17.4,No
+1556,60,Female,Standard,1868.61,33,9,Debit Card,3,18.3,Yes
+1557,54,Female,Standard,1367.22,8,6,Debit Card,4,2.8,No
+1558,29,Female,Basic,883.28,12,9,Net Banking,5,15.1,No
+1559,20,Female,Basic,1559.11,46,1,Credit Card,3,30.5,Yes
+1560,18,Male,Basic,1410.19,48,3,Credit Card,5,15.4,No
+1561,50,Male,Premium,1156.16,10,10,Credit Card,1,28.9,Yes
+1562,57,Male,Premium,377.97,15,5,Credit Card,3,15.4,No
+1563,27,Female,Standard,1661.92,53,2,Debit Card,2,17.5,Yes
+1564,60,Male,Basic,1758.84,24,2,Credit Card,5,23.0,Yes
+1565,61,Male,Basic,509.9,26,5,Debit Card,2,38.1,No
+1566,46,Female,Standard,1730.92,47,0,Credit Card,3,5.2,Yes
+1567,30,Female,Standard,1780.13,42,0,Credit Card,5,2.3,Yes
+1568,29,Female,Premium,1188.97,53,4,UPI,2,24.7,No
+1569,48,Female,Premium,1381.12,60,0,UPI,4,38.0,No
+1570,63,Male,Basic,888.03,39,9,Credit Card,4,39.6,No
+1571,19,Female,Standard,707.22,58,7,Debit Card,1,19.9,No
+1572,68,Female,Standard,1499.57,3,1,Credit Card,3,19.3,No
+1573,67,Male,Basic,1751.38,2,5,UPI,2,26.2,Yes
+1574,52,Male,Basic,1377.34,6,9,Credit Card,1,22.7,Yes
+1575,40,Female,Basic,1120.86,21,9,UPI,3,25.7,No
+1576,34,Male,Premium,486.06,9,4,Credit Card,4,35.1,No
+1577,43,Female,Standard,296.23,10,9,Net Banking,2,30.1,Yes
+1578,25,Female,Standard,1002.25,36,3,Credit Card,5,20.4,No
+1579,46,Male,Premium,288.83,59,0,Debit Card,4,19.0,No
+1580,43,Male,Premium,1224.8,3,2,UPI,5,25.9,No
+1581,27,Female,Basic,888.91,41,3,Net Banking,5,18.8,No
+1582,43,Female,Standard,1562.94,24,1,UPI,2,18.9,Yes
+1583,51,Female,Standard,750.17,22,1,UPI,2,1.6,No
+1584,68,Male,Premium,1267.37,49,1,Debit Card,5,7.8,No
+1585,58,Female,Standard,1167.83,14,10,Credit Card,1,20.1,No
+1586,24,Female,Standard,208.48,42,0,Debit Card,5,33.1,No
+1587,21,Female,Basic,330.3,45,9,Credit Card,5,11.9,No
+1588,67,Female,Premium,722.66,44,1,Net Banking,2,21.4,No
+1589,62,Female,Basic,1788.02,27,5,Debit Card,3,14.5,Yes
+1590,28,Male,Basic,464.63,33,2,Debit Card,4,5.1,No
+1591,46,Female,Basic,1479.61,60,9,UPI,2,38.4,No
+1592,53,Female,Basic,1952.06,22,4,Debit Card,1,34.3,Yes
+1593,42,Female,Basic,1623.02,29,0,Credit Card,4,4.1,Yes
+1594,38,Female,Premium,637.3,19,7,Debit Card,2,29.1,No
+1595,53,Male,Premium,1835.06,19,3,Debit Card,2,14.6,Yes
+1596,27,Male,Basic,367.59,6,8,Net Banking,3,39.8,No
+1597,54,Male,Basic,1042.66,45,3,Credit Card,1,12.8,No
+1598,26,Female,Basic,1797.58,19,1,UPI,1,10.3,Yes
+1599,41,Female,Basic,1354.28,13,2,Credit Card,2,23.1,No
+1600,52,Male,Basic,944.56,59,4,Net Banking,3,33.6,No
+1601,66,Male,Premium,727.06,26,9,Credit Card,2,8.5,Yes
+1602,52,Male,Basic,875.18,22,5,Credit Card,5,28.7,No
+1603,65,Female,Standard,1116.1,21,6,Debit Card,5,3.4,No
+1604,53,Female,Basic,774.28,36,3,Debit Card,3,36.8,No
+1605,35,Male,Premium,1944.14,56,6,Credit Card,2,4.2,Yes
+1606,66,Male,Standard,1879.54,2,9,Credit Card,3,36.7,Yes
+1607,56,Male,Premium,1767.21,47,2,UPI,2,20.1,Yes
+1608,49,Female,Premium,959.29,44,6,Net Banking,2,18.5,No
+1609,41,Female,Basic,1444.34,30,3,Debit Card,5,39.0,No
+1610,40,Female,Basic,1825.09,27,7,Debit Card,4,39.6,Yes
+1611,49,Male,Standard,1730.77,7,8,Debit Card,1,26.4,Yes
+1612,54,Male,Basic,945.79,20,6,Debit Card,1,6.0,No
+1613,29,Female,Standard,402.29,50,7,Credit Card,3,20.7,No
+1614,66,Male,Basic,336.13,31,7,Credit Card,1,21.6,No
+1615,30,Female,Basic,1238.72,23,1,UPI,5,21.1,No
+1616,40,Male,Standard,1356.73,13,8,Debit Card,4,23.2,No
+1617,42,Male,Standard,1729.72,17,5,Debit Card,2,1.7,Yes
+1618,52,Male,Premium,726.53,4,10,Credit Card,2,28.7,Yes
+1619,58,Male,Basic,501.45,57,3,UPI,5,28.8,No
+1620,47,Female,Standard,882.21,14,4,Credit Card,1,5.5,No
+1621,34,Male,Basic,836.44,20,9,Debit Card,2,23.2,No
+1622,66,Female,Basic,438.44,60,4,Debit Card,1,23.2,No
+1623,37,Female,Standard,1410.11,13,6,Net Banking,5,27.6,No
+1624,65,Female,Basic,1115.65,3,8,Net Banking,2,4.3,Yes
+1625,42,Male,Basic,1498.02,26,6,Net Banking,3,25.4,No
+1626,39,Female,Basic,834.84,26,8,UPI,4,11.9,No
+1627,30,Female,Basic,786.26,18,3,Credit Card,1,20.8,No
+1628,36,Female,Basic,1050.64,32,9,Debit Card,1,31.2,No
+1629,66,Male,Basic,1779.33,14,9,Debit Card,1,28.5,Yes
+1630,53,Male,Basic,272.51,47,3,UPI,1,5.6,No
+1631,29,Female,Basic,1648.7,3,5,Debit Card,5,24.1,Yes
+1632,58,Male,Standard,864.18,1,7,Debit Card,5,38.8,No
+1633,36,Female,Basic,1738.31,26,8,Credit Card,5,7.1,Yes
+1634,29,Female,Basic,1643.97,24,0,Net Banking,5,34.3,Yes
+1635,26,Male,Basic,827.77,49,0,Net Banking,2,28.4,No
+1636,24,Female,Standard,1448.98,35,7,UPI,5,31.2,No
+1637,45,Male,Premium,487.34,14,10,Net Banking,2,12.0,No
+1638,31,Male,Premium,1813.31,3,6,Net Banking,3,12.2,Yes
+1639,48,Female,Standard,928.08,13,8,UPI,5,36.3,No
+1640,69,Male,Standard,1020.13,47,10,UPI,3,15.0,No
+1641,36,Male,Standard,1470.37,50,2,Net Banking,5,3.5,No
+1642,64,Female,Standard,1677.51,14,9,Credit Card,3,24.4,Yes
+1643,33,Female,Basic,625.42,21,4,UPI,4,5.9,No
+1644,22,Male,Basic,1390.43,26,2,Debit Card,3,32.1,No
+1645,52,Male,Basic,905.6,3,4,UPI,2,26.0,Yes
+1646,29,Female,Premium,863.67,51,9,Debit Card,1,35.1,No
+1647,42,Male,Standard,1442.05,40,0,UPI,3,31.6,No
+1648,69,Male,Standard,896.93,4,10,UPI,1,5.4,Yes
+1649,38,Male,Basic,823.0,36,3,Net Banking,4,15.9,No
+1650,53,Male,Standard,1704.6,51,5,Net Banking,4,31.2,Yes
+1651,40,Male,Basic,382.3,43,1,Net Banking,2,17.3,No
+1652,33,Male,Basic,1416.61,1,6,Credit Card,2,38.9,Yes
+1653,56,Male,Premium,647.71,40,7,Net Banking,3,29.7,No
+1654,62,Female,Standard,227.9,47,0,Net Banking,5,1.6,No
+1655,59,Female,Basic,500.18,33,3,UPI,4,35.3,No
+1656,56,Female,Premium,1291.99,7,10,UPI,1,4.9,Yes
+1657,31,Female,Basic,1476.43,53,3,Credit Card,5,6.5,No
+1658,48,Female,Premium,237.9,52,4,Debit Card,4,29.6,No
+1659,22,Male,Basic,265.57,52,3,UPI,3,34.7,No
+1660,52,Male,Basic,1824.58,56,8,UPI,4,21.9,Yes
+1661,40,Male,Basic,331.95,11,6,Debit Card,2,12.3,Yes
+1662,46,Male,Basic,1809.53,27,1,Credit Card,1,14.7,Yes
+1663,60,Female,Basic,610.7,14,0,UPI,1,14.4,No
+1664,28,Male,Standard,1532.03,22,8,Net Banking,2,13.7,Yes
+1665,35,Male,Premium,757.52,16,0,Credit Card,5,10.5,No
+1666,64,Female,Premium,1745.75,46,5,Debit Card,2,24.7,Yes
+1667,29,Male,Basic,1460.82,12,1,Debit Card,1,36.1,No
+1668,26,Male,Standard,923.26,49,3,Net Banking,3,13.0,No
+1669,27,Female,Basic,337.34,46,5,Net Banking,5,8.3,No
+1670,61,Male,Basic,1518.86,10,4,Net Banking,4,33.7,Yes
+1671,34,Male,Standard,1310.39,24,10,Credit Card,3,29.9,No
+1672,55,Male,Standard,205.24,46,5,Debit Card,5,37.3,No
+1673,24,Male,Basic,216.96,18,2,Net Banking,1,7.5,No
+1674,63,Male,Basic,1655.83,22,4,Net Banking,1,6.6,Yes
+1675,30,Female,Premium,666.92,9,1,Debit Card,3,22.1,No
+1676,57,Female,Basic,1345.04,17,6,UPI,5,25.0,No
+1677,59,Female,Standard,1017.59,38,2,Credit Card,4,19.7,No
+1678,26,Female,Standard,1754.17,40,0,UPI,4,24.4,Yes
+1679,67,Female,Basic,1850.53,58,7,Net Banking,2,8.0,Yes
+1680,44,Female,Basic,1994.25,13,7,Credit Card,3,19.7,Yes
+1681,19,Male,Basic,476.63,50,2,UPI,5,26.7,No
+1682,22,Female,Premium,1753.34,37,6,Debit Card,3,17.9,Yes
+1683,46,Female,Standard,678.84,6,8,Net Banking,4,27.5,No
+1684,54,Male,Standard,1263.47,21,7,Credit Card,5,18.6,No
+1685,55,Male,Premium,1110.39,51,2,Credit Card,1,14.0,No
+1686,36,Female,Premium,232.38,36,1,Credit Card,1,12.8,No
+1687,25,Male,Standard,1878.99,7,9,Credit Card,5,17.0,Yes
+1688,65,Female,Standard,340.99,36,6,Net Banking,3,1.9,No
+1689,62,Male,Standard,1438.79,25,6,Net Banking,3,27.1,No
+1690,18,Female,Standard,1613.01,11,8,Debit Card,1,34.0,Yes
+1691,39,Male,Standard,1631.52,44,4,Debit Card,1,14.8,Yes
+1692,69,Male,Standard,443.89,14,3,Debit Card,4,2.8,No
+1693,34,Female,Basic,1005.63,45,7,UPI,5,39.5,No
+1694,24,Female,Standard,1692.97,29,3,Debit Card,3,11.3,Yes
+1695,42,Female,Basic,744.82,10,3,Net Banking,4,5.9,No
+1696,62,Female,Basic,1041.95,50,1,UPI,3,15.4,No
+1697,21,Female,Basic,691.03,48,0,Net Banking,1,29.8,No
+1698,53,Male,Standard,1034.39,5,3,UPI,5,12.5,No
+1699,23,Female,Standard,1798.11,8,6,Debit Card,2,23.4,Yes
+1700,48,Female,Basic,1019.22,46,8,Debit Card,5,17.2,No
+1701,36,Male,Standard,1200.64,5,8,Debit Card,2,5.6,Yes
+1702,61,Male,Standard,927.16,58,9,UPI,4,13.9,No
+1703,56,Female,Basic,1028.21,60,0,Net Banking,2,29.3,No
+1704,44,Male,Standard,227.31,24,4,Credit Card,2,24.9,No
+1705,27,Male,Premium,710.74,40,6,Net Banking,4,5.7,No
+1706,43,Female,Premium,985.85,57,6,Debit Card,5,7.4,No
+1707,36,Male,Standard,1340.83,26,9,UPI,4,26.0,No
+1708,56,Male,Standard,1010.09,6,5,UPI,1,32.7,Yes
+1709,20,Female,Basic,808.07,16,10,Debit Card,1,14.6,No
+1710,62,Female,Basic,898.58,60,9,UPI,2,24.2,No
+1711,30,Male,Basic,636.13,36,3,Debit Card,4,7.7,No
+1712,67,Male,Premium,1864.09,12,2,Net Banking,4,13.1,Yes
+1713,45,Female,Basic,1139.14,11,8,UPI,4,1.8,Yes
+1714,37,Male,Basic,224.14,3,9,Credit Card,5,31.0,No
+1715,45,Male,Premium,235.0,44,3,UPI,3,16.6,No
+1716,25,Male,Premium,1951.33,37,7,Debit Card,3,32.8,Yes
+1717,58,Female,Premium,598.61,6,0,Credit Card,3,28.6,No
+1718,56,Male,Basic,1650.09,19,6,Debit Card,5,33.3,Yes
+1719,18,Male,Basic,304.9,18,5,UPI,4,12.1,No
+1720,20,Female,Basic,1858.09,16,0,Credit Card,3,8.2,Yes
+1721,30,Male,Basic,1773.95,23,3,Credit Card,4,38.9,Yes
+1722,45,Male,Basic,1227.97,43,4,UPI,2,29.0,No
+1723,66,Female,Standard,216.2,37,10,Credit Card,3,33.5,No
+1724,42,Female,Premium,664.06,9,7,Net Banking,2,1.5,Yes
+1725,50,Female,Basic,932.28,3,3,Credit Card,5,14.8,No
+1726,55,Female,Standard,1028.12,8,2,Credit Card,1,30.0,Yes
+1727,23,Male,Standard,735.82,38,1,Net Banking,5,4.0,No
+1728,61,Male,Basic,259.31,4,3,Debit Card,5,23.1,No
+1729,62,Female,Standard,1262.23,12,10,Debit Card,5,17.7,No
+1730,49,Female,Basic,1143.48,44,9,Net Banking,3,1.7,Yes
+1731,62,Male,Basic,709.4,31,3,Credit Card,2,10.2,No
+1732,64,Female,Standard,268.36,25,9,UPI,3,12.1,No
+1733,38,Male,Basic,1990.27,53,4,Net Banking,1,5.4,Yes
+1734,33,Female,Premium,1067.58,16,6,UPI,5,25.6,No
+1735,38,Male,Basic,1560.81,42,8,Debit Card,4,10.5,Yes
+1736,28,Female,Standard,1014.17,54,1,Net Banking,1,11.8,No
+1737,54,Female,Standard,277.71,14,4,UPI,2,36.0,No
+1738,53,Male,Basic,757.28,13,10,Credit Card,1,19.2,No
+1739,52,Female,Basic,776.2,41,9,Net Banking,3,16.3,No
+1740,36,Male,Standard,1709.04,7,8,UPI,4,29.2,Yes
+1741,37,Male,Premium,1377.61,12,2,Net Banking,3,36.5,No
+1742,35,Male,Premium,695.77,37,0,Net Banking,5,2.0,No
+1743,64,Male,Standard,1941.93,50,1,Debit Card,5,18.5,Yes
+1744,58,Male,Premium,778.78,4,5,Debit Card,1,24.8,Yes
+1745,66,Female,Standard,1996.82,2,4,Credit Card,5,13.4,Yes
+1746,31,Female,Standard,1993.09,35,0,Debit Card,5,31.1,Yes
+1747,32,Male,Standard,544.18,58,0,Debit Card,2,38.9,No
+1748,48,Female,Standard,762.93,44,10,Debit Card,2,37.8,No
+1749,18,Male,Premium,1074.88,3,3,UPI,3,11.4,No
+1750,20,Female,Basic,1395.38,4,3,Net Banking,3,9.8,No
+1751,33,Female,Premium,1150.49,38,5,Debit Card,2,38.3,No
+1752,40,Female,Standard,1944.99,12,5,UPI,1,18.9,Yes
+1753,28,Female,Basic,1503.18,19,9,Net Banking,2,9.1,Yes
+1754,29,Male,Basic,581.68,10,5,Debit Card,3,28.6,No
+1755,27,Male,Basic,389.18,1,0,Debit Card,4,12.1,No
+1756,49,Female,Standard,1439.12,17,9,Net Banking,5,11.4,No
+1757,33,Female,Premium,485.21,16,8,UPI,4,35.3,No
+1758,25,Male,Basic,1617.82,9,10,UPI,4,7.3,Yes
+1759,55,Female,Premium,759.87,57,6,Credit Card,5,3.5,No
+1760,29,Male,Premium,788.41,53,6,Net Banking,2,11.5,No
+1761,41,Male,Basic,219.44,9,10,Credit Card,1,24.7,Yes
+1762,45,Male,Premium,1461.82,59,6,UPI,4,5.8,No
+1763,25,Female,Premium,403.89,55,1,Debit Card,1,19.4,No
+1764,45,Male,Standard,1591.19,9,1,Credit Card,3,25.5,Yes
+1765,53,Female,Premium,1085.36,12,5,UPI,4,34.1,No
+1766,43,Male,Premium,1611.7,55,6,UPI,3,10.0,Yes
+1767,25,Female,Standard,1251.07,41,2,Debit Card,2,32.9,No
+1768,67,Female,Basic,348.38,15,3,Net Banking,4,10.2,No
+1769,45,Female,Premium,1578.17,2,2,UPI,3,27.4,Yes
+1770,45,Male,Standard,325.64,11,6,Credit Card,3,17.8,No
+1771,54,Male,Standard,1061.66,11,6,Debit Card,2,5.5,Yes
+1772,58,Female,Basic,510.23,8,3,Net Banking,1,28.9,Yes
+1773,53,Female,Premium,1554.2,55,6,Net Banking,1,9.5,Yes
+1774,44,Female,Basic,1840.86,32,4,Net Banking,4,7.9,Yes
+1775,34,Male,Premium,1197.43,6,0,UPI,2,15.0,Yes
+1776,26,Male,Basic,1148.87,53,9,Net Banking,4,26.5,No
+1777,50,Male,Basic,1575.13,20,3,UPI,1,10.1,Yes
+1778,37,Male,Standard,209.14,39,6,Debit Card,2,8.2,No
+1779,30,Female,Basic,1851.97,35,1,Debit Card,5,1.4,Yes
+1780,45,Female,Standard,555.41,8,1,Net Banking,2,19.4,Yes
+1781,65,Male,Premium,1971.41,50,0,Debit Card,2,17.7,Yes
+1782,46,Male,Premium,1525.26,49,1,Credit Card,5,10.1,Yes
+1783,30,Female,Basic,1593.65,43,9,Credit Card,3,3.1,Yes
+1784,63,Male,Basic,1381.17,34,7,UPI,3,17.7,No
+1785,52,Male,Premium,1048.99,57,10,Net Banking,3,31.7,No
+1786,23,Male,Premium,1228.93,53,7,UPI,1,28.9,No
+1787,35,Male,Standard,283.53,59,7,Debit Card,2,34.6,No
+1788,68,Male,Standard,1323.13,56,0,Net Banking,5,1.4,No
+1789,22,Male,Basic,1326.98,19,0,UPI,1,38.7,No
+1790,64,Female,Premium,1804.16,7,9,Net Banking,5,14.3,Yes
+1791,42,Male,Standard,1110.18,31,3,Net Banking,1,39.6,No
+1792,19,Male,Basic,338.86,18,5,UPI,1,10.9,No
+1793,27,Female,Basic,751.15,40,7,Net Banking,1,19.4,No
+1794,47,Female,Premium,1380.13,14,1,Debit Card,5,14.8,No
+1795,67,Female,Basic,630.67,39,2,Credit Card,4,14.9,No
+1796,62,Male,Basic,704.95,60,5,Credit Card,1,33.8,No
+1797,22,Female,Standard,1676.84,53,9,Net Banking,3,30.1,Yes
+1798,50,Male,Basic,1251.78,60,3,Credit Card,2,39.7,No
+1799,18,Male,Basic,1115.35,59,1,Net Banking,4,24.9,No
+1800,35,Male,Premium,773.21,36,6,UPI,4,19.1,No
+1801,49,Female,Premium,1515.67,17,3,Debit Card,5,4.5,Yes
+1802,64,Female,Premium,717.89,37,7,Credit Card,4,39.9,No
+1803,66,Female,Premium,1526.71,44,7,UPI,5,22.5,Yes
+1804,28,Female,Standard,326.18,9,6,Debit Card,5,28.3,No
+1805,38,Female,Premium,1756.17,58,9,Credit Card,3,16.9,Yes
+1806,43,Male,Basic,1099.22,20,8,Credit Card,1,22.4,No
+1807,42,Male,Standard,989.31,45,3,Debit Card,4,37.8,No
+1808,39,Male,Premium,1299.84,57,6,UPI,1,7.5,No
+1809,44,Male,Basic,1323.55,28,9,UPI,1,12.4,No
+1810,66,Female,Basic,437.66,50,9,Credit Card,1,6.9,Yes
+1811,30,Female,Standard,1561.22,20,0,Debit Card,5,31.9,Yes
+1812,50,Male,Basic,696.67,41,3,UPI,1,3.4,No
+1813,51,Female,Basic,1828.93,36,1,Debit Card,4,4.2,Yes
+1814,58,Female,Premium,1672.13,53,8,Debit Card,5,12.6,Yes
+1815,52,Male,Premium,823.28,27,4,Credit Card,4,21.1,No
+1816,18,Male,Standard,1653.93,8,2,Debit Card,5,16.8,Yes
+1817,38,Female,Basic,841.5,32,3,Debit Card,2,2.7,No
+1818,65,Female,Basic,381.71,1,5,Net Banking,2,38.3,Yes
+1819,23,Male,Premium,1931.4,17,9,Debit Card,2,38.2,Yes
+1820,45,Male,Standard,1374.68,57,0,UPI,2,11.9,No
+1821,34,Male,Basic,1020.98,9,6,Credit Card,5,29.5,No
+1822,22,Female,Standard,915.99,20,7,Credit Card,1,23.6,No
+1823,48,Male,Basic,784.47,45,6,Debit Card,3,10.3,No
+1824,22,Male,Standard,1966.61,32,6,Debit Card,3,11.2,Yes
+1825,55,Female,Premium,442.55,2,8,UPI,2,20.2,Yes
+1826,20,Female,Standard,766.65,32,3,Net Banking,1,17.4,No
+1827,40,Female,Standard,1073.9,45,6,Credit Card,4,12.4,No
+1828,54,Female,Basic,1060.4,9,8,Net Banking,1,32.5,Yes
+1829,54,Female,Standard,1048.46,30,4,UPI,4,19.8,No
+1830,27,Male,Standard,516.41,20,1,Credit Card,3,26.5,No
+1831,27,Male,Basic,460.88,38,4,UPI,1,8.4,No
+1832,36,Female,Standard,658.58,60,3,Debit Card,1,21.8,No
+1833,34,Female,Basic,1846.15,1,7,UPI,3,13.4,Yes
+1834,38,Female,Premium,403.5,60,4,Debit Card,1,21.5,No
+1835,31,Female,Standard,1563.37,57,8,Net Banking,4,31.5,Yes
+1836,26,Female,Premium,1563.59,5,8,Credit Card,1,31.0,Yes
+1837,63,Male,Basic,1657.59,35,2,Credit Card,4,14.8,Yes
+1838,18,Male,Premium,1795.91,36,9,Net Banking,2,28.1,Yes
+1839,68,Male,Standard,673.47,1,5,Debit Card,1,37.7,Yes
+1840,62,Male,Premium,604.21,14,5,Credit Card,4,25.4,No
+1841,30,Female,Basic,1037.91,9,3,UPI,3,6.8,No
+1842,21,Male,Standard,677.16,30,10,Debit Card,2,27.5,No
+1843,18,Female,Premium,1521.76,24,9,Credit Card,1,5.1,Yes
+1844,66,Female,Basic,1344.69,4,2,UPI,4,35.0,No
+1845,57,Female,Basic,1774.98,50,0,UPI,1,21.1,Yes
+1846,49,Male,Standard,348.93,14,6,Credit Card,4,16.0,No
+1847,51,Female,Standard,1847.15,25,4,Net Banking,1,3.2,Yes
+1848,45,Male,Basic,728.03,4,9,Net Banking,2,15.9,Yes
+1849,48,Male,Basic,1083.25,25,6,Credit Card,2,36.2,No
+1850,25,Female,Basic,989.5,10,0,UPI,1,1.8,Yes
+1851,56,Female,Premium,1568.56,35,7,Net Banking,1,19.5,Yes
+1852,43,Female,Standard,956.6,55,2,Net Banking,5,37.3,No
+1853,51,Male,Premium,1898.4,7,6,Net Banking,1,16.4,Yes
+1854,20,Female,Premium,1824.56,42,2,Debit Card,1,17.7,Yes
+1855,67,Male,Standard,1769.89,13,2,Net Banking,2,23.6,Yes
+1856,29,Female,Basic,328.26,4,9,Credit Card,1,19.1,Yes
+1857,18,Female,Basic,1737.66,50,8,Credit Card,3,7.6,Yes
+1858,61,Male,Basic,1606.94,43,1,Debit Card,1,1.7,Yes
+1859,22,Male,Premium,386.32,57,3,Debit Card,5,24.8,No
+1860,47,Male,Standard,393.35,36,5,Credit Card,4,36.9,No
+1861,47,Male,Basic,382.09,56,2,Debit Card,2,5.1,No
+1862,34,Male,Basic,220.4,14,9,Net Banking,3,9.2,Yes
+1863,65,Male,Standard,1187.54,18,9,UPI,4,15.4,No
+1864,64,Female,Standard,1952.11,8,6,UPI,3,32.5,Yes
+1865,40,Female,Basic,989.63,32,6,UPI,2,11.5,No
+1866,32,Male,Premium,1173.36,27,4,Credit Card,5,35.4,No
+1867,54,Female,Standard,1942.35,42,2,Debit Card,2,3.1,Yes
+1868,38,Male,Basic,659.33,37,1,UPI,3,37.7,No
+1869,31,Female,Premium,1745.25,23,3,Net Banking,3,22.9,Yes
+1870,19,Female,Basic,1183.5,7,3,Net Banking,2,26.7,Yes
+1871,28,Male,Premium,1225.06,12,10,Net Banking,1,15.3,No
+1872,68,Male,Premium,817.71,25,7,Debit Card,2,31.5,No
+1873,56,Male,Standard,1210.85,3,7,UPI,5,7.5,Yes
+1874,55,Female,Premium,331.66,26,4,Net Banking,2,2.9,No
+1875,51,Male,Basic,1576.36,4,5,Debit Card,4,16.4,Yes
+1876,55,Female,Premium,712.44,42,7,Net Banking,1,34.3,No
+1877,67,Male,Standard,1797.69,36,0,UPI,4,30.4,Yes
+1878,51,Female,Standard,862.13,15,4,UPI,2,21.2,No
+1879,35,Female,Premium,457.08,32,3,UPI,1,23.3,No
+1880,47,Male,Premium,1452.59,29,3,UPI,4,6.1,No
+1881,32,Female,Premium,496.24,10,10,UPI,4,33.8,No
+1882,44,Female,Basic,1556.62,21,1,Net Banking,1,31.7,Yes
+1883,68,Male,Premium,1942.6,54,9,UPI,1,26.6,Yes
+1884,51,Female,Standard,1603.2,16,0,Net Banking,3,19.2,Yes
+1885,69,Male,Premium,240.41,47,5,UPI,1,38.6,No
+1886,55,Male,Standard,1279.79,19,6,Net Banking,2,35.3,No
+1887,50,Male,Basic,1451.74,29,4,UPI,5,26.1,No
+1888,41,Male,Basic,1685.82,52,7,Net Banking,3,15.5,Yes
+1889,32,Female,Standard,300.8,51,8,UPI,1,25.1,No
+1890,47,Female,Premium,1064.19,18,10,Debit Card,5,23.4,No
+1891,59,Female,Basic,1163.67,58,10,Net Banking,3,16.4,No
+1892,68,Male,Standard,504.42,44,1,Debit Card,2,13.0,No
+1893,34,Female,Basic,780.41,57,10,Net Banking,5,16.9,No
+1894,22,Female,Premium,992.4,16,3,Net Banking,1,23.4,No
+1895,46,Male,Standard,1699.78,1,10,Net Banking,1,17.7,Yes
+1896,21,Male,Basic,1872.93,48,8,Credit Card,2,11.3,Yes
+1897,27,Female,Basic,1331.16,2,4,UPI,3,30.7,No
+1898,34,Male,Basic,910.9,56,2,Debit Card,5,21.7,No
+1899,27,Male,Standard,657.26,15,5,Debit Card,2,3.6,No
+1900,34,Male,Basic,1967.84,39,2,Net Banking,3,15.4,Yes
+1901,37,Male,Basic,1969.44,28,4,Debit Card,4,35.5,Yes
+1902,41,Female,Premium,1864.96,1,2,Debit Card,4,30.5,Yes
+1903,22,Male,Premium,1614.2,5,5,Debit Card,3,13.6,Yes
+1904,51,Male,Standard,786.4,42,9,Debit Card,1,37.6,No
+1905,23,Male,Premium,1670.6,22,4,Credit Card,1,4.0,Yes
+1906,19,Male,Basic,935.83,53,8,Net Banking,4,38.5,No
+1907,30,Male,Standard,788.19,36,2,Debit Card,1,10.6,No
+1908,60,Male,Standard,1540.76,46,5,Credit Card,1,1.4,Yes
+1909,60,Male,Standard,343.38,13,7,Credit Card,3,17.9,No
+1910,65,Male,Basic,287.41,1,6,Net Banking,3,15.0,No
+1911,28,Female,Standard,1006.32,16,5,UPI,1,22.0,No
+1912,68,Male,Standard,1002.15,55,1,UPI,3,32.1,No
+1913,64,Female,Standard,1812.16,41,6,UPI,5,33.9,Yes
+1914,40,Male,Basic,427.08,22,7,Debit Card,4,16.6,No
+1915,33,Male,Basic,421.91,32,0,Net Banking,5,17.8,No
+1916,48,Male,Basic,465.41,16,8,UPI,5,6.8,Yes
+1917,28,Male,Basic,253.53,51,3,Debit Card,1,2.9,No
+1918,33,Female,Standard,329.12,15,7,Net Banking,1,26.0,No
+1919,25,Male,Basic,1387.77,58,9,Debit Card,5,3.5,Yes
+1920,21,Male,Premium,976.85,46,6,UPI,5,29.6,No
+1921,57,Female,Basic,1574.49,52,9,UPI,2,22.0,Yes
+1922,21,Female,Basic,1986.68,42,6,Credit Card,2,8.7,Yes
+1923,42,Male,Standard,1386.26,53,1,Credit Card,4,22.0,No
+1924,20,Female,Basic,290.82,12,0,Net Banking,5,8.1,No
+1925,49,Female,Standard,388.21,60,3,Debit Card,3,18.1,No
+1926,20,Female,Standard,1785.81,1,1,Debit Card,2,32.2,Yes
+1927,44,Male,Basic,1149.49,53,7,UPI,1,19.0,No
+1928,46,Male,Basic,1684.71,17,9,UPI,5,6.8,Yes
+1929,49,Male,Basic,1741.9,41,6,Net Banking,3,29.2,Yes
+1930,67,Female,Basic,1869.81,55,7,Credit Card,3,8.3,Yes
+1931,68,Male,Basic,1909.69,51,10,UPI,3,29.8,Yes
+1932,36,Female,Basic,1198.69,57,5,Debit Card,1,19.7,No
+1933,38,Male,Basic,813.84,50,0,UPI,2,18.7,No
+1934,22,Male,Standard,1931.36,28,8,Credit Card,3,34.2,Yes
+1935,35,Female,Standard,1185.33,7,5,Debit Card,2,28.6,Yes
+1936,45,Male,Standard,315.65,9,9,Credit Card,4,2.3,Yes
+1937,59,Female,Basic,1357.0,22,0,Net Banking,1,12.6,No
+1938,39,Female,Basic,1257.83,26,0,Net Banking,2,35.0,No
+1939,38,Male,Premium,1812.43,53,7,Credit Card,2,1.7,Yes
+1940,23,Female,Standard,1375.74,12,5,Debit Card,3,22.3,No
+1941,18,Male,Premium,828.29,7,7,Credit Card,3,29.4,No
+1942,22,Male,Basic,1939.21,46,7,UPI,1,25.3,Yes
+1943,58,Female,Standard,1642.92,47,10,UPI,2,30.7,Yes
+1944,29,Male,Standard,1334.75,15,7,Credit Card,5,29.3,No
+1945,43,Female,Basic,727.27,38,9,UPI,3,28.0,No
+1946,63,Male,Standard,872.37,21,6,Credit Card,3,33.0,No
+1947,51,Male,Standard,1405.95,14,6,UPI,4,26.2,No
+1948,66,Male,Basic,329.57,2,9,Credit Card,1,16.7,Yes
+1949,31,Male,Basic,662.03,8,3,UPI,2,19.4,Yes
+1950,43,Male,Premium,1485.02,45,8,Debit Card,2,29.0,No
+1951,62,Female,Premium,1064.03,55,1,Debit Card,2,35.2,No
+1952,44,Female,Basic,924.31,6,10,UPI,3,11.6,No
+1953,26,Female,Basic,472.62,37,8,Credit Card,1,14.3,No
+1954,43,Female,Basic,995.33,37,9,UPI,2,37.3,No
+1955,64,Female,Standard,1587.25,57,2,Net Banking,5,23.6,Yes
+1956,39,Female,Basic,675.22,33,1,Net Banking,4,8.0,No
+1957,64,Male,Premium,209.72,41,3,Credit Card,4,26.9,No
+1958,47,Male,Basic,1403.31,6,4,UPI,2,39.6,Yes
+1959,60,Female,Basic,1950.73,52,1,UPI,3,33.1,Yes
+1960,65,Female,Standard,1292.29,26,0,Debit Card,4,30.1,No
+1961,34,Male,Premium,415.86,39,9,Credit Card,4,9.1,Yes
+1962,43,Male,Standard,777.32,41,10,Net Banking,4,35.2,No
+1963,53,Male,Standard,1761.75,37,4,Net Banking,4,21.5,Yes
+1964,18,Female,Premium,618.62,14,8,Credit Card,2,35.7,No
+1965,25,Female,Basic,1293.85,37,4,Net Banking,1,13.9,No
+1966,66,Female,Premium,924.81,8,10,Credit Card,1,3.4,Yes
+1967,52,Male,Basic,574.12,39,9,Net Banking,3,19.6,No
+1968,69,Male,Premium,1664.13,13,8,Net Banking,5,11.5,Yes
+1969,32,Female,Standard,1537.1,13,9,Credit Card,1,28.9,Yes
+1970,64,Female,Basic,1390.86,40,5,Credit Card,5,38.3,No
+1971,39,Male,Premium,625.41,43,2,Net Banking,1,27.9,No
+1972,31,Male,Basic,376.14,28,3,Net Banking,1,35.6,No
+1973,43,Male,Basic,1237.09,58,3,Debit Card,3,18.7,No
+1974,45,Male,Standard,1196.62,18,0,UPI,4,31.1,No
+1975,40,Female,Basic,539.09,57,2,Credit Card,3,33.9,No
+1976,31,Male,Standard,301.24,19,2,Credit Card,1,28.7,No
+1977,41,Male,Basic,345.28,38,0,UPI,4,20.8,No
+1978,19,Male,Basic,1986.99,32,8,Debit Card,4,25.4,Yes
+1979,62,Female,Basic,1610.45,22,10,Net Banking,4,28.3,Yes
+1980,43,Female,Basic,1859.58,2,0,Net Banking,5,10.9,Yes
+1981,31,Male,Standard,551.1,60,8,Debit Card,1,32.6,No
+1982,68,Male,Premium,1929.02,13,0,Debit Card,2,38.1,Yes
+1983,24,Male,Premium,456.78,23,1,UPI,3,19.1,No
+1984,20,Female,Premium,1116.35,25,1,UPI,5,28.3,No
+1985,64,Female,Basic,1693.45,28,5,Net Banking,3,29.7,Yes
+1986,40,Female,Standard,829.65,58,6,Debit Card,2,26.8,No
+1987,63,Male,Basic,964.69,11,10,Debit Card,4,22.3,No
+1988,60,Female,Basic,430.73,33,0,Net Banking,2,35.4,No
+1989,64,Male,Standard,421.26,24,2,Net Banking,3,18.5,No
+1990,62,Male,Basic,1315.22,2,1,Net Banking,2,3.4,Yes
+1991,35,Male,Basic,1415.96,30,7,Net Banking,1,33.9,No
+1992,55,Female,Premium,1599.2,17,8,Net Banking,2,27.3,Yes
+1993,52,Male,Standard,1202.03,40,1,UPI,1,34.1,No
+1994,68,Female,Standard,1362.37,34,1,Net Banking,2,6.4,No
+1995,32,Female,Basic,224.33,38,9,Debit Card,1,2.2,Yes
+1996,42,Male,Basic,491.91,22,8,Credit Card,1,37.4,No
+1997,54,Male,Premium,1972.85,5,3,UPI,2,6.8,Yes
+1998,45,Female,Basic,336.79,48,4,Debit Card,5,32.6,No
+1999,27,Male,Standard,1421.82,40,10,Credit Card,4,33.1,No
+2000,56,Female,Basic,516.95,51,8,UPI,4,28.6,No
+2001,34,Male,Standard,1490.09,16,5,Net Banking,4,6.1,No
+2002,56,Female,Basic,1470.78,13,9,UPI,1,27.0,No
+2003,39,Female,Premium,621.56,26,8,Net Banking,4,35.7,No
+2004,43,Female,Premium,685.34,31,8,Net Banking,1,17.6,No
+2005,61,Female,Premium,1378.59,52,6,Net Banking,5,17.1,No
+2006,42,Male,Basic,902.15,39,9,Credit Card,2,18.3,No
+2007,34,Male,Premium,550.19,48,8,UPI,2,4.2,Yes
+2008,30,Female,Standard,1517.02,23,4,Net Banking,1,35.8,Yes
+2009,37,Female,Basic,477.47,48,4,Debit Card,1,34.9,No
+2010,42,Male,Standard,1740.16,12,7,UPI,5,39.9,Yes
+2011,21,Male,Basic,1126.41,14,9,Debit Card,4,23.8,No
+2012,27,Male,Basic,390.26,56,3,Credit Card,5,30.3,No
+2013,20,Male,Standard,1449.33,18,8,Credit Card,2,8.9,Yes
+2014,58,Male,Basic,1134.49,27,6,UPI,2,27.0,No
+2015,62,Male,Standard,736.5,28,6,Credit Card,4,26.3,No
+2016,35,Female,Basic,960.57,18,2,Credit Card,2,36.1,No
+2017,64,Male,Premium,737.01,16,3,UPI,1,33.4,No
+2018,53,Male,Premium,673.45,52,6,Debit Card,2,37.6,No
+2019,64,Female,Premium,494.5,16,10,Net Banking,3,34.9,No
+2020,39,Male,Basic,852.98,13,10,UPI,4,34.9,No
+2021,51,Male,Basic,651.78,58,4,UPI,4,3.5,No
+2022,64,Male,Standard,1430.18,29,2,Net Banking,4,34.0,No
+2023,25,Male,Basic,1430.98,9,0,Debit Card,3,24.7,No
+2024,57,Male,Basic,1103.31,26,6,Net Banking,5,15.8,No
+2025,66,Female,Standard,1600.3,28,5,Net Banking,1,3.2,Yes
+2026,61,Male,Standard,1714.41,41,9,Debit Card,4,27.4,Yes
+2027,36,Female,Premium,1243.58,13,6,Debit Card,2,13.8,No
+2028,59,Female,Basic,1314.08,36,1,Net Banking,1,19.2,No
+2029,58,Male,Basic,709.19,9,3,Net Banking,2,27.6,Yes
+2030,54,Female,Basic,1810.76,47,1,UPI,1,36.6,Yes
+2031,23,Male,Premium,243.57,14,7,Debit Card,1,33.2,No
+2032,69,Female,Premium,827.48,51,6,Credit Card,2,18.6,No
+2033,43,Female,Premium,1499.24,12,0,Debit Card,2,16.1,No
+2034,51,Male,Premium,344.16,53,1,Net Banking,1,10.4,No
+2035,62,Male,Standard,529.71,58,1,Net Banking,4,15.5,No
+2036,23,Male,Standard,1260.71,57,3,Net Banking,2,5.3,No
+2037,54,Male,Basic,1207.99,32,2,Net Banking,3,38.9,No
+2038,50,Male,Standard,1530.07,38,0,Credit Card,3,23.4,Yes
+2039,39,Female,Standard,1662.7,3,1,Debit Card,1,6.0,Yes
+2040,38,Female,Standard,431.44,58,10,Credit Card,5,14.8,No
+2041,23,Female,Premium,233.09,57,8,Credit Card,1,22.3,No
+2042,23,Female,Premium,1441.35,54,0,Net Banking,1,21.8,No
+2043,65,Female,Premium,742.51,52,8,Credit Card,4,2.4,Yes
+2044,21,Female,Premium,1326.77,16,6,Net Banking,4,38.1,No
+2045,47,Female,Standard,470.98,20,1,Net Banking,5,11.7,No
+2046,28,Male,Basic,1044.27,32,1,Net Banking,5,1.6,No
+2047,47,Male,Basic,1107.96,56,4,Credit Card,5,4.0,No
+2048,48,Female,Standard,1253.14,23,4,Net Banking,5,23.6,No
+2049,41,Female,Standard,1123.71,17,3,Credit Card,5,6.4,No
+2050,26,Male,Basic,1092.24,16,9,Debit Card,1,2.6,Yes
+2051,20,Male,Premium,798.92,38,9,Net Banking,1,15.8,No
+2052,68,Male,Basic,328.12,8,2,UPI,3,25.3,No
+2053,48,Male,Basic,361.14,19,3,UPI,3,5.4,No
+2054,57,Female,Standard,980.8,30,9,UPI,2,13.2,No
+2055,54,Male,Basic,840.43,57,3,UPI,1,17.3,No
+2056,53,Female,Basic,1129.04,58,1,UPI,5,7.2,No
+2057,41,Female,Basic,748.71,34,4,Credit Card,2,20.7,No
+2058,48,Female,Premium,1438.24,14,4,Debit Card,4,4.3,No
+2059,23,Male,Standard,1755.12,22,4,Credit Card,1,2.8,Yes
+2060,19,Male,Standard,737.95,44,10,Net Banking,3,21.3,No
+2061,37,Female,Standard,547.37,17,10,Debit Card,1,10.7,No
+2062,45,Female,Basic,409.13,60,9,Debit Card,1,4.7,Yes
+2063,28,Female,Premium,1309.26,59,0,Debit Card,1,17.5,No
+2064,21,Male,Basic,998.94,15,5,Debit Card,1,36.7,No
+2065,32,Female,Premium,538.43,50,10,UPI,4,29.2,No
+2066,23,Male,Standard,1375.65,48,1,Net Banking,3,32.8,No
+2067,66,Female,Premium,467.27,32,6,Debit Card,1,35.0,No
+2068,47,Female,Basic,1197.74,13,3,Debit Card,4,38.9,No
+2069,55,Female,Standard,1148.87,21,4,UPI,2,30.8,No
+2070,68,Male,Basic,1521.61,49,4,Credit Card,1,24.7,Yes
+2071,19,Male,Basic,299.2,40,4,Credit Card,4,15.3,No
+2072,32,Female,Standard,1798.17,33,1,Credit Card,5,8.1,Yes
+2073,28,Male,Basic,1465.39,57,4,Net Banking,2,27.8,No
+2074,25,Female,Standard,589.03,58,2,Credit Card,3,39.8,No
+2075,43,Male,Basic,530.13,27,3,Debit Card,1,19.2,No
+2076,68,Male,Basic,976.99,35,1,UPI,1,29.2,No
+2077,62,Male,Premium,1671.62,16,3,UPI,4,20.3,Yes
+2078,61,Female,Standard,1717.31,28,8,Credit Card,3,17.8,Yes
+2079,22,Male,Standard,1136.82,34,7,UPI,5,17.0,No
+2080,23,Male,Standard,1749.46,47,10,Debit Card,2,20.7,Yes
+2081,43,Female,Premium,209.8,1,2,Credit Card,3,15.3,No
+2082,21,Female,Basic,263.31,41,0,Debit Card,1,30.2,No
+2083,36,Female,Standard,1841.28,48,0,Net Banking,4,35.1,Yes
+2084,37,Female,Premium,1595.6,31,5,Debit Card,5,35.4,Yes
+2085,50,Male,Standard,1011.27,36,2,Debit Card,4,9.9,No
+2086,37,Male,Standard,1556.5,44,3,Debit Card,2,35.9,Yes
+2087,66,Male,Standard,1920.15,33,0,Debit Card,3,14.3,Yes
+2088,29,Male,Standard,1589.76,33,7,Net Banking,4,13.1,Yes
+2089,64,Male,Standard,1716.27,39,0,Credit Card,4,29.3,Yes
+2090,18,Female,Basic,1569.09,18,4,Debit Card,1,12.9,Yes
+2091,43,Male,Basic,502.78,23,5,Credit Card,4,3.1,No
+2092,31,Male,Premium,1700.43,60,1,UPI,5,15.6,Yes
+2093,55,Male,Basic,551.2,23,6,Debit Card,3,29.1,No
+2094,54,Female,Standard,1806.7,15,6,Debit Card,2,13.8,Yes
+2095,28,Female,Basic,1025.57,26,0,UPI,4,25.6,No
+2096,53,Male,Standard,1418.56,30,3,Credit Card,5,26.7,No
+2097,30,Female,Basic,1095.03,25,3,Net Banking,2,29.6,No
+2098,60,Female,Basic,369.18,45,4,Debit Card,5,36.0,No
+2099,20,Female,Premium,723.3,16,0,UPI,4,17.9,No
+2100,50,Female,Premium,1970.72,39,0,UPI,4,7.5,Yes
+2101,23,Female,Standard,1929.29,48,6,Debit Card,3,13.4,Yes
+2102,67,Female,Standard,776.88,45,8,Credit Card,1,17.9,No
+2103,27,Female,Standard,1993.33,14,0,Credit Card,5,28.8,Yes
+2104,22,Male,Standard,1721.99,17,1,Debit Card,1,1.5,Yes
+2105,40,Male,Standard,1299.73,12,5,UPI,1,13.3,No
+2106,27,Female,Basic,272.22,29,5,Debit Card,2,31.4,No
+2107,61,Male,Standard,1822.6,32,1,Net Banking,2,27.2,Yes
+2108,19,Male,Premium,1203.37,56,8,Net Banking,5,29.5,No
+2109,30,Female,Premium,1763.26,24,3,Credit Card,1,32.7,Yes
+2110,57,Male,Basic,1701.97,52,6,Net Banking,3,31.5,Yes
+2111,19,Female,Standard,1699.41,13,5,UPI,1,27.6,Yes
+2112,37,Female,Standard,1456.71,56,10,Net Banking,2,18.1,No
+2113,18,Female,Standard,724.55,20,10,Debit Card,1,39.4,No
+2114,54,Male,Basic,805.09,15,2,UPI,4,23.2,No
+2115,26,Male,Standard,755.24,56,7,Credit Card,4,8.9,Yes
+2116,34,Male,Basic,236.08,53,6,Credit Card,3,12.4,No
+2117,26,Male,Basic,1248.62,4,8,Net Banking,5,28.0,No
+2118,28,Female,Standard,1457.9,54,2,Credit Card,1,37.1,No
+2119,32,Female,Standard,1736.96,34,0,Debit Card,4,8.0,Yes
+2120,41,Male,Standard,452.3,28,1,UPI,5,4.2,No
+2121,55,Female,Premium,1179.53,50,10,Debit Card,4,35.4,No
+2122,52,Female,Basic,214.41,2,0,Debit Card,5,36.7,No
+2123,47,Male,Basic,371.17,57,10,Debit Card,5,11.8,No
+2124,48,Female,Standard,297.58,47,4,Debit Card,4,15.7,No
+2125,66,Male,Basic,1505.86,30,9,UPI,2,26.7,Yes
+2126,22,Female,Basic,345.91,26,1,UPI,5,13.9,No
+2127,61,Male,Basic,1489.62,51,2,Debit Card,1,35.2,No
+2128,67,Female,Basic,649.32,47,7,Debit Card,4,5.2,Yes
+2129,31,Female,Premium,1779.88,26,9,Credit Card,2,2.5,Yes
+2130,28,Male,Basic,1663.67,20,4,Credit Card,4,9.1,Yes
+2131,26,Male,Standard,1924.09,42,3,UPI,3,12.2,Yes
+2132,51,Male,Basic,1790.77,28,4,Credit Card,1,5.4,Yes
+2133,29,Male,Standard,1879.99,56,9,UPI,3,3.6,Yes
+2134,52,Female,Basic,1745.74,20,5,UPI,5,30.5,Yes
+2135,52,Female,Standard,1448.09,11,6,Net Banking,5,7.4,No
+2136,18,Male,Standard,506.47,58,8,UPI,3,36.6,No
+2137,57,Female,Basic,689.07,10,0,Credit Card,3,15.4,No
+2138,39,Male,Standard,582.91,23,3,Net Banking,5,27.2,No
+2139,46,Male,Basic,1286.45,37,8,Credit Card,2,9.8,Yes
+2140,25,Female,Standard,1106.52,41,4,UPI,1,10.4,No
+2141,28,Female,Basic,1760.74,52,7,UPI,4,23.4,Yes
+2142,58,Male,Premium,1914.81,19,0,Debit Card,3,22.9,Yes
+2143,54,Male,Basic,928.75,45,3,UPI,1,31.0,No
+2144,31,Male,Standard,1111.43,18,8,Net Banking,4,30.6,No
+2145,47,Female,Basic,1948.73,49,0,UPI,4,27.2,Yes
+2146,52,Female,Basic,697.23,27,0,Debit Card,3,18.5,No
+2147,38,Female,Standard,1626.3,6,3,UPI,2,35.7,Yes
+2148,54,Female,Premium,605.43,10,2,UPI,2,25.3,Yes
+2149,22,Male,Basic,1426.63,2,6,UPI,1,39.6,Yes
+2150,36,Male,Basic,656.51,24,10,Debit Card,1,33.0,No
+2151,31,Male,Basic,1790.72,38,2,Credit Card,5,2.7,Yes
+2152,43,Male,Basic,1210.66,28,0,UPI,2,13.5,No
+2153,21,Male,Basic,534.68,28,10,Net Banking,1,23.3,No
+2154,42,Male,Standard,603.86,53,9,Debit Card,5,29.1,No
+2155,62,Female,Basic,1088.93,45,1,Net Banking,4,22.5,No
+2156,59,Female,Basic,1930.88,50,9,UPI,1,31.7,Yes
+2157,42,Male,Standard,1585.36,39,3,Debit Card,5,12.0,Yes
+2158,35,Male,Basic,1078.96,2,0,UPI,2,8.2,Yes
+2159,57,Female,Basic,807.89,46,0,Net Banking,4,3.1,No
+2160,25,Female,Basic,1188.68,5,7,Debit Card,1,23.4,Yes
+2161,56,Female,Standard,1547.05,50,6,Credit Card,2,27.9,Yes
+2162,57,Female,Basic,1611.07,11,7,Credit Card,4,13.7,Yes
+2163,31,Male,Standard,784.3,10,3,Credit Card,3,24.9,No
+2164,49,Male,Basic,1498.09,43,5,UPI,2,3.0,No
+2165,68,Male,Standard,1384.02,59,2,Debit Card,3,4.9,No
+2166,55,Male,Basic,1926.4,2,10,Net Banking,1,28.4,Yes
+2167,50,Male,Standard,1875.96,15,7,Net Banking,5,15.4,Yes
+2168,40,Female,Premium,1620.88,39,3,UPI,1,27.2,Yes
+2169,32,Male,Standard,1502.11,41,2,UPI,2,33.4,Yes
+2170,50,Female,Basic,693.27,37,3,Net Banking,3,34.3,No
+2171,42,Male,Basic,1722.74,7,5,Debit Card,3,7.7,Yes
+2172,34,Male,Basic,969.51,20,10,UPI,4,20.0,No
+2173,50,Male,Basic,690.03,34,6,Debit Card,1,29.6,No
+2174,64,Male,Basic,891.49,35,6,Net Banking,1,31.2,No
+2175,19,Male,Premium,1704.68,34,3,Debit Card,2,31.6,Yes
+2176,31,Female,Basic,467.54,53,7,Credit Card,3,9.9,Yes
+2177,57,Female,Standard,1021.09,22,6,Net Banking,2,8.5,No
+2178,57,Female,Standard,1086.24,31,1,Credit Card,2,24.0,No
+2179,68,Male,Standard,265.93,23,7,Net Banking,3,29.9,No
+2180,56,Male,Basic,552.34,19,8,Credit Card,2,13.4,No
+2181,68,Female,Premium,1688.14,4,4,Debit Card,3,5.1,Yes
+2182,23,Male,Basic,1695.38,24,3,Net Banking,2,29.0,Yes
+2183,23,Male,Standard,726.35,20,3,Net Banking,5,12.7,No
+2184,20,Female,Premium,1774.82,39,3,Credit Card,2,7.5,Yes
+2185,24,Male,Standard,1589.21,28,5,Debit Card,2,6.8,Yes
+2186,68,Female,Standard,952.23,54,10,Net Banking,5,13.3,No
+2187,25,Male,Basic,1547.13,39,3,UPI,1,24.1,Yes
+2188,59,Female,Basic,1930.4,17,6,Credit Card,3,15.0,Yes
+2189,69,Male,Standard,1026.15,19,6,Net Banking,4,1.8,No
+2190,32,Male,Basic,629.17,54,4,Debit Card,5,4.8,No
+2191,64,Female,Premium,1895.27,48,4,Debit Card,1,12.3,Yes
+2192,46,Male,Basic,1286.74,35,9,Debit Card,2,26.7,No
+2193,50,Male,Basic,389.48,32,7,Debit Card,1,4.8,Yes
+2194,69,Female,Basic,1230.83,47,6,Credit Card,5,22.9,No
+2195,47,Male,Basic,1101.05,46,6,Net Banking,2,5.7,No
+2196,56,Female,Standard,1740.06,47,5,Credit Card,1,9.3,Yes
+2197,44,Male,Standard,1155.25,46,6,Credit Card,4,7.7,No
+2198,53,Male,Standard,659.42,39,6,Debit Card,3,3.6,No
+2199,46,Male,Premium,1416.16,57,9,UPI,3,27.2,No
+2200,55,Male,Premium,1176.64,35,1,Debit Card,5,19.1,No
+2201,50,Female,Premium,619.48,30,9,UPI,2,33.4,No
+2202,54,Male,Basic,1232.53,17,1,Credit Card,2,4.9,No
+2203,44,Female,Standard,1678.76,42,9,Debit Card,3,6.6,Yes
+2204,50,Male,Basic,251.43,47,6,Debit Card,1,13.0,No
+2205,21,Male,Basic,1335.53,29,9,Credit Card,2,30.9,No
+2206,39,Male,Standard,829.25,6,6,Debit Card,4,12.9,No
+2207,19,Male,Basic,726.81,60,6,Net Banking,4,16.9,No
+2208,27,Female,Basic,906.66,17,4,UPI,2,12.8,No
+2209,22,Female,Basic,815.64,17,0,UPI,2,4.1,No
+2210,27,Female,Basic,1698.03,14,1,UPI,3,37.6,Yes
+2211,50,Female,Premium,694.64,24,8,Debit Card,5,22.4,No
+2212,55,Male,Basic,1519.68,57,7,Net Banking,3,31.7,Yes
+2213,30,Female,Basic,369.31,50,7,Debit Card,5,26.7,No
+2214,48,Female,Standard,1912.51,57,9,UPI,4,21.1,Yes
+2215,64,Male,Basic,1320.17,37,0,Debit Card,5,4.5,No
+2216,53,Male,Premium,1472.09,40,5,UPI,3,26.1,No
+2217,62,Male,Basic,736.47,39,8,Credit Card,2,7.1,Yes
+2218,41,Male,Standard,941.77,55,7,UPI,5,17.2,No
+2219,69,Female,Standard,602.8,32,2,Credit Card,3,25.5,No
+2220,32,Female,Premium,1878.56,36,3,Credit Card,4,31.5,Yes
+2221,46,Male,Standard,1078.59,50,2,Credit Card,5,27.7,No
+2222,25,Male,Premium,1334.81,37,5,UPI,4,27.2,No
+2223,22,Male,Basic,1521.69,48,8,Net Banking,4,6.8,Yes
+2224,46,Female,Basic,867.99,14,7,UPI,1,14.5,No
+2225,64,Female,Basic,1496.18,27,9,Debit Card,5,2.7,Yes
+2226,21,Male,Premium,1416.79,59,3,Debit Card,3,29.1,No
+2227,29,Male,Basic,1470.19,19,1,Net Banking,5,38.2,No
+2228,62,Female,Basic,1080.61,31,7,Net Banking,5,11.3,No
+2229,19,Male,Basic,889.29,46,7,Net Banking,4,4.4,Yes
+2230,44,Male,Basic,599.75,9,10,Credit Card,4,19.5,No
+2231,48,Female,Basic,1684.33,38,5,Net Banking,4,34.4,Yes
+2232,68,Male,Premium,1295.03,17,7,Net Banking,4,22.5,No
+2233,68,Female,Standard,999.83,19,8,Net Banking,3,2.8,Yes
+2234,53,Male,Standard,1899.19,44,0,UPI,2,39.0,Yes
+2235,53,Male,Standard,286.11,4,8,Debit Card,1,33.3,Yes
+2236,43,Female,Basic,1730.31,48,1,Debit Card,4,6.1,Yes
+2237,60,Female,Basic,1995.65,57,0,Net Banking,4,37.0,Yes
+2238,44,Male,Basic,1796.5,11,7,Debit Card,1,18.6,Yes
+2239,22,Female,Basic,1658.79,22,7,UPI,4,15.5,Yes
+2240,37,Male,Standard,873.75,4,10,Debit Card,2,19.0,Yes
+2241,28,Male,Basic,616.37,17,3,Credit Card,5,33.5,No
+2242,27,Female,Basic,1522.73,8,7,UPI,1,26.7,Yes
+2243,57,Male,Standard,748.24,46,6,Debit Card,3,3.3,No
+2244,55,Male,Premium,516.87,59,1,Debit Card,1,38.3,No
+2245,23,Female,Premium,1615.75,34,4,UPI,2,6.8,Yes
+2246,25,Female,Premium,762.58,11,9,Debit Card,3,30.1,No
+2247,40,Male,Premium,1846.0,31,3,Debit Card,5,25.8,Yes
+2248,64,Female,Basic,1713.14,11,2,Net Banking,4,8.3,Yes
+2249,43,Female,Premium,1725.75,56,0,Credit Card,1,7.7,Yes
+2250,63,Female,Basic,1588.83,54,4,UPI,3,34.9,Yes
+2251,60,Female,Standard,1785.59,56,9,Net Banking,1,17.4,Yes
+2252,29,Male,Standard,1650.34,38,7,Debit Card,5,26.5,Yes
+2253,43,Male,Basic,1284.52,53,8,UPI,1,20.7,No
+2254,30,Male,Premium,732.48,21,6,UPI,3,29.4,No
+2255,57,Female,Premium,1798.78,46,10,Credit Card,2,19.7,Yes
+2256,35,Female,Basic,1713.09,30,0,Credit Card,3,12.2,Yes
+2257,42,Female,Premium,1051.18,10,0,UPI,1,15.2,Yes
+2258,50,Female,Basic,270.34,26,0,Credit Card,5,34.5,No
+2259,64,Female,Standard,1349.38,27,1,Credit Card,4,19.3,No
+2260,57,Female,Standard,291.07,8,0,Debit Card,4,9.3,No
+2261,60,Female,Standard,1867.3,39,3,Credit Card,5,37.4,Yes
+2262,29,Male,Premium,1930.94,8,9,Credit Card,1,32.1,Yes
+2263,61,Male,Premium,541.08,60,8,Net Banking,5,3.2,Yes
+2264,53,Female,Premium,1417.5,8,3,Debit Card,1,40.0,Yes
+2265,65,Female,Basic,366.08,55,3,Debit Card,3,28.1,No
+2266,21,Female,Premium,1513.13,34,6,UPI,2,7.3,Yes
+2267,22,Male,Basic,825.12,59,10,Credit Card,1,10.2,No
+2268,54,Male,Premium,1425.89,16,8,Net Banking,4,28.0,No
+2269,25,Female,Basic,871.18,41,6,Net Banking,4,31.4,No
+2270,59,Female,Basic,462.02,13,0,Debit Card,2,10.3,No
+2271,66,Male,Standard,931.0,23,0,Credit Card,1,11.0,No
+2272,45,Male,Basic,402.81,12,3,Net Banking,2,13.0,No
+2273,48,Male,Basic,1238.39,27,3,UPI,3,24.3,No
+2274,26,Male,Basic,273.71,22,0,Credit Card,2,7.7,No
+2275,68,Female,Basic,1149.18,32,5,Credit Card,3,5.1,No
+2276,46,Male,Basic,1795.46,57,9,Credit Card,4,27.5,Yes
+2277,31,Male,Basic,1708.17,49,1,Net Banking,3,31.4,Yes
+2278,57,Female,Standard,1789.01,27,10,Debit Card,1,20.5,Yes
+2279,58,Male,Basic,1859.69,2,4,Debit Card,1,15.2,Yes
+2280,39,Male,Standard,388.15,45,7,UPI,1,17.8,No
+2281,28,Male,Basic,431.74,33,2,Net Banking,1,16.1,No
+2282,40,Female,Premium,1202.61,26,8,Credit Card,5,38.4,No
+2283,18,Male,Premium,1809.15,28,6,UPI,3,31.0,Yes
+2284,63,Female,Basic,1953.83,19,8,UPI,1,9.1,Yes
+2285,54,Female,Premium,283.27,43,0,Debit Card,2,16.0,No
+2286,38,Male,Premium,840.39,5,4,Credit Card,2,22.2,Yes
+2287,43,Male,Premium,583.21,33,2,Credit Card,5,24.9,No
+2288,63,Male,Standard,1560.74,20,3,Net Banking,3,19.3,Yes
+2289,53,Male,Basic,1352.35,30,3,Net Banking,3,32.6,No
+2290,40,Female,Standard,415.8,45,10,Net Banking,3,30.9,No
+2291,18,Male,Standard,1070.34,8,6,UPI,5,20.7,No
+2292,68,Male,Standard,1433.79,38,9,Credit Card,3,34.3,No
+2293,57,Male,Basic,1602.21,17,10,Debit Card,3,30.3,Yes
+2294,32,Female,Premium,236.09,44,7,UPI,1,31.4,No
+2295,38,Male,Premium,1802.85,1,10,UPI,3,38.3,Yes
+2296,64,Male,Basic,1224.71,3,9,Debit Card,1,11.4,Yes
+2297,26,Female,Basic,1661.44,46,4,Debit Card,1,11.4,Yes
+2298,26,Female,Basic,1654.29,26,9,Net Banking,3,35.7,Yes
+2299,27,Male,Premium,541.73,31,6,Debit Card,2,31.1,No
+2300,69,Male,Standard,398.31,8,2,Debit Card,4,37.1,No
+2301,43,Male,Standard,1498.32,43,2,Debit Card,2,3.5,No
+2302,58,Male,Standard,481.57,59,2,Debit Card,3,25.5,No
+2303,52,Male,Standard,1729.89,46,3,Net Banking,3,6.6,Yes
+2304,69,Female,Basic,1507.14,8,5,UPI,2,20.7,Yes
+2305,42,Female,Standard,1715.29,35,4,Credit Card,3,7.1,Yes
+2306,43,Male,Premium,738.22,39,7,Credit Card,1,6.0,Yes
+2307,28,Male,Premium,769.88,28,4,UPI,5,1.5,No
+2308,55,Female,Premium,1408.2,51,10,Credit Card,3,25.6,No
+2309,19,Male,Premium,256.6,4,4,Credit Card,3,15.0,No
+2310,24,Male,Standard,1507.69,57,9,UPI,2,5.1,Yes
+2311,35,Male,Standard,1704.41,16,1,Credit Card,1,13.6,Yes
+2312,44,Male,Standard,947.29,13,10,Credit Card,2,7.6,Yes
+2313,51,Male,Premium,1576.78,20,10,UPI,2,37.7,Yes
+2314,44,Female,Basic,514.3,51,4,Credit Card,3,13.5,No
+2315,34,Male,Basic,780.07,5,6,Debit Card,1,14.0,Yes
+2316,60,Male,Basic,1953.75,55,1,UPI,3,33.8,Yes
+2317,61,Male,Standard,1975.39,37,5,Net Banking,3,26.3,Yes
+2318,68,Female,Basic,1122.69,20,6,Credit Card,3,28.7,No
+2319,41,Female,Basic,1881.69,24,4,Net Banking,3,25.8,Yes
+2320,42,Female,Basic,1140.92,36,8,Credit Card,5,37.9,No
+2321,24,Female,Basic,724.86,34,3,Debit Card,4,9.1,No
+2322,69,Male,Premium,680.42,58,9,UPI,1,39.6,No
+2323,23,Female,Basic,1873.11,45,0,Net Banking,5,33.4,Yes
+2324,41,Male,Standard,510.4,48,7,UPI,4,24.0,No
+2325,50,Male,Standard,1243.34,54,7,Net Banking,4,26.8,No
+2326,66,Female,Premium,1199.95,34,6,Credit Card,4,26.3,No
+2327,46,Female,Basic,1531.32,19,7,Debit Card,5,3.3,Yes
+2328,60,Female,Premium,1098.64,17,1,Net Banking,1,9.5,No
+2329,39,Female,Standard,690.11,5,2,Net Banking,2,38.5,Yes
+2330,43,Female,Premium,504.91,25,8,Debit Card,4,21.8,No
+2331,45,Male,Premium,1317.47,18,0,Debit Card,2,15.8,No
+2332,67,Female,Basic,1494.18,60,7,Debit Card,2,30.7,No
+2333,38,Female,Basic,1225.14,55,7,Debit Card,3,21.5,No
+2334,66,Female,Basic,1529.03,53,6,Debit Card,2,1.5,Yes
+2335,24,Male,Standard,454.74,50,10,UPI,3,29.7,No
+2336,34,Female,Basic,1788.45,8,4,Credit Card,1,29.6,Yes
+2337,37,Male,Basic,1248.31,27,3,Credit Card,1,7.4,No
+2338,58,Female,Standard,428.32,15,9,Net Banking,3,38.3,No
+2339,66,Female,Basic,1031.47,45,9,Debit Card,1,9.7,Yes
+2340,37,Male,Basic,1720.63,13,9,UPI,4,18.9,Yes
+2341,39,Female,Standard,1815.61,16,9,UPI,1,5.5,Yes
+2342,45,Male,Basic,676.37,22,5,Net Banking,3,24.5,No
+2343,57,Male,Basic,1480.28,20,10,Debit Card,4,15.6,No
+2344,66,Male,Standard,379.97,13,0,Credit Card,2,14.8,No
+2345,24,Female,Standard,260.38,20,4,Debit Card,2,33.3,No
+2346,18,Female,Premium,1208.72,2,3,UPI,2,1.4,Yes
+2347,49,Female,Standard,1450.69,35,3,Debit Card,3,32.1,No
+2348,30,Male,Standard,1632.42,47,6,Credit Card,2,23.3,Yes
+2349,47,Female,Standard,812.39,55,8,Credit Card,1,39.5,No
+2350,40,Male,Premium,211.75,19,7,Net Banking,2,24.0,No
+2351,68,Female,Premium,1063.13,45,10,UPI,5,3.2,Yes
+2352,36,Male,Premium,228.54,37,7,Debit Card,5,3.0,Yes
+2353,49,Male,Standard,365.57,58,4,Debit Card,2,35.4,No
+2354,47,Male,Basic,788.04,54,5,Net Banking,2,33.8,No
+2355,46,Female,Basic,986.91,6,1,Net Banking,5,14.5,No
+2356,66,Male,Basic,703.04,14,10,Net Banking,2,25.1,No
+2357,62,Male,Premium,1247.36,4,2,UPI,4,20.1,No
+2358,46,Male,Standard,299.63,22,4,Debit Card,5,38.7,No
+2359,47,Male,Standard,460.24,51,1,Net Banking,3,38.0,No
+2360,33,Male,Basic,1451.47,55,2,UPI,5,39.4,No
+2361,57,Male,Premium,455.85,39,3,Debit Card,1,34.8,No
+2362,36,Female,Basic,1351.6,36,5,Credit Card,4,36.5,No
+2363,35,Female,Basic,298.43,34,4,Net Banking,3,9.5,No
+2364,18,Male,Basic,933.29,27,9,UPI,2,33.4,No
+2365,31,Female,Standard,519.34,7,3,Debit Card,1,28.6,Yes
+2366,68,Female,Standard,397.35,3,1,Debit Card,1,38.5,Yes
+2367,64,Male,Premium,1220.66,47,10,Net Banking,4,23.3,No
+2368,67,Male,Basic,1871.0,33,4,Net Banking,3,4.3,Yes
+2369,19,Male,Standard,298.62,2,4,Debit Card,1,24.3,Yes
+2370,45,Female,Standard,958.8,42,10,UPI,3,27.8,No
+2371,66,Male,Basic,1473.56,16,6,Credit Card,3,9.6,No
+2372,67,Female,Premium,1032.84,25,0,Debit Card,1,16.4,No
+2373,47,Male,Premium,1651.69,60,3,UPI,3,24.3,Yes
+2374,55,Female,Standard,523.36,15,10,Net Banking,4,15.6,No
+2375,68,Male,Premium,1927.27,24,4,Debit Card,1,15.6,Yes
+2376,21,Male,Standard,893.29,15,7,Net Banking,4,6.2,Yes
+2377,18,Female,Basic,814.83,31,7,Credit Card,4,37.7,No
+2378,25,Female,Standard,1774.29,14,0,Net Banking,3,30.3,Yes
+2379,46,Female,Basic,1214.96,54,4,Credit Card,3,1.0,No
+2380,56,Female,Basic,1129.6,14,9,Net Banking,1,30.9,No
+2381,20,Female,Basic,1508.56,6,0,Net Banking,2,29.9,Yes
+2382,49,Female,Standard,1243.7,14,0,Credit Card,1,1.4,No
+2383,27,Male,Standard,492.53,17,1,Net Banking,4,15.4,No
+2384,27,Female,Basic,1413.56,18,1,UPI,3,24.7,No
+2385,36,Male,Standard,440.24,20,8,Net Banking,4,18.7,No
+2386,63,Male,Premium,1650.54,51,3,Debit Card,5,31.3,Yes
+2387,51,Female,Basic,1981.53,17,2,Net Banking,5,17.6,Yes
+2388,50,Male,Basic,879.3,16,10,UPI,4,7.0,Yes
+2389,40,Female,Premium,1000.56,40,0,Debit Card,2,39.1,No
+2390,45,Female,Basic,283.58,39,1,UPI,2,10.4,No
+2391,49,Male,Standard,224.72,52,5,Debit Card,1,29.0,No
+2392,67,Male,Basic,1858.55,32,8,Net Banking,1,6.6,Yes
+2393,24,Female,Standard,431.52,60,4,UPI,1,13.8,No
+2394,46,Female,Standard,1002.4,44,3,Net Banking,3,18.2,No
+2395,25,Male,Standard,1667.64,9,4,Debit Card,2,8.5,Yes
+2396,18,Male,Premium,1800.77,27,8,UPI,4,18.5,Yes
+2397,20,Male,Premium,1134.92,46,6,Credit Card,5,7.1,No
+2398,41,Male,Premium,1217.06,52,7,UPI,2,22.8,No
+2399,40,Female,Standard,1405.43,33,3,Net Banking,2,26.9,No
+2400,25,Female,Basic,1930.49,10,10,Credit Card,2,3.4,Yes
+2401,64,Female,Standard,1284.81,17,7,Credit Card,1,35.0,No
+2402,54,Female,Basic,1207.06,49,5,Debit Card,3,8.2,No
+2403,20,Male,Premium,226.16,49,4,Credit Card,4,9.8,No
+2404,68,Male,Basic,345.71,36,6,Credit Card,1,26.8,No
+2405,50,Female,Standard,1238.91,17,5,Debit Card,3,19.3,No
+2406,45,Female,Basic,1885.23,18,2,UPI,2,20.5,Yes
+2407,64,Female,Premium,1760.04,52,4,Net Banking,3,6.0,Yes
+2408,25,Female,Premium,1968.64,23,8,UPI,1,32.4,Yes
+2409,51,Female,Basic,1150.1,34,6,Credit Card,2,25.1,No
+2410,52,Female,Premium,1618.28,8,3,Net Banking,1,6.3,Yes
+2411,49,Female,Basic,1712.72,13,6,UPI,4,15.6,Yes
+2412,41,Female,Standard,1366.46,23,4,Net Banking,2,32.6,No
+2413,31,Female,Premium,809.75,57,10,Credit Card,3,23.2,No
+2414,49,Male,Basic,1045.96,54,1,UPI,1,5.2,No
+2415,63,Female,Premium,1744.25,20,5,Net Banking,5,15.5,Yes
+2416,60,Male,Basic,737.39,22,6,Net Banking,3,10.5,No
+2417,33,Male,Basic,1862.74,47,7,UPI,3,21.2,Yes
+2418,21,Female,Premium,613.65,52,5,UPI,2,33.9,No
+2419,69,Female,Basic,1549.13,23,7,Credit Card,3,18.0,Yes
+2420,54,Male,Premium,1335.01,41,6,Debit Card,1,17.9,No
+2421,38,Male,Premium,1549.28,35,1,Net Banking,5,36.3,Yes
+2422,31,Female,Basic,987.23,3,5,UPI,4,23.5,No
+2423,48,Male,Standard,1878.75,34,8,UPI,5,23.1,Yes
+2424,65,Female,Basic,1338.45,33,5,UPI,1,11.2,No
+2425,35,Female,Standard,718.93,46,3,Net Banking,2,24.7,No
+2426,24,Female,Basic,1349.22,17,6,Credit Card,1,23.5,No
+2427,27,Male,Basic,716.27,45,2,Debit Card,3,16.5,No
+2428,24,Male,Basic,728.54,19,4,Net Banking,2,39.6,No
+2429,50,Female,Standard,919.28,30,0,Credit Card,4,35.4,No
+2430,40,Male,Premium,1734.37,23,9,Net Banking,4,30.2,Yes
+2431,38,Male,Premium,1100.54,15,2,Net Banking,1,22.0,No
+2432,36,Male,Standard,1422.02,59,7,UPI,3,19.0,No
+2433,65,Male,Standard,905.54,57,8,Credit Card,4,8.2,Yes
+2434,36,Male,Premium,674.49,14,8,UPI,5,12.9,No
+2435,53,Male,Basic,1918.35,2,9,UPI,2,31.2,Yes
+2436,46,Male,Standard,1286.45,39,1,Credit Card,5,18.7,No
+2437,35,Female,Premium,1881.11,49,3,UPI,4,35.4,Yes
+2438,19,Male,Basic,566.14,18,4,UPI,4,6.8,No
+2439,18,Male,Standard,464.41,6,2,Debit Card,1,20.8,Yes
+2440,64,Male,Premium,1740.48,59,10,Credit Card,1,26.2,Yes
+2441,22,Male,Premium,1425.65,32,0,Credit Card,2,21.2,No
+2442,37,Male,Standard,535.84,21,5,UPI,1,35.7,No
+2443,28,Male,Basic,684.85,40,9,UPI,3,39.6,No
+2444,59,Male,Basic,1641.2,28,1,Credit Card,2,5.5,Yes
+2445,19,Male,Basic,1016.96,27,8,Credit Card,3,6.1,Yes
+2446,20,Female,Premium,1406.97,2,0,Net Banking,1,6.1,Yes
+2447,40,Male,Basic,773.03,33,10,Credit Card,2,27.6,No
+2448,29,Male,Premium,886.21,16,8,Net Banking,4,15.5,No
+2449,37,Male,Basic,1983.28,39,6,UPI,5,29.6,Yes
+2450,22,Male,Basic,645.71,22,10,Debit Card,4,16.8,No
+2451,54,Female,Standard,1111.62,56,9,Debit Card,3,25.5,No
+2452,55,Female,Standard,1719.92,43,1,Net Banking,4,31.0,Yes
+2453,47,Female,Basic,630.6,47,5,UPI,4,22.4,No
+2454,26,Female,Standard,947.38,13,7,UPI,5,22.0,No
+2455,51,Female,Standard,1307.16,56,1,UPI,5,4.4,No
+2456,61,Female,Basic,1066.14,2,4,Credit Card,4,17.0,No
+2457,52,Female,Basic,1027.1,14,10,UPI,5,22.3,No
+2458,69,Female,Premium,852.52,56,5,Credit Card,4,19.0,No
+2459,39,Female,Standard,1255.96,38,2,Net Banking,2,36.1,No
+2460,61,Female,Basic,1323.87,41,1,Debit Card,4,36.4,No
+2461,41,Female,Premium,1375.92,28,10,Net Banking,1,33.1,No
+2462,34,Female,Premium,326.66,7,5,UPI,5,15.6,No
+2463,27,Female,Standard,1335.86,18,2,UPI,5,29.0,No
+2464,47,Female,Standard,1915.83,56,1,Net Banking,3,16.4,Yes
+2465,63,Female,Premium,1173.78,41,0,Credit Card,3,10.1,No
+2466,40,Female,Premium,1487.48,55,7,Credit Card,1,14.4,No
+2467,49,Male,Premium,1202.12,36,0,Credit Card,5,3.8,No
+2468,34,Female,Standard,1738.53,41,4,Debit Card,5,13.9,Yes
+2469,67,Male,Standard,1873.25,36,10,Debit Card,3,19.0,Yes
+2470,68,Female,Standard,531.6,44,5,UPI,3,38.3,No
+2471,34,Female,Basic,986.35,4,10,Net Banking,4,13.2,No
+2472,31,Male,Standard,906.29,57,2,Net Banking,5,36.2,No
+2473,26,Female,Premium,929.39,30,6,UPI,5,9.9,No
+2474,57,Male,Standard,425.94,24,1,Credit Card,4,8.4,No
+2475,19,Male,Standard,1664.51,20,6,Debit Card,5,21.2,Yes
+2476,62,Male,Standard,264.38,46,1,Net Banking,1,27.2,No
+2477,42,Female,Basic,1150.81,56,4,UPI,3,2.7,No
+2478,56,Female,Standard,1391.38,31,6,Credit Card,3,9.6,No
+2479,26,Female,Premium,573.44,24,10,Credit Card,3,18.8,No
+2480,39,Male,Basic,1830.53,7,10,Debit Card,2,13.9,Yes
+2481,60,Male,Basic,1709.39,26,2,Debit Card,1,28.8,Yes
+2482,63,Female,Premium,1047.95,13,10,UPI,1,20.9,No
+2483,21,Female,Basic,940.07,54,3,UPI,4,7.3,No
+2484,43,Female,Basic,625.82,8,0,Credit Card,2,35.9,Yes
+2485,46,Female,Premium,1513.99,55,2,Credit Card,5,12.4,Yes
+2486,62,Female,Standard,437.14,5,8,Net Banking,1,29.5,Yes
+2487,51,Male,Standard,1424.43,44,9,Credit Card,2,31.4,No
+2488,40,Male,Premium,1716.42,13,4,UPI,2,38.6,Yes
+2489,54,Male,Basic,611.25,29,7,Debit Card,1,20.4,No
+2490,28,Female,Standard,1759.57,20,1,UPI,4,25.0,Yes
+2491,23,Male,Standard,259.98,14,2,Net Banking,2,14.1,No
+2492,35,Male,Premium,1843.02,32,6,Net Banking,3,27.4,Yes
+2493,38,Male,Standard,413.05,60,9,Debit Card,2,19.1,No
+2494,59,Male,Standard,1362.37,50,3,UPI,5,18.1,No
+2495,53,Male,Standard,650.15,27,8,Net Banking,1,34.4,No
+2496,58,Female,Standard,1705.79,56,6,UPI,5,3.0,Yes
+2497,55,Male,Premium,1122.14,25,10,Net Banking,4,35.4,No
+2498,51,Female,Standard,443.43,52,0,Debit Card,3,34.2,No
+2499,34,Female,Standard,1227.78,4,3,Net Banking,1,20.7,Yes
+2500,54,Female,Standard,934.19,21,9,UPI,2,20.1,No
+2501,42,Female,Standard,1390.61,18,10,UPI,3,15.1,No
+2502,55,Female,Standard,1787.43,39,5,Net Banking,2,39.8,Yes
+2503,29,Male,Premium,936.9,15,5,Credit Card,4,5.3,No
+2504,40,Male,Standard,721.79,53,9,Debit Card,1,24.0,No
+2505,59,Female,Premium,226.13,38,5,Debit Card,4,27.6,No
+2506,39,Female,Premium,1234.71,48,4,Net Banking,4,37.4,No
+2507,38,Female,Standard,924.09,52,2,Net Banking,4,31.4,No
+2508,44,Male,Standard,874.37,24,1,Credit Card,4,26.1,No
+2509,48,Female,Premium,529.28,8,2,Debit Card,2,5.6,Yes
+2510,23,Male,Standard,974.1,28,8,Credit Card,5,15.6,No
+2511,44,Female,Premium,1972.0,21,2,Debit Card,2,6.4,Yes
+2512,57,Male,Standard,735.96,16,2,Net Banking,3,35.4,No
+2513,51,Female,Standard,1279.47,60,0,Debit Card,4,30.2,No
+2514,29,Male,Basic,1597.68,54,1,Debit Card,3,30.5,Yes
+2515,62,Female,Standard,1548.48,16,10,Debit Card,2,26.4,Yes
+2516,24,Male,Premium,791.79,35,2,Credit Card,4,20.8,No
+2517,27,Male,Standard,1299.55,17,1,Credit Card,2,6.8,No
+2518,62,Male,Standard,1768.28,9,7,Debit Card,4,13.9,Yes
+2519,34,Male,Premium,227.81,57,5,UPI,2,6.3,No
+2520,43,Male,Standard,984.32,35,6,Credit Card,1,29.3,No
+2521,38,Male,Standard,603.69,52,0,Net Banking,5,7.2,No
+2522,45,Male,Premium,899.54,29,5,Net Banking,5,28.4,No
+2523,63,Female,Standard,948.78,39,1,Debit Card,4,28.0,No
+2524,19,Female,Basic,1544.01,18,5,Net Banking,1,18.9,Yes
+2525,60,Female,Standard,368.88,12,2,Credit Card,3,6.3,No
+2526,18,Female,Standard,1122.65,19,6,UPI,1,13.3,No
+2527,68,Female,Basic,1215.55,48,2,UPI,4,13.5,No
+2528,53,Male,Standard,1089.48,22,8,UPI,1,28.3,No
+2529,68,Male,Standard,1517.37,59,2,Net Banking,3,5.4,Yes
+2530,43,Male,Basic,890.82,56,6,Debit Card,4,33.3,No
+2531,46,Male,Standard,1900.94,49,3,Net Banking,5,30.7,Yes
+2532,38,Male,Basic,1067.25,52,7,Debit Card,1,8.3,Yes
+2533,28,Female,Standard,1228.19,15,1,UPI,5,29.0,No
+2534,57,Female,Premium,1685.96,1,7,Credit Card,5,27.1,Yes
+2535,28,Female,Standard,695.42,2,8,Net Banking,2,30.2,Yes
+2536,53,Female,Basic,335.36,8,7,Credit Card,3,8.4,Yes
+2537,66,Male,Basic,1474.01,22,5,UPI,1,7.1,No
+2538,56,Male,Basic,1069.42,25,9,Debit Card,5,10.2,No
+2539,57,Male,Standard,1813.71,2,0,Credit Card,5,15.3,Yes
+2540,52,Female,Basic,1968.82,51,6,Net Banking,3,32.0,Yes
+2541,51,Male,Standard,918.4,9,0,Credit Card,5,29.8,No
+2542,64,Female,Basic,947.79,9,6,Credit Card,5,37.1,No
+2543,41,Male,Premium,934.33,13,1,Net Banking,5,3.3,No
+2544,39,Male,Basic,784.2,6,7,Debit Card,5,1.5,Yes
+2545,22,Female,Basic,1607.04,30,1,Net Banking,2,28.3,Yes
+2546,50,Male,Premium,1566.19,15,2,UPI,2,11.9,Yes
+2547,53,Male,Basic,1061.56,51,2,Debit Card,4,14.0,No
+2548,64,Female,Basic,280.39,53,0,Credit Card,1,22.3,No
+2549,37,Male,Standard,757.21,15,4,Net Banking,3,5.0,No
+2550,36,Female,Standard,726.15,50,4,UPI,4,26.1,No
+2551,52,Male,Standard,1659.96,7,9,Net Banking,2,13.7,Yes
+2552,69,Male,Basic,357.64,58,4,Debit Card,2,25.7,No
+2553,60,Male,Standard,1650.22,11,8,UPI,2,33.5,Yes
+2554,34,Male,Basic,1404.53,40,5,Credit Card,4,7.7,No
+2555,62,Male,Basic,1518.39,38,5,Debit Card,2,37.3,Yes
+2556,60,Male,Premium,977.98,40,2,UPI,4,21.7,No
+2557,51,Male,Standard,1423.51,2,4,Debit Card,2,37.0,Yes
+2558,26,Male,Basic,1296.25,51,9,Credit Card,5,9.1,Yes
+2559,43,Female,Standard,1584.16,48,6,UPI,5,24.6,Yes
+2560,19,Female,Basic,1004.19,39,2,Net Banking,1,16.8,No
+2561,26,Male,Premium,1051.09,10,1,Net Banking,2,31.2,Yes
+2562,26,Male,Basic,1358.44,44,4,Credit Card,1,24.6,No
+2563,57,Female,Basic,394.54,17,2,UPI,4,20.3,No
+2564,34,Male,Standard,985.24,7,4,Credit Card,1,36.6,Yes
+2565,18,Male,Standard,1949.51,54,8,Credit Card,2,15.7,Yes
+2566,42,Female,Standard,267.59,40,10,Debit Card,4,9.6,Yes
+2567,60,Male,Basic,768.81,39,9,Net Banking,4,24.7,No
+2568,57,Male,Basic,765.4,4,0,Credit Card,5,25.3,No
+2569,59,Female,Standard,1340.24,35,3,Debit Card,4,18.1,No
+2570,42,Male,Basic,390.44,51,9,Credit Card,4,20.0,No
+2571,56,Male,Premium,1331.38,47,4,Credit Card,1,38.4,No
+2572,52,Female,Basic,371.07,36,1,Credit Card,4,29.6,No
+2573,20,Male,Standard,370.92,31,1,Net Banking,3,5.3,No
+2574,67,Female,Standard,1510.73,25,0,UPI,5,9.3,Yes
+2575,54,Male,Basic,783.44,41,7,Net Banking,5,39.0,No
+2576,61,Male,Standard,1959.36,13,1,Debit Card,4,29.3,Yes
+2577,61,Female,Premium,267.24,18,2,UPI,1,36.7,No
+2578,68,Female,Basic,1001.19,21,1,Debit Card,5,12.9,No
+2579,47,Male,Premium,403.64,48,3,Credit Card,5,29.9,No
+2580,55,Female,Standard,832.48,1,0,UPI,3,28.8,No
+2581,51,Female,Basic,1996.8,36,2,Debit Card,4,12.5,Yes
+2582,29,Male,Standard,1799.92,50,4,Credit Card,5,22.5,Yes
+2583,36,Male,Basic,286.98,8,9,Debit Card,5,25.5,No
+2584,54,Male,Standard,1213.86,52,0,Debit Card,5,19.8,No
+2585,61,Female,Premium,1366.08,48,3,Net Banking,5,33.3,No
+2586,66,Female,Premium,577.16,21,5,Credit Card,1,33.5,No
+2587,34,Female,Premium,461.19,43,3,Net Banking,2,34.2,No
+2588,27,Female,Premium,1827.89,52,6,UPI,3,32.3,Yes
+2589,66,Male,Standard,1943.87,53,6,Credit Card,1,20.0,Yes
+2590,64,Female,Basic,1985.41,53,5,Net Banking,3,15.9,Yes
+2591,29,Male,Standard,1621.57,21,8,Net Banking,5,33.4,Yes
+2592,33,Female,Basic,1394.3,27,1,UPI,3,20.1,No
+2593,41,Male,Standard,822.31,19,9,Debit Card,4,10.6,No
+2594,36,Male,Standard,508.52,23,7,Debit Card,4,20.8,No
+2595,25,Male,Basic,342.17,51,7,Debit Card,2,6.5,Yes
+2596,48,Female,Basic,1447.94,50,10,UPI,2,28.0,No
+2597,38,Male,Basic,1612.5,51,9,Net Banking,3,14.1,Yes
+2598,34,Male,Standard,1687.62,43,10,Credit Card,1,11.2,Yes
+2599,40,Female,Standard,1844.78,35,3,UPI,1,38.3,Yes
+2600,54,Male,Standard,1783.87,40,5,Debit Card,5,31.3,Yes
+2601,33,Female,Standard,1999.53,52,10,Debit Card,1,31.7,Yes
+2602,23,Female,Standard,639.32,51,5,Credit Card,2,25.3,No
+2603,25,Male,Basic,1573.95,42,4,UPI,1,33.7,Yes
+2604,42,Male,Basic,1255.63,48,0,Debit Card,5,30.6,No
+2605,35,Female,Standard,670.24,5,2,UPI,4,24.4,No
+2606,42,Male,Standard,1967.43,52,6,Net Banking,1,38.5,Yes
+2607,29,Female,Basic,1816.22,41,7,UPI,1,8.5,Yes
+2608,32,Female,Basic,431.33,8,1,Net Banking,2,37.8,Yes
+2609,43,Female,Basic,247.09,11,2,Credit Card,3,16.7,No
+2610,58,Male,Standard,1439.0,16,3,Net Banking,4,21.6,No
+2611,62,Female,Basic,1287.44,39,10,Net Banking,3,5.8,Yes
+2612,43,Male,Standard,1884.47,47,4,Credit Card,5,22.1,Yes
+2613,64,Male,Premium,621.21,24,2,Debit Card,5,24.8,No
+2614,49,Male,Basic,351.9,21,4,Credit Card,3,39.9,No
+2615,27,Male,Premium,666.59,52,7,UPI,2,39.0,No
+2616,33,Female,Standard,234.07,23,7,Credit Card,2,38.7,No
+2617,24,Male,Standard,264.61,49,1,UPI,2,14.6,No
+2618,34,Female,Standard,1846.74,38,5,Debit Card,4,39.7,Yes
+2619,40,Female,Standard,833.63,47,3,UPI,5,18.8,No
+2620,43,Male,Standard,939.46,8,8,Credit Card,5,34.2,No
+2621,38,Female,Standard,233.07,7,9,Credit Card,5,9.4,Yes
+2622,39,Female,Basic,686.94,2,1,Debit Card,4,20.7,No
+2623,24,Male,Basic,1648.51,30,7,Credit Card,5,38.7,Yes
+2624,31,Female,Basic,1307.88,13,0,Debit Card,3,37.9,No
+2625,32,Female,Basic,1556.81,23,10,Debit Card,1,27.7,Yes
+2626,24,Female,Basic,1004.98,29,5,Credit Card,4,32.1,No
+2627,26,Female,Basic,757.51,38,10,Net Banking,1,7.9,Yes
+2628,68,Male,Standard,1069.06,37,10,UPI,3,29.1,No
+2629,65,Female,Premium,781.53,20,9,Net Banking,2,25.1,No
+2630,25,Female,Premium,1710.15,33,0,Debit Card,2,4.6,Yes
+2631,67,Female,Standard,735.81,29,1,UPI,2,5.4,No
+2632,40,Female,Standard,1387.57,50,2,Net Banking,4,5.2,No
+2633,46,Male,Premium,446.57,15,8,Credit Card,2,29.2,No
+2634,35,Female,Standard,1436.36,23,4,Net Banking,4,6.5,No
+2635,48,Male,Basic,1843.94,42,9,UPI,4,19.2,Yes
+2636,47,Female,Premium,1295.45,3,9,UPI,1,14.9,Yes
+2637,69,Male,Standard,1207.74,37,1,UPI,2,22.5,No
+2638,56,Male,Standard,1930.01,56,9,UPI,5,28.6,Yes
+2639,52,Male,Basic,1329.31,29,4,Net Banking,2,27.7,No
+2640,35,Male,Basic,667.19,45,4,Credit Card,2,21.1,No
+2641,59,Male,Premium,726.3,8,0,Credit Card,2,19.1,Yes
+2642,56,Female,Standard,1469.55,22,2,UPI,5,16.5,No
+2643,34,Female,Basic,1523.79,53,4,Credit Card,5,34.6,Yes
+2644,31,Female,Basic,746.29,29,8,Net Banking,4,13.9,No
+2645,48,Male,Standard,821.62,2,9,Credit Card,5,11.1,No
+2646,41,Female,Standard,1983.9,41,0,Debit Card,4,30.0,Yes
+2647,52,Male,Basic,383.51,49,7,Credit Card,1,15.0,No
+2648,61,Male,Premium,928.36,59,0,UPI,4,34.0,No
+2649,62,Female,Basic,312.41,50,8,Credit Card,2,13.8,No
+2650,51,Female,Basic,1677.94,45,5,Credit Card,3,28.4,Yes
+2651,20,Male,Standard,366.22,1,0,Credit Card,3,2.8,No
+2652,54,Male,Basic,1413.21,44,7,Credit Card,2,16.0,No
+2653,60,Female,Premium,301.67,20,4,Debit Card,4,14.4,No
+2654,57,Female,Standard,1411.14,52,6,Net Banking,2,32.9,No
+2655,43,Female,Premium,1717.47,21,6,UPI,5,38.7,Yes
+2656,40,Female,Basic,917.88,37,6,UPI,4,19.0,No
+2657,61,Male,Basic,1139.83,8,5,Credit Card,2,33.2,Yes
+2658,56,Female,Basic,922.78,27,10,Net Banking,5,28.3,No
+2659,32,Female,Standard,740.88,47,7,Credit Card,5,38.7,No
+2660,66,Female,Standard,1645.87,59,8,Debit Card,4,32.6,Yes
+2661,21,Male,Premium,689.6,35,1,Net Banking,1,4.0,No
+2662,46,Male,Standard,1501.3,6,6,Net Banking,1,28.8,Yes
+2663,39,Male,Premium,571.15,60,1,Net Banking,5,21.9,No
+2664,42,Male,Standard,649.74,45,5,Net Banking,1,1.6,No
+2665,30,Female,Basic,805.63,44,1,Credit Card,5,10.8,No
+2666,35,Male,Basic,1260.48,19,9,Debit Card,1,36.9,No
+2667,50,Female,Standard,1017.96,18,5,Net Banking,5,37.1,No
+2668,33,Female,Basic,1541.26,56,1,UPI,5,32.2,Yes
+2669,62,Female,Basic,584.42,1,0,UPI,5,39.3,No
+2670,59,Female,Standard,219.21,25,6,Debit Card,5,32.5,No
+2671,61,Male,Premium,1597.8,27,2,UPI,3,1.4,Yes
+2672,19,Male,Basic,1678.97,7,3,Credit Card,1,12.2,Yes
+2673,52,Male,Premium,307.06,44,5,Credit Card,5,2.2,No
+2674,59,Female,Premium,1299.63,42,4,Debit Card,2,4.7,No
+2675,51,Female,Standard,880.77,29,3,Net Banking,4,9.5,No
+2676,47,Female,Basic,1629.01,31,8,UPI,2,20.6,Yes
+2677,30,Female,Basic,1773.95,44,5,UPI,2,34.1,Yes
+2678,30,Female,Standard,1731.81,43,5,Debit Card,3,34.6,Yes
+2679,35,Male,Standard,1598.97,36,1,Debit Card,1,25.0,Yes
+2680,49,Female,Premium,684.29,19,5,UPI,3,37.2,No
+2681,49,Male,Standard,1661.4,6,6,Net Banking,1,20.5,Yes
+2682,52,Female,Basic,1160.26,25,7,Debit Card,5,35.7,No
+2683,56,Female,Basic,294.96,31,7,Credit Card,3,18.7,No
+2684,63,Male,Standard,1022.49,9,8,UPI,4,11.8,No
+2685,69,Male,Basic,1895.88,20,9,Debit Card,1,36.7,Yes
+2686,46,Female,Basic,1798.15,10,10,Debit Card,3,16.1,Yes
+2687,66,Female,Standard,384.08,37,2,Debit Card,4,20.6,No
+2688,46,Female,Basic,1539.43,27,9,UPI,2,13.8,Yes
+2689,61,Female,Basic,1650.43,13,6,Credit Card,5,26.9,Yes
+2690,33,Male,Standard,688.5,41,6,Credit Card,5,39.8,No
+2691,61,Female,Basic,1048.9,2,0,UPI,2,2.0,Yes
+2692,64,Male,Basic,1479.78,50,7,Debit Card,3,36.1,No
+2693,27,Female,Standard,990.27,21,3,UPI,2,1.2,No
+2694,47,Male,Premium,403.03,33,4,UPI,4,15.2,No
+2695,42,Male,Basic,1470.59,24,5,Debit Card,1,7.6,No
+2696,56,Female,Premium,1840.95,53,2,UPI,3,30.5,Yes
+2697,37,Male,Basic,1374.47,44,4,Net Banking,1,3.0,No
+2698,22,Female,Standard,1592.84,42,9,Credit Card,2,22.6,Yes
+2699,18,Male,Premium,845.05,34,4,Net Banking,5,12.5,No
+2700,47,Female,Standard,529.76,60,0,Net Banking,1,6.2,No
+2701,66,Male,Premium,1356.99,9,2,Net Banking,1,31.1,Yes
+2702,20,Female,Basic,789.99,2,2,UPI,5,9.5,No
+2703,62,Female,Basic,1748.13,55,0,Debit Card,1,9.7,Yes
+2704,31,Male,Premium,420.73,56,6,UPI,1,11.7,No
+2705,47,Male,Basic,980.23,30,0,Credit Card,5,23.9,No
+2706,67,Male,Basic,914.11,22,6,UPI,5,26.7,No
+2707,21,Male,Standard,1888.5,46,3,UPI,2,1.7,Yes
+2708,35,Female,Premium,475.64,11,8,UPI,2,10.4,Yes
+2709,54,Male,Premium,217.72,55,6,UPI,1,17.8,No
+2710,42,Female,Basic,628.55,43,4,Net Banking,3,13.9,No
+2711,65,Male,Premium,1676.5,17,6,Debit Card,2,35.5,Yes
+2712,18,Female,Basic,576.78,36,8,Credit Card,2,31.7,No
+2713,63,Female,Basic,633.58,13,9,Credit Card,3,25.4,No
+2714,32,Female,Standard,433.82,7,5,Credit Card,3,14.2,No
+2715,26,Female,Basic,1487.79,16,0,UPI,5,28.3,No
+2716,32,Male,Basic,324.51,33,5,Credit Card,2,33.9,No
+2717,66,Male,Standard,796.17,45,0,Net Banking,4,24.2,No
+2718,41,Female,Basic,708.5,1,3,Debit Card,4,31.6,No
+2719,21,Male,Basic,1199.29,11,7,UPI,1,30.2,Yes
+2720,29,Male,Basic,1514.75,6,4,UPI,2,23.3,Yes
+2721,54,Female,Standard,1159.18,20,4,Net Banking,4,13.2,No
+2722,54,Male,Standard,1875.85,35,9,Credit Card,2,30.1,Yes
+2723,60,Male,Premium,1912.6,44,10,UPI,2,9.1,Yes
+2724,23,Male,Premium,850.64,37,7,UPI,4,31.4,No
+2725,56,Female,Standard,1599.82,41,7,Net Banking,2,32.4,Yes
+2726,63,Male,Premium,1529.84,26,0,Net Banking,3,33.1,Yes
+2727,41,Female,Basic,1807.34,58,4,Credit Card,1,19.4,Yes
+2728,28,Male,Basic,1006.3,12,4,Debit Card,5,8.5,No
+2729,30,Male,Premium,1154.85,30,7,Debit Card,4,4.9,Yes
+2730,51,Male,Basic,948.39,28,0,Credit Card,5,30.0,No
+2731,42,Female,Premium,1730.68,27,6,Debit Card,1,35.6,Yes
+2732,24,Female,Standard,613.46,42,6,Net Banking,3,26.4,No
+2733,69,Male,Premium,631.48,19,8,Net Banking,3,6.6,Yes
+2734,21,Female,Standard,870.69,5,1,Net Banking,3,37.5,No
+2735,25,Male,Standard,614.62,58,2,Debit Card,3,39.6,No
+2736,37,Female,Basic,1209.81,5,3,Debit Card,4,17.9,No
+2737,46,Female,Standard,442.08,41,0,UPI,4,24.2,No
+2738,68,Male,Standard,776.34,27,6,UPI,2,31.3,No
+2739,62,Male,Premium,1844.2,28,9,UPI,2,29.7,Yes
+2740,63,Male,Basic,936.61,26,2,Debit Card,1,38.7,No
+2741,27,Male,Basic,1546.82,27,2,UPI,2,5.5,Yes
+2742,60,Female,Basic,404.23,52,2,Net Banking,1,23.6,No
+2743,51,Female,Standard,645.62,49,7,Debit Card,1,28.0,No
+2744,43,Female,Premium,1653.22,42,8,Credit Card,1,35.7,Yes
+2745,58,Male,Basic,1573.39,21,9,Debit Card,3,35.1,Yes
+2746,66,Male,Standard,895.08,1,1,UPI,5,39.1,No
+2747,20,Female,Basic,1917.91,54,9,Debit Card,5,21.0,Yes
+2748,23,Male,Standard,1839.16,28,9,UPI,4,33.4,Yes
+2749,22,Female,Premium,1932.14,48,0,UPI,1,17.7,Yes
+2750,22,Female,Basic,970.25,58,8,Credit Card,3,17.5,No
+2751,64,Female,Standard,555.45,58,5,Credit Card,2,10.9,No
+2752,40,Female,Premium,1327.99,15,8,Net Banking,2,32.9,No
+2753,66,Female,Premium,1432.59,55,5,UPI,4,39.4,No
+2754,26,Male,Standard,425.8,17,1,Debit Card,4,11.0,No
+2755,52,Male,Standard,1615.67,26,0,Credit Card,1,3.2,Yes
+2756,37,Male,Basic,232.51,20,7,Credit Card,1,32.8,No
+2757,66,Female,Standard,1068.91,25,2,UPI,2,25.2,No
+2758,59,Female,Premium,795.83,13,0,Debit Card,2,38.4,No
+2759,52,Female,Standard,1532.55,33,7,Credit Card,2,10.8,Yes
+2760,67,Female,Basic,762.97,25,0,Credit Card,2,3.8,No
+2761,35,Male,Basic,1688.25,8,7,Debit Card,5,20.2,Yes
+2762,34,Male,Basic,1270.92,5,0,Credit Card,1,4.3,Yes
+2763,41,Female,Basic,1629.01,6,8,Debit Card,1,11.2,Yes
+2764,20,Female,Basic,1980.81,23,8,UPI,2,5.9,Yes
+2765,49,Female,Standard,1422.49,52,8,Credit Card,3,9.7,Yes
+2766,52,Male,Basic,1972.91,30,2,UPI,2,5.1,Yes
+2767,55,Male,Basic,251.91,14,3,Debit Card,4,38.2,No
+2768,30,Male,Standard,808.65,54,4,UPI,3,11.9,No
+2769,64,Female,Basic,394.14,23,5,UPI,4,18.3,No
+2770,42,Female,Basic,672.15,11,8,UPI,3,36.0,No
+2771,26,Male,Basic,1710.0,31,10,Net Banking,4,27.4,Yes
+2772,21,Female,Basic,258.18,6,3,Debit Card,2,25.1,Yes
+2773,31,Male,Standard,1136.33,11,5,Debit Card,2,28.5,Yes
+2774,54,Female,Basic,1220.83,13,0,Debit Card,3,33.3,No
+2775,51,Male,Premium,1210.07,12,1,Debit Card,4,35.2,No
+2776,28,Female,Premium,1055.53,54,7,Debit Card,5,26.1,No
+2777,58,Male,Standard,1623.09,2,3,Credit Card,3,35.7,Yes
+2778,20,Male,Standard,440.38,53,9,Credit Card,3,21.9,No
+2779,45,Male,Premium,759.04,35,6,Credit Card,1,11.8,No
+2780,46,Male,Standard,1308.31,55,3,UPI,3,35.3,No
+2781,26,Male,Basic,1443.71,36,8,UPI,5,22.1,No
+2782,20,Male,Basic,927.47,17,8,Debit Card,2,36.3,No
+2783,42,Female,Premium,1775.67,28,3,Net Banking,4,2.6,Yes
+2784,51,Female,Basic,947.89,28,7,Debit Card,1,16.5,No
+2785,29,Female,Basic,925.0,22,5,Credit Card,4,38.0,No
+2786,59,Male,Standard,265.17,38,0,Debit Card,2,10.7,No
+2787,26,Male,Premium,1192.05,7,6,UPI,3,37.7,No
+2788,32,Female,Basic,1475.63,15,0,Debit Card,5,38.2,No
+2789,57,Male,Standard,405.99,32,2,Credit Card,1,35.4,No
+2790,42,Male,Basic,749.78,11,7,Debit Card,5,23.0,No
+2791,22,Male,Standard,1606.26,24,8,UPI,5,26.2,Yes
+2792,28,Male,Basic,858.65,3,2,Net Banking,5,34.9,No
+2793,51,Male,Basic,634.88,30,0,Credit Card,5,31.3,No
+2794,41,Female,Premium,1409.96,6,0,Debit Card,2,25.6,Yes
+2795,32,Female,Standard,554.17,58,6,UPI,5,39.3,No
+2796,55,Female,Standard,1812.18,2,4,Credit Card,5,27.7,Yes
+2797,25,Female,Standard,390.08,14,0,Credit Card,2,39.0,No
+2798,22,Female,Basic,1471.79,41,5,UPI,4,3.2,No
+2799,65,Male,Standard,1099.19,18,5,Debit Card,2,6.4,No
+2800,43,Male,Basic,1765.87,51,3,Debit Card,3,18.6,Yes
+2801,35,Male,Basic,427.15,44,6,Debit Card,2,16.0,No
+2802,23,Male,Basic,1420.21,31,6,Credit Card,4,31.5,No
+2803,54,Female,Standard,1229.7,13,8,Net Banking,3,7.3,Yes
+2804,65,Female,Premium,1064.16,26,0,Credit Card,3,39.1,No
+2805,30,Female,Premium,1084.53,44,4,Debit Card,1,13.3,No
+2806,45,Male,Standard,1499.56,12,9,Credit Card,5,17.7,No
+2807,22,Female,Basic,1887.93,18,2,Net Banking,3,11.7,Yes
+2808,30,Male,Standard,364.25,9,6,Credit Card,3,23.6,No
+2809,34,Female,Premium,235.1,49,3,UPI,4,3.3,No
+2810,67,Female,Basic,1650.27,21,3,Debit Card,3,6.8,Yes
+2811,57,Male,Premium,394.7,48,0,Debit Card,4,30.1,No
+2812,62,Male,Basic,1976.05,49,0,Debit Card,5,8.3,Yes
+2813,49,Female,Premium,1314.83,53,9,Credit Card,1,10.2,No
+2814,46,Female,Premium,1371.56,56,1,Credit Card,1,31.9,No
+2815,68,Male,Premium,558.01,40,1,Credit Card,5,4.6,No
+2816,20,Female,Basic,632.56,43,0,Debit Card,5,18.1,No
+2817,57,Female,Basic,1386.83,24,7,Credit Card,2,1.9,Yes
+2818,51,Male,Basic,1837.51,34,5,Debit Card,3,14.5,Yes
+2819,57,Female,Basic,1968.3,8,5,Credit Card,3,28.3,Yes
+2820,44,Male,Basic,556.46,44,9,Debit Card,3,4.5,Yes
+2821,30,Female,Standard,441.42,53,9,UPI,4,35.6,No
+2822,62,Male,Standard,301.52,33,8,Credit Card,2,36.5,No
+2823,50,Female,Standard,1762.93,23,4,Debit Card,3,5.1,Yes
+2824,23,Male,Standard,730.49,13,3,UPI,4,39.6,No
+2825,41,Female,Basic,203.26,54,10,UPI,4,12.6,No
+2826,36,Male,Premium,602.87,53,5,Net Banking,1,4.3,No
+2827,33,Female,Basic,812.79,49,7,Credit Card,4,1.2,Yes
+2828,57,Female,Standard,1983.78,14,0,Debit Card,5,16.9,Yes
+2829,45,Female,Standard,1142.37,14,6,Net Banking,4,25.6,No
+2830,50,Female,Premium,568.49,16,7,Credit Card,5,14.0,No
+2831,65,Female,Basic,802.67,49,8,UPI,5,33.6,No
+2832,58,Female,Standard,794.55,38,10,Credit Card,1,28.9,No
+2833,30,Female,Standard,235.51,58,7,Debit Card,1,14.7,No
+2834,60,Female,Basic,443.33,60,6,UPI,4,29.6,No
+2835,62,Female,Standard,1451.35,39,2,Net Banking,1,37.7,No
+2836,42,Male,Premium,416.45,26,1,Credit Card,1,4.6,No
+2837,59,Male,Premium,615.32,26,2,Credit Card,3,12.9,No
+2838,53,Female,Basic,831.33,1,3,Net Banking,4,19.1,No
+2839,44,Male,Basic,1563.92,32,3,Credit Card,4,20.4,Yes
+2840,55,Female,Basic,1248.32,57,5,Credit Card,4,22.1,No
+2841,24,Female,Basic,1440.2,15,6,Credit Card,1,12.7,No
+2842,22,Male,Basic,1220.62,52,3,UPI,1,27.0,No
+2843,60,Female,Basic,1430.47,21,9,UPI,5,26.2,No
+2844,62,Female,Premium,205.12,18,5,Debit Card,2,23.5,No
+2845,68,Male,Premium,1875.62,30,8,Credit Card,2,5.4,Yes
+2846,48,Male,Basic,399.66,60,5,Debit Card,2,19.6,No
+2847,40,Female,Basic,931.25,58,2,UPI,3,14.9,No
+2848,59,Male,Standard,1587.87,13,0,Credit Card,1,20.2,Yes
+2849,27,Male,Basic,983.42,24,10,Debit Card,5,37.0,No
+2850,49,Female,Standard,1904.32,30,9,Credit Card,5,19.7,Yes
+2851,60,Male,Standard,1041.66,2,9,Credit Card,2,1.5,Yes
+2852,47,Male,Premium,1774.89,19,4,Net Banking,3,18.1,Yes
+2853,56,Female,Standard,1659.49,47,9,Debit Card,3,33.0,Yes
+2854,48,Male,Standard,1965.78,44,9,UPI,2,31.4,Yes
+2855,35,Male,Standard,1867.79,47,2,Debit Card,2,21.0,Yes
+2856,53,Female,Basic,1816.62,25,7,Debit Card,1,10.7,Yes
+2857,19,Female,Standard,1516.89,50,9,Debit Card,3,19.1,Yes
+2858,31,Female,Standard,860.6,14,0,Net Banking,5,23.0,No
+2859,30,Male,Basic,391.03,6,10,Credit Card,2,40.0,Yes
+2860,46,Female,Basic,1439.56,12,1,UPI,1,26.1,No
+2861,29,Female,Basic,1961.58,20,2,Net Banking,5,28.1,Yes
+2862,56,Male,Premium,1507.89,23,2,UPI,3,20.2,Yes
+2863,19,Female,Basic,1871.71,30,7,Net Banking,2,14.8,Yes
+2864,49,Female,Basic,1647.75,30,4,Credit Card,2,32.7,Yes
+2865,30,Female,Basic,493.61,38,7,UPI,1,20.3,No
+2866,63,Female,Standard,648.57,58,10,Debit Card,1,39.8,No
+2867,44,Male,Basic,815.36,30,10,Net Banking,3,18.8,No
+2868,66,Female,Premium,502.87,41,5,UPI,2,3.7,No
+2869,58,Female,Premium,1246.97,30,1,Credit Card,1,27.6,No
+2870,34,Male,Standard,1955.81,57,10,UPI,2,2.8,Yes
+2871,57,Female,Standard,1570.63,58,3,Net Banking,3,10.8,Yes
+2872,48,Male,Basic,962.1,36,8,Credit Card,2,14.8,No
+2873,51,Male,Basic,208.11,49,3,Debit Card,5,29.8,No
+2874,41,Male,Premium,763.9,34,4,Net Banking,2,20.3,No
+2875,62,Female,Basic,1148.17,16,4,Net Banking,4,2.1,No
+2876,52,Male,Basic,783.65,24,9,Credit Card,4,25.1,No
+2877,65,Male,Standard,399.86,14,7,Net Banking,3,17.0,No
+2878,23,Male,Basic,996.98,26,5,UPI,3,37.0,No
+2879,36,Female,Premium,655.86,8,9,Debit Card,3,20.5,No
+2880,47,Female,Basic,1836.62,14,6,UPI,5,28.7,Yes
+2881,24,Female,Premium,383.16,31,5,Credit Card,5,9.5,No
+2882,27,Female,Standard,288.47,2,4,Net Banking,2,30.7,Yes
+2883,58,Female,Premium,209.57,48,4,Debit Card,1,29.1,No
+2884,49,Female,Basic,790.53,4,2,Credit Card,4,36.3,No
+2885,51,Female,Standard,1388.7,1,6,UPI,4,2.3,No
+2886,45,Male,Premium,1514.74,55,9,Net Banking,4,18.5,Yes
+2887,32,Male,Standard,1015.87,20,4,Net Banking,2,27.5,No
+2888,47,Male,Basic,1431.79,59,6,Credit Card,2,4.7,No
+2889,54,Male,Standard,847.85,14,1,UPI,3,17.0,No
+2890,46,Female,Standard,1402.05,40,8,Net Banking,1,37.7,No
+2891,39,Male,Standard,273.07,25,7,UPI,3,18.0,No
+2892,21,Male,Premium,903.36,60,4,Debit Card,2,39.4,No
+2893,37,Male,Basic,1623.53,25,1,Net Banking,5,3.2,Yes
+2894,49,Male,Standard,1645.41,3,5,Debit Card,3,29.0,Yes
+2895,53,Female,Premium,1489.07,5,7,Net Banking,2,23.7,Yes
+2896,67,Female,Standard,567.63,38,6,Credit Card,2,20.5,No
+2897,21,Female,Premium,644.97,54,7,Net Banking,5,38.9,No
+2898,44,Male,Premium,1992.96,26,3,Net Banking,5,6.1,Yes
+2899,34,Female,Standard,386.08,40,2,UPI,5,35.9,No
+2900,29,Male,Basic,525.19,38,6,UPI,1,28.0,No
+2901,39,Female,Basic,434.05,38,1,Debit Card,2,11.1,No
+2902,34,Female,Standard,789.78,4,4,Debit Card,5,36.2,No
+2903,27,Female,Premium,578.32,7,6,Debit Card,1,17.7,Yes
+2904,18,Female,Basic,1095.84,30,0,Net Banking,4,32.8,No
+2905,39,Female,Basic,1056.84,30,3,Net Banking,4,16.2,No
+2906,43,Male,Basic,1822.71,56,1,Debit Card,4,34.2,Yes
+2907,35,Female,Premium,262.53,19,5,Credit Card,2,25.8,No
+2908,67,Male,Basic,775.78,39,0,Credit Card,1,6.5,No
+2909,31,Male,Standard,1273.98,35,6,Net Banking,1,26.3,No
+2910,64,Male,Standard,1288.64,40,2,Credit Card,4,8.5,No
+2911,46,Male,Premium,1064.23,33,0,Credit Card,3,17.1,No
+2912,29,Male,Standard,1668.2,33,7,Debit Card,4,7.6,Yes
+2913,53,Female,Standard,312.9,14,6,Credit Card,2,1.9,No
+2914,52,Female,Basic,1667.88,38,1,Credit Card,4,9.3,Yes
+2915,69,Female,Standard,1090.56,10,6,Net Banking,4,21.9,No
+2916,29,Female,Standard,440.77,57,2,Net Banking,1,19.8,No
+2917,24,Male,Premium,1794.26,28,8,Net Banking,4,20.6,Yes
+2918,46,Female,Basic,1368.61,14,7,Credit Card,5,10.7,No
+2919,28,Female,Basic,494.38,36,4,Debit Card,5,27.7,No
+2920,50,Male,Basic,260.57,38,6,UPI,3,28.5,No
+2921,23,Male,Basic,454.0,16,2,Net Banking,2,15.0,No
+2922,64,Female,Premium,1295.84,60,0,Net Banking,2,35.4,No
+2923,32,Female,Basic,522.73,21,0,Net Banking,1,26.1,No
+2924,49,Male,Standard,606.37,28,10,Debit Card,2,28.8,No
+2925,68,Female,Basic,245.25,33,1,UPI,3,11.8,No
+2926,28,Female,Basic,1501.28,6,7,UPI,5,1.0,Yes
+2927,40,Female,Standard,1658.66,41,0,Net Banking,1,34.7,Yes
+2928,43,Female,Basic,1634.33,15,10,Credit Card,5,33.1,Yes
+2929,51,Male,Basic,429.62,44,4,Net Banking,3,5.8,No
+2930,63,Male,Standard,1825.94,3,8,Net Banking,1,15.6,Yes
+2931,51,Male,Standard,1410.1,43,8,Credit Card,4,26.8,No
+2932,46,Female,Basic,1815.55,47,1,Credit Card,2,26.4,Yes
+2933,21,Female,Premium,1004.89,35,6,Net Banking,3,34.6,No
+2934,34,Female,Standard,986.52,14,10,Debit Card,1,6.5,Yes
+2935,52,Female,Premium,1612.17,2,0,Debit Card,5,17.8,Yes
+2936,30,Female,Basic,367.94,29,2,Credit Card,1,4.8,No
+2937,58,Male,Basic,1137.57,4,5,Net Banking,4,16.2,No
+2938,56,Female,Basic,1705.49,26,8,Debit Card,3,1.6,Yes
+2939,32,Female,Basic,1694.35,51,9,Net Banking,1,36.0,Yes
+2940,46,Male,Standard,1921.04,12,1,Net Banking,3,21.6,Yes
+2941,46,Female,Premium,1456.89,2,6,Net Banking,3,34.1,No
+2942,28,Male,Standard,573.99,17,3,Debit Card,5,3.3,No
+2943,69,Male,Basic,236.5,35,1,UPI,2,9.9,No
+2944,49,Male,Standard,1062.95,10,2,Net Banking,4,11.1,No
+2945,19,Male,Basic,1124.67,48,5,Debit Card,1,16.1,No
+2946,64,Male,Standard,632.47,22,9,UPI,2,32.3,No
+2947,31,Female,Standard,424.46,41,8,Credit Card,5,16.1,No
+2948,37,Male,Premium,1255.17,43,7,Debit Card,2,9.0,Yes
+2949,39,Male,Premium,1575.66,21,9,UPI,3,3.5,Yes
+2950,28,Female,Basic,1987.68,15,10,Debit Card,3,4.1,Yes
+2951,44,Female,Standard,1564.94,35,8,UPI,4,30.6,Yes
+2952,20,Male,Premium,1628.54,48,3,UPI,1,18.3,Yes
+2953,34,Female,Premium,1309.63,21,3,Debit Card,1,29.3,No
+2954,61,Female,Standard,1974.66,21,8,Credit Card,5,27.6,Yes
+2955,45,Male,Premium,1351.92,21,7,Net Banking,4,6.3,Yes
+2956,46,Male,Basic,1748.46,60,1,UPI,1,6.6,Yes
+2957,38,Female,Premium,1902.41,44,7,Net Banking,3,30.5,Yes
+2958,64,Male,Basic,1873.75,32,0,Credit Card,4,29.1,Yes
+2959,33,Male,Standard,886.55,55,8,Net Banking,2,15.7,No
+2960,54,Female,Premium,341.59,5,8,Net Banking,4,4.0,Yes
+2961,37,Male,Basic,509.37,39,7,Debit Card,4,1.5,Yes
+2962,23,Male,Standard,306.6,9,10,Debit Card,1,12.2,Yes
+2963,36,Male,Basic,389.71,53,4,Credit Card,5,1.4,No
+2964,22,Male,Premium,532.37,18,4,Debit Card,5,10.0,No
+2965,20,Male,Premium,813.97,21,2,UPI,1,17.4,No
+2966,18,Female,Standard,1178.37,8,4,Credit Card,1,5.7,Yes
+2967,55,Female,Standard,1481.03,44,3,Debit Card,1,5.1,No
+2968,32,Male,Premium,579.67,52,0,Debit Card,5,36.0,No
+2969,51,Female,Basic,1410.54,34,8,Credit Card,1,23.8,No
+2970,52,Male,Standard,1467.67,10,9,UPI,2,37.4,Yes
+2971,66,Male,Standard,1205.52,51,3,Credit Card,2,14.5,No
+2972,42,Male,Basic,1826.51,41,2,Debit Card,3,27.4,Yes
+2973,41,Male,Basic,399.79,57,5,Debit Card,2,9.0,No
+2974,29,Male,Basic,518.82,24,0,Credit Card,4,25.1,No
+2975,35,Female,Basic,971.6,40,4,UPI,3,6.1,No
+2976,32,Female,Premium,428.08,24,6,UPI,2,1.1,No
+2977,61,Male,Standard,1219.33,56,1,Net Banking,4,37.3,No
+2978,33,Female,Standard,917.12,32,9,UPI,2,22.6,No
+2979,44,Male,Basic,712.27,56,8,Credit Card,4,37.2,No
+2980,25,Female,Basic,505.98,33,5,UPI,1,14.0,No
+2981,63,Male,Basic,803.61,38,1,UPI,4,13.8,No
+2982,42,Female,Premium,1294.33,44,7,Net Banking,1,16.6,No
+2983,34,Male,Standard,1236.41,57,7,UPI,4,28.5,No
+2984,46,Male,Premium,494.52,56,0,Net Banking,4,23.1,No
+2985,25,Female,Standard,424.86,51,0,Net Banking,2,37.1,No
+2986,32,Female,Standard,248.02,59,0,UPI,4,2.0,No
+2987,44,Male,Standard,222.37,49,3,Debit Card,2,28.6,No
+2988,63,Female,Premium,1783.66,34,3,Credit Card,4,13.9,Yes
+2989,67,Male,Premium,281.16,11,7,Credit Card,5,8.0,Yes
+2990,69,Female,Basic,1516.2,31,0,UPI,3,20.9,Yes
+2991,24,Female,Standard,1769.57,18,9,Credit Card,2,20.7,Yes
+2992,20,Male,Standard,376.5,23,2,Credit Card,2,6.3,No
+2993,46,Female,Standard,985.34,60,10,Net Banking,1,8.9,Yes
+2994,61,Female,Basic,1932.15,22,0,Debit Card,5,16.9,Yes
+2995,41,Male,Premium,1701.45,43,8,Credit Card,1,16.9,Yes
+2996,20,Female,Premium,1081.47,18,9,Debit Card,5,13.4,No
+2997,37,Male,Basic,1572.63,40,8,Credit Card,5,6.8,Yes
+2998,63,Male,Premium,1700.08,47,6,Debit Card,4,1.2,Yes
+2999,32,Male,Basic,826.45,41,7,Debit Card,1,38.8,No
+3000,42,Male,Basic,1805.88,47,0,Credit Card,3,37.8,Yes
+3001,47,Male,Basic,1046.85,39,4,Net Banking,5,19.9,No
+3002,31,Female,Basic,1150.05,20,1,Debit Card,5,39.8,No
+3003,24,Male,Premium,1999.47,13,0,Debit Card,2,27.3,Yes
+3004,34,Male,Basic,1717.95,45,2,Credit Card,4,3.7,Yes
+3005,61,Female,Basic,851.19,1,6,Debit Card,3,5.6,No
+3006,37,Female,Basic,218.62,52,0,Debit Card,5,36.7,No
+3007,53,Female,Basic,1327.11,4,10,Net Banking,2,25.6,Yes
+3008,26,Male,Basic,1467.04,24,1,Debit Card,1,33.9,No
+3009,55,Male,Standard,1371.44,36,1,Net Banking,5,36.0,No
+3010,65,Male,Basic,1942.15,36,3,Debit Card,2,18.5,Yes
+3011,39,Female,Premium,1753.35,45,2,Debit Card,1,2.9,Yes
+3012,19,Male,Premium,1007.9,2,2,Net Banking,4,8.3,No
+3013,41,Female,Basic,313.14,28,9,Net Banking,1,3.6,Yes
+3014,25,Male,Premium,1056.91,26,4,UPI,5,8.4,No
+3015,28,Female,Basic,1440.64,23,2,Debit Card,3,17.0,No
+3016,30,Male,Basic,1293.88,15,10,Net Banking,1,5.6,Yes
+3017,34,Male,Basic,1168.65,36,6,Debit Card,3,7.5,No
+3018,25,Male,Basic,1043.87,27,4,Debit Card,3,18.4,No
+3019,38,Female,Standard,728.77,6,3,Debit Card,1,14.3,Yes
+3020,35,Female,Premium,699.22,35,2,Credit Card,4,19.2,No
+3021,47,Male,Basic,1100.42,39,3,UPI,1,17.7,No
+3022,35,Male,Standard,489.09,38,1,Credit Card,2,26.1,No
+3023,63,Male,Basic,813.23,35,0,UPI,3,37.6,No
+3024,64,Female,Premium,783.16,36,2,Debit Card,5,5.2,No
+3025,48,Male,Basic,1256.84,10,10,Debit Card,3,4.9,Yes
+3026,55,Male,Basic,320.03,30,1,Net Banking,5,34.3,No
+3027,49,Male,Basic,1693.4,53,0,UPI,2,20.7,Yes
+3028,28,Male,Basic,1212.28,41,0,UPI,2,30.9,No
+3029,62,Female,Standard,1407.49,38,1,Credit Card,2,9.4,No
+3030,42,Female,Premium,1465.57,29,8,UPI,1,33.3,No
+3031,50,Male,Basic,724.67,52,4,Debit Card,3,37.0,No
+3032,55,Male,Standard,1046.67,59,8,Net Banking,5,25.8,No
+3033,58,Female,Standard,1921.24,43,7,Credit Card,2,5.1,Yes
+3034,25,Female,Premium,1580.07,39,10,Net Banking,2,35.9,Yes
+3035,28,Male,Basic,1945.2,50,5,UPI,5,31.9,Yes
+3036,39,Female,Standard,1543.26,4,0,UPI,3,30.3,Yes
+3037,68,Female,Premium,516.08,5,9,Credit Card,3,2.4,Yes
+3038,41,Male,Standard,316.16,4,4,UPI,5,32.2,No
+3039,58,Female,Basic,1239.79,36,0,Net Banking,4,6.4,No
+3040,34,Female,Basic,844.06,59,6,Debit Card,3,9.7,No
+3041,29,Male,Basic,695.82,45,9,Credit Card,5,23.5,No
+3042,63,Male,Standard,1652.98,16,10,UPI,5,11.3,Yes
+3043,49,Female,Standard,860.59,25,7,Net Banking,2,26.8,No
+3044,32,Male,Basic,770.6,14,7,Debit Card,5,24.7,No
+3045,33,Female,Standard,1729.98,11,6,UPI,1,5.2,Yes
+3046,39,Male,Standard,1723.32,29,1,Credit Card,2,26.6,Yes
+3047,45,Female,Standard,841.46,34,4,UPI,2,37.0,No
+3048,37,Male,Standard,1698.5,22,3,UPI,3,7.3,Yes
+3049,50,Female,Premium,1731.4,14,4,UPI,4,24.3,Yes
+3050,27,Female,Basic,963.07,56,9,Debit Card,3,14.3,No
+3051,57,Female,Premium,319.65,24,8,Debit Card,1,18.9,No
+3052,49,Male,Basic,202.85,59,3,UPI,2,12.2,No
+3053,67,Male,Basic,1141.93,39,7,UPI,2,14.8,No
+3054,50,Female,Basic,819.34,26,7,Credit Card,5,2.1,Yes
+3055,19,Female,Basic,1994.84,43,1,UPI,4,39.3,Yes
+3056,50,Male,Basic,1590.34,36,5,Net Banking,4,25.4,Yes
+3057,50,Male,Basic,1570.3,39,4,Net Banking,5,20.5,Yes
+3058,58,Male,Premium,1919.44,16,1,Credit Card,1,16.0,Yes
+3059,30,Male,Basic,1797.9,58,9,Debit Card,4,22.0,Yes
+3060,47,Male,Standard,772.74,38,3,UPI,2,15.8,No
+3061,50,Male,Basic,498.78,59,6,Credit Card,1,15.0,No
+3062,30,Female,Premium,1542.61,32,0,Debit Card,3,19.1,Yes
+3063,69,Male,Standard,880.89,6,8,Credit Card,3,11.8,No
+3064,43,Female,Basic,1051.71,34,9,Debit Card,1,8.0,Yes
+3065,39,Male,Premium,1334.72,56,0,UPI,2,22.7,No
+3066,56,Male,Standard,1834.17,8,4,Credit Card,3,33.9,Yes
+3067,19,Female,Premium,954.36,30,6,UPI,2,7.0,No
+3068,55,Female,Standard,1609.97,27,7,Credit Card,5,2.3,Yes
+3069,56,Male,Standard,683.01,7,1,Debit Card,4,10.6,No
+3070,43,Female,Premium,1456.35,27,3,Credit Card,1,39.2,No
+3071,63,Female,Standard,202.84,25,1,Net Banking,4,33.3,No
+3072,67,Female,Basic,1768.71,56,3,Net Banking,5,24.2,Yes
+3073,32,Female,Premium,254.68,46,5,Credit Card,3,37.2,No
+3074,51,Male,Basic,1482.96,41,5,Net Banking,2,18.4,No
+3075,59,Female,Standard,283.26,15,1,UPI,2,39.3,No
+3076,61,Male,Basic,679.24,25,10,Net Banking,5,12.6,No
+3077,66,Male,Standard,1094.96,22,3,Net Banking,1,10.4,No
+3078,57,Male,Premium,955.89,18,3,UPI,4,25.9,No
+3079,28,Male,Basic,545.31,12,0,UPI,3,15.7,No
+3080,20,Female,Basic,800.87,23,1,Debit Card,1,25.4,No
+3081,23,Female,Standard,1509.87,51,2,UPI,5,12.9,Yes
+3082,26,Male,Premium,1404.66,45,10,Credit Card,5,25.1,No
+3083,23,Male,Standard,329.27,39,4,Net Banking,2,11.8,No
+3084,26,Male,Basic,1545.17,25,10,Debit Card,3,3.0,Yes
+3085,56,Male,Premium,295.48,10,7,UPI,1,36.6,Yes
+3086,48,Female,Standard,1177.27,30,5,Net Banking,2,35.4,No
+3087,49,Male,Basic,668.11,10,2,Credit Card,3,38.9,No
+3088,58,Female,Basic,1257.84,34,5,Credit Card,4,28.9,No
+3089,67,Male,Standard,670.39,46,6,Debit Card,4,27.6,No
+3090,29,Male,Basic,1972.92,13,5,Credit Card,2,22.8,Yes
+3091,25,Male,Basic,757.51,54,9,Net Banking,1,5.9,Yes
+3092,25,Male,Premium,635.53,29,5,UPI,3,8.4,No
+3093,67,Female,Basic,701.24,38,0,Credit Card,4,12.3,No
+3094,45,Female,Standard,1813.65,41,2,UPI,4,35.7,Yes
+3095,37,Female,Basic,1345.19,45,6,Net Banking,1,7.7,No
+3096,64,Male,Premium,1515.23,9,3,Net Banking,2,37.0,Yes
+3097,24,Male,Standard,1852.42,13,3,UPI,5,21.4,Yes
+3098,28,Female,Basic,1841.37,37,6,Net Banking,3,28.9,Yes
+3099,37,Female,Standard,1530.1,14,8,Debit Card,4,5.3,Yes
+3100,33,Male,Basic,556.08,37,10,Credit Card,5,11.5,No
+3101,21,Male,Premium,1718.07,9,1,Debit Card,1,38.4,Yes
+3102,23,Female,Premium,566.8,8,8,Debit Card,2,11.4,Yes
+3103,39,Male,Standard,1537.22,39,2,Debit Card,3,12.6,Yes
+3104,43,Male,Standard,1434.09,40,5,UPI,1,8.7,No
+3105,20,Female,Basic,1566.0,54,3,UPI,2,6.0,Yes
+3106,58,Male,Standard,1158.83,3,0,Net Banking,1,10.1,Yes
+3107,59,Female,Basic,1349.71,55,8,UPI,4,26.1,No
+3108,31,Male,Basic,1915.98,56,10,Net Banking,4,18.8,Yes
+3109,28,Female,Standard,381.96,47,5,UPI,5,22.6,No
+3110,35,Male,Basic,755.93,40,7,Net Banking,1,5.8,Yes
+3111,29,Female,Standard,1300.44,33,1,Credit Card,4,32.3,No
+3112,40,Female,Basic,1935.3,32,6,Net Banking,2,31.6,Yes
+3113,29,Female,Standard,372.03,7,5,Credit Card,5,1.8,No
+3114,30,Female,Basic,240.59,19,1,Net Banking,3,16.0,No
+3115,42,Male,Basic,300.35,34,1,UPI,1,3.7,No
+3116,62,Male,Standard,294.33,14,3,UPI,4,31.9,No
+3117,68,Female,Premium,1834.07,50,3,Credit Card,2,29.8,Yes
+3118,36,Male,Premium,1498.26,47,2,Debit Card,1,36.2,No
+3119,63,Male,Basic,1418.79,46,7,Debit Card,2,10.2,No
+3120,53,Male,Basic,1140.63,56,6,Net Banking,5,18.8,No
+3121,62,Male,Premium,1607.51,57,1,UPI,4,8.2,Yes
+3122,25,Male,Standard,480.17,19,2,Debit Card,4,15.5,No
+3123,46,Female,Basic,905.49,51,9,UPI,5,21.4,No
+3124,49,Female,Premium,1082.01,54,8,UPI,2,3.1,Yes
+3125,68,Female,Premium,398.74,59,4,UPI,1,28.9,No
+3126,61,Female,Premium,955.12,26,1,Net Banking,2,22.2,No
+3127,35,Male,Premium,769.7,17,2,Credit Card,1,33.3,No
+3128,23,Male,Premium,264.05,54,7,Net Banking,5,11.6,No
+3129,35,Female,Basic,446.12,28,3,Debit Card,3,36.2,No
+3130,36,Male,Basic,1575.27,19,1,Credit Card,1,39.9,Yes
+3131,39,Male,Standard,232.47,27,1,Debit Card,4,36.9,No
+3132,54,Female,Standard,1881.66,48,5,Credit Card,4,31.3,Yes
+3133,49,Male,Standard,355.56,52,7,Credit Card,4,32.7,No
+3134,58,Female,Basic,1638.63,57,6,Net Banking,2,23.4,Yes
+3135,20,Female,Standard,1817.51,19,3,UPI,2,8.4,Yes
+3136,45,Male,Standard,1894.04,33,1,UPI,2,27.4,Yes
+3137,27,Male,Basic,1761.46,51,8,Credit Card,4,28.8,Yes
+3138,68,Female,Basic,717.59,7,3,Net Banking,1,39.4,Yes
+3139,52,Female,Standard,799.56,29,8,Debit Card,4,22.1,No
+3140,46,Male,Standard,967.78,55,4,Debit Card,1,11.6,No
+3141,32,Female,Basic,450.73,43,10,UPI,2,27.7,No
+3142,50,Female,Standard,240.09,5,10,UPI,3,39.2,No
+3143,24,Female,Standard,1764.42,30,6,Debit Card,2,7.9,Yes
+3144,29,Male,Standard,1197.43,49,4,Debit Card,5,13.7,No
+3145,66,Female,Basic,1295.7,43,1,Net Banking,1,22.1,No
+3146,47,Male,Standard,1868.58,56,5,Debit Card,3,7.6,Yes
+3147,38,Female,Basic,1397.22,58,6,Net Banking,2,1.9,No
+3148,48,Male,Premium,1443.54,8,10,UPI,3,14.1,No
+3149,41,Female,Basic,1616.54,42,5,Debit Card,4,34.7,Yes
+3150,37,Male,Standard,409.43,12,2,UPI,1,2.7,No
+3151,54,Male,Basic,848.29,42,9,Credit Card,5,17.7,No
+3152,21,Male,Standard,1942.77,13,7,Credit Card,4,30.7,Yes
+3153,45,Female,Standard,1861.27,26,2,Credit Card,3,38.2,Yes
+3154,61,Female,Basic,1791.34,18,4,Debit Card,2,39.4,Yes
+3155,37,Female,Standard,1013.76,42,8,UPI,1,17.5,No
+3156,41,Male,Basic,1742.95,51,10,Debit Card,5,38.1,Yes
+3157,67,Female,Basic,287.11,52,4,UPI,2,2.4,No
+3158,66,Male,Standard,467.33,49,6,Net Banking,5,30.1,No
+3159,68,Female,Basic,945.14,20,10,Debit Card,1,26.1,No
+3160,49,Male,Premium,1070.11,16,6,Credit Card,3,10.7,No
+3161,58,Male,Standard,674.31,37,4,Net Banking,5,20.8,No
+3162,53,Male,Standard,841.66,3,1,UPI,1,6.1,Yes
+3163,51,Female,Basic,493.0,27,4,Debit Card,5,35.0,No
+3164,53,Female,Standard,1080.44,15,6,UPI,2,15.0,No
+3165,19,Female,Premium,1628.92,58,6,UPI,5,25.4,Yes
+3166,32,Male,Basic,1390.45,34,3,Debit Card,2,7.2,No
+3167,51,Male,Premium,394.03,45,0,Debit Card,2,9.0,No
+3168,53,Female,Basic,1077.65,22,5,UPI,1,39.7,No
+3169,23,Female,Premium,1455.76,40,2,UPI,4,30.4,No
+3170,56,Female,Basic,1153.81,23,10,Net Banking,5,38.5,No
+3171,59,Male,Premium,905.02,59,4,Credit Card,3,12.5,No
+3172,68,Male,Standard,1319.45,49,3,UPI,2,7.4,No
+3173,68,Male,Basic,1943.55,4,1,Credit Card,4,20.6,Yes
+3174,29,Male,Basic,370.83,51,6,Net Banking,2,20.3,No
+3175,20,Male,Standard,902.03,54,4,Credit Card,4,7.8,No
+3176,62,Female,Premium,931.89,57,6,Credit Card,4,29.6,No
+3177,35,Male,Basic,1238.54,41,8,Net Banking,3,15.1,No
+3178,57,Male,Basic,473.91,23,3,UPI,4,8.3,No
+3179,38,Male,Standard,517.96,47,4,Credit Card,3,13.9,No
+3180,32,Male,Standard,713.65,60,8,UPI,1,23.0,No
+3181,50,Male,Standard,1920.57,9,9,UPI,2,29.3,Yes
+3182,52,Female,Standard,1521.4,24,10,Debit Card,3,19.8,Yes
+3183,43,Male,Basic,1391.05,21,3,UPI,2,21.5,No
+3184,25,Male,Premium,1670.52,41,4,UPI,5,6.4,Yes
+3185,53,Male,Standard,429.64,46,4,Credit Card,1,36.7,No
+3186,65,Female,Basic,1746.8,55,7,UPI,5,37.2,Yes
+3187,47,Female,Standard,1270.7,53,3,UPI,5,27.7,No
+3188,40,Female,Standard,803.59,16,3,Debit Card,4,1.7,No
+3189,59,Male,Basic,1668.54,56,6,Debit Card,4,21.9,Yes
+3190,61,Female,Standard,1644.62,55,10,Credit Card,5,25.5,Yes
+3191,31,Male,Basic,1722.28,25,4,Credit Card,4,39.8,Yes
+3192,31,Male,Standard,407.93,26,5,Debit Card,2,39.8,No
+3193,19,Female,Premium,1944.85,49,5,Debit Card,4,34.4,Yes
+3194,54,Male,Basic,1927.33,45,5,Net Banking,5,3.5,Yes
+3195,22,Male,Basic,843.45,9,9,UPI,4,38.2,No
+3196,55,Male,Premium,318.61,15,4,Credit Card,4,24.9,No
+3197,62,Female,Premium,500.7,39,4,Credit Card,3,32.2,No
+3198,58,Male,Standard,1987.1,33,8,UPI,3,16.9,Yes
+3199,64,Male,Standard,1213.42,1,7,UPI,5,13.5,No
+3200,31,Female,Standard,841.92,5,3,Credit Card,2,19.1,Yes
+3201,56,Male,Premium,718.76,56,6,Debit Card,1,6.7,No
+3202,42,Male,Premium,662.59,9,7,Debit Card,1,14.9,Yes
+3203,37,Female,Basic,1395.47,44,8,UPI,5,34.4,No
+3204,19,Male,Standard,954.9,6,4,Credit Card,2,2.5,Yes
+3205,56,Male,Standard,1937.74,28,2,UPI,2,6.9,Yes
+3206,23,Male,Premium,1430.92,45,3,Debit Card,2,5.9,No
+3207,34,Male,Standard,1625.68,26,9,Net Banking,3,16.7,Yes
+3208,42,Male,Standard,726.93,28,5,Net Banking,5,39.9,No
+3209,45,Female,Premium,342.54,40,9,Debit Card,1,7.8,Yes
+3210,19,Female,Basic,1078.08,15,10,UPI,2,6.7,Yes
+3211,52,Female,Basic,766.25,6,4,Net Banking,5,36.7,No
+3212,54,Female,Standard,563.75,27,8,Debit Card,1,35.4,No
+3213,22,Male,Basic,1914.76,38,10,Credit Card,3,2.3,Yes
+3214,18,Male,Basic,999.18,4,10,UPI,4,30.3,No
+3215,57,Male,Basic,514.48,11,2,UPI,1,26.6,Yes
+3216,29,Male,Standard,557.57,21,1,Net Banking,1,30.9,No
+3217,53,Male,Premium,705.28,30,5,UPI,1,20.3,No
+3218,62,Female,Standard,1998.77,18,6,Net Banking,4,39.7,Yes
+3219,40,Female,Standard,682.42,35,4,Net Banking,2,2.7,No
+3220,64,Male,Basic,791.84,3,0,Debit Card,4,10.1,No
+3221,48,Male,Premium,1386.79,12,2,Net Banking,1,16.5,No
+3222,28,Male,Premium,729.13,27,2,Credit Card,3,18.5,No
+3223,27,Female,Standard,588.45,53,3,UPI,1,36.9,No
+3224,20,Male,Basic,485.55,30,9,Net Banking,3,22.8,No
+3225,31,Male,Basic,762.83,21,5,UPI,5,2.8,No
+3226,33,Male,Basic,390.65,38,4,Net Banking,3,16.9,No
+3227,27,Female,Standard,233.56,21,0,Debit Card,1,17.2,No
+3228,46,Male,Premium,1648.36,60,5,Credit Card,4,38.7,Yes
+3229,27,Female,Premium,448.21,38,8,UPI,1,24.4,No
+3230,29,Female,Standard,1596.76,40,10,Debit Card,1,25.8,Yes
+3231,47,Female,Premium,1635.58,15,0,UPI,5,28.8,Yes
+3232,58,Female,Premium,1168.26,18,7,Debit Card,2,31.0,No
+3233,18,Female,Basic,757.43,52,7,Credit Card,1,25.8,No
+3234,22,Female,Basic,461.06,29,2,Net Banking,5,10.3,No
+3235,37,Male,Premium,1526.25,48,8,Debit Card,4,35.1,Yes
+3236,25,Male,Basic,1282.5,38,10,UPI,5,29.6,No
+3237,60,Male,Premium,1379.82,60,10,UPI,5,29.9,No
+3238,29,Female,Premium,215.6,21,7,Debit Card,3,39.9,No
+3239,18,Male,Standard,1869.53,17,2,Credit Card,2,32.3,Yes
+3240,37,Female,Premium,319.32,41,9,Credit Card,2,33.3,No
+3241,45,Female,Standard,860.25,51,4,Net Banking,4,38.1,No
+3242,60,Female,Standard,924.88,18,2,Net Banking,5,6.9,No
+3243,54,Male,Basic,202.44,57,4,UPI,4,20.4,No
+3244,64,Female,Basic,1094.76,55,8,UPI,4,23.6,No
+3245,54,Female,Basic,1555.06,37,3,Net Banking,2,13.8,Yes
+3246,29,Male,Standard,1681.88,60,5,Net Banking,2,33.7,Yes
+3247,54,Male,Basic,1782.91,38,2,Net Banking,2,30.7,Yes
+3248,66,Female,Basic,1077.89,12,2,Debit Card,1,29.1,No
+3249,66,Female,Basic,1335.15,11,4,Net Banking,5,39.9,No
+3250,61,Male,Standard,343.14,48,7,Debit Card,4,11.1,No
+3251,45,Male,Premium,1078.47,52,7,Debit Card,5,29.7,No
+3252,64,Male,Premium,478.67,49,2,Net Banking,4,22.5,No
+3253,32,Female,Standard,865.36,20,7,Credit Card,4,13.2,No
+3254,23,Male,Premium,792.75,9,10,Credit Card,4,7.3,Yes
+3255,61,Male,Standard,962.37,1,7,UPI,4,35.9,No
+3256,37,Male,Standard,1228.95,58,2,Net Banking,3,24.2,No
+3257,67,Female,Standard,1825.18,3,9,UPI,3,33.2,Yes
+3258,31,Male,Basic,910.07,21,9,Net Banking,1,22.3,No
+3259,19,Male,Premium,1966.04,23,1,UPI,2,9.6,Yes
+3260,26,Male,Basic,1566.25,9,9,Debit Card,4,14.2,Yes
+3261,54,Male,Standard,1120.67,54,1,Net Banking,5,15.9,No
+3262,37,Male,Standard,1359.25,19,8,Credit Card,3,38.9,No
+3263,43,Female,Basic,384.0,45,6,Net Banking,2,1.2,No
+3264,46,Female,Basic,1720.14,55,5,UPI,1,39.4,Yes
+3265,18,Female,Standard,1248.24,46,6,UPI,2,39.2,No
+3266,52,Male,Basic,1974.92,52,7,UPI,4,39.8,Yes
+3267,23,Female,Standard,1345.57,19,0,UPI,2,19.6,No
+3268,54,Female,Standard,1701.4,23,7,UPI,4,38.6,Yes
+3269,22,Female,Standard,1639.57,27,2,UPI,3,16.4,Yes
+3270,50,Male,Standard,821.83,27,2,Credit Card,3,2.0,No
+3271,66,Male,Standard,667.3,39,5,UPI,4,9.7,No
+3272,68,Female,Standard,974.89,36,3,Credit Card,5,37.9,No
+3273,31,Female,Standard,1041.03,12,3,Net Banking,3,1.5,No
+3274,29,Male,Premium,632.15,55,3,Debit Card,5,22.3,No
+3275,59,Male,Standard,1810.28,27,9,Credit Card,4,3.9,Yes
+3276,37,Female,Premium,1176.59,46,8,Net Banking,4,12.2,No
+3277,67,Male,Basic,1961.2,34,7,Debit Card,3,4.4,Yes
+3278,41,Female,Standard,1658.03,33,2,Credit Card,5,34.5,Yes
+3279,60,Male,Premium,1200.27,28,0,Credit Card,4,24.1,No
+3280,51,Female,Basic,1904.67,31,0,Net Banking,3,36.2,Yes
+3281,42,Female,Basic,1108.77,32,0,UPI,4,27.8,No
+3282,67,Male,Standard,1796.79,50,3,Credit Card,2,38.9,Yes
+3283,46,Female,Basic,844.66,20,5,Credit Card,2,20.9,No
+3284,56,Female,Basic,881.56,40,3,Net Banking,3,25.9,No
+3285,48,Female,Premium,952.64,35,10,UPI,4,23.5,No
+3286,64,Male,Standard,1183.93,31,10,Debit Card,3,19.9,No
+3287,60,Male,Basic,1196.28,58,2,UPI,1,34.0,No
+3288,67,Male,Premium,1093.52,31,7,UPI,3,26.1,No
+3289,40,Female,Premium,750.8,38,7,Net Banking,3,32.3,No
+3290,61,Male,Standard,1868.97,22,5,UPI,2,31.7,Yes
+3291,55,Female,Basic,1259.45,45,8,Net Banking,2,8.5,Yes
+3292,37,Female,Premium,933.93,41,9,Debit Card,4,26.4,No
+3293,40,Male,Standard,1372.12,9,0,Credit Card,3,8.8,No
+3294,62,Male,Standard,1582.34,52,7,Credit Card,3,23.7,Yes
+3295,69,Female,Premium,1929.31,9,5,Net Banking,4,27.4,Yes
+3296,33,Female,Standard,1099.19,15,0,Net Banking,5,39.9,No
+3297,67,Male,Basic,401.78,13,3,UPI,4,2.2,No
+3298,59,Male,Standard,993.38,22,4,UPI,2,4.6,No
+3299,25,Male,Basic,1062.15,16,6,Credit Card,2,4.0,No
+3300,67,Female,Premium,1814.59,32,7,Credit Card,3,16.5,Yes
+3301,38,Female,Standard,910.64,2,8,Credit Card,2,33.0,Yes
+3302,18,Female,Basic,1915.98,26,5,Net Banking,4,33.9,Yes
+3303,25,Female,Standard,1073.24,14,9,Debit Card,3,29.7,No
+3304,46,Female,Basic,1952.8,59,8,Debit Card,4,36.0,Yes
+3305,49,Male,Basic,214.76,38,3,Net Banking,4,13.6,No
+3306,55,Male,Standard,1817.87,34,7,UPI,3,4.4,Yes
+3307,22,Female,Basic,1876.02,8,2,Debit Card,5,3.3,Yes
+3308,64,Female,Premium,1929.84,36,3,UPI,2,34.2,Yes
+3309,39,Male,Basic,223.54,21,9,Credit Card,1,29.5,No
+3310,64,Male,Standard,509.06,56,3,Credit Card,1,28.2,No
+3311,51,Male,Premium,1376.78,46,5,UPI,1,14.2,No
+3312,18,Male,Standard,245.85,43,8,Credit Card,2,15.8,No
+3313,43,Female,Standard,314.5,56,5,Net Banking,5,38.4,No
+3314,60,Male,Premium,597.94,28,0,UPI,4,3.5,No
+3315,27,Female,Basic,1122.39,46,4,UPI,3,31.2,No
+3316,47,Male,Basic,1182.62,44,8,UPI,5,13.1,No
+3317,67,Male,Standard,261.67,48,4,Debit Card,1,2.5,No
+3318,35,Male,Basic,506.66,6,5,UPI,2,30.0,Yes
+3319,34,Female,Premium,1099.47,20,2,UPI,2,13.9,No
+3320,43,Female,Basic,1269.09,31,7,UPI,3,29.2,No
+3321,25,Male,Premium,467.12,33,9,Debit Card,4,28.6,No
+3322,64,Female,Premium,917.91,44,10,Credit Card,5,21.9,No
+3323,57,Female,Basic,1827.92,7,3,Debit Card,5,31.3,Yes
+3324,66,Male,Standard,1998.02,8,3,Net Banking,5,23.7,Yes
+3325,29,Male,Basic,1976.99,9,10,UPI,4,12.2,Yes
+3326,44,Female,Standard,1787.01,2,4,Net Banking,4,29.6,Yes
+3327,25,Female,Basic,910.39,17,9,Debit Card,4,24.0,No
+3328,42,Female,Premium,1435.83,52,8,Credit Card,3,1.5,Yes
+3329,63,Male,Premium,949.87,45,7,Credit Card,2,36.2,No
+3330,21,Male,Basic,1367.35,37,6,UPI,1,22.3,No
+3331,50,Female,Basic,756.98,42,4,Credit Card,4,34.9,No
+3332,18,Male,Premium,1291.16,44,8,Debit Card,2,35.4,No
+3333,36,Male,Basic,1142.77,17,8,Debit Card,4,18.4,No
+3334,48,Female,Premium,244.06,53,9,Credit Card,1,20.8,No
+3335,33,Female,Standard,1623.27,38,9,UPI,4,17.2,Yes
+3336,31,Male,Basic,221.42,35,1,UPI,2,18.5,No
+3337,65,Male,Premium,727.68,60,3,Debit Card,3,35.9,No
+3338,22,Female,Standard,210.66,47,7,Credit Card,1,31.7,No
+3339,58,Male,Premium,877.16,39,0,Debit Card,2,5.9,No
+3340,43,Male,Premium,313.69,30,4,Debit Card,5,24.8,No
+3341,45,Female,Basic,1844.32,6,7,Net Banking,5,39.8,Yes
+3342,19,Female,Basic,948.22,4,1,Debit Card,5,24.2,No
+3343,67,Male,Premium,1027.09,51,1,UPI,3,31.6,No
+3344,23,Male,Premium,829.73,37,7,Credit Card,4,31.0,No
+3345,26,Male,Basic,1329.51,35,9,Credit Card,4,14.7,No
+3346,50,Female,Premium,1611.93,58,8,Net Banking,4,15.5,Yes
+3347,58,Male,Standard,1366.66,57,6,Net Banking,3,29.2,No
+3348,42,Male,Basic,1546.77,9,7,UPI,5,20.5,Yes
+3349,65,Female,Premium,1830.75,6,4,Net Banking,4,23.3,Yes
+3350,30,Female,Basic,1754.38,13,0,Debit Card,3,28.8,Yes
+3351,26,Male,Premium,1413.31,59,3,Debit Card,3,31.3,No
+3352,30,Female,Basic,586.35,22,1,UPI,2,11.6,No
+3353,48,Female,Standard,1347.87,28,2,Credit Card,4,6.7,No
+3354,58,Male,Basic,1110.95,30,2,UPI,5,12.4,No
+3355,28,Female,Standard,1490.99,52,8,Net Banking,1,20.8,No
+3356,21,Female,Standard,1699.28,36,9,Credit Card,3,14.3,Yes
+3357,51,Male,Basic,1536.9,2,3,Credit Card,2,23.2,Yes
+3358,55,Female,Standard,1723.81,58,1,Credit Card,1,3.1,Yes
+3359,63,Male,Standard,314.96,36,2,Net Banking,3,20.9,No
+3360,21,Male,Basic,256.92,8,2,Debit Card,2,15.4,Yes
+3361,55,Female,Premium,665.3,45,6,Debit Card,4,21.9,No
+3362,36,Female,Basic,1821.2,42,7,Net Banking,2,17.5,Yes
+3363,23,Female,Standard,1682.59,50,10,Net Banking,3,12.1,Yes
+3364,51,Male,Standard,1428.91,9,5,UPI,4,36.3,No
+3365,35,Female,Standard,1461.37,1,3,UPI,5,8.2,No
+3366,30,Male,Basic,1508.01,13,5,Debit Card,2,27.6,Yes
+3367,58,Female,Standard,1896.68,50,10,Net Banking,1,37.1,Yes
+3368,40,Female,Standard,1697.94,15,0,UPI,4,22.0,Yes
+3369,36,Female,Standard,1322.1,32,9,Net Banking,4,35.2,No
+3370,62,Male,Premium,1398.29,34,7,Net Banking,5,5.9,Yes
+3371,28,Female,Standard,584.73,43,0,Debit Card,2,20.3,No
+3372,18,Female,Basic,1383.17,31,4,Debit Card,1,18.8,No
+3373,41,Male,Basic,964.42,14,1,Net Banking,5,1.3,No
+3374,24,Male,Basic,475.33,54,5,Credit Card,2,18.3,No
+3375,42,Female,Basic,1651.53,47,8,Credit Card,1,15.4,Yes
+3376,38,Female,Basic,1118.44,14,4,Net Banking,1,27.1,No
+3377,32,Female,Basic,1959.37,48,3,Debit Card,3,37.6,Yes
+3378,18,Male,Basic,707.02,55,1,Credit Card,1,4.3,No
+3379,29,Male,Basic,1065.21,29,2,Debit Card,2,13.8,No
+3380,24,Male,Basic,1006.39,47,5,Credit Card,5,18.3,No
+3381,32,Male,Basic,417.4,19,7,Net Banking,5,18.8,No
+3382,38,Female,Basic,967.01,27,7,UPI,3,31.2,No
+3383,36,Male,Standard,717.6,9,4,UPI,2,18.3,Yes
+3384,46,Male,Standard,488.58,37,4,Debit Card,1,2.1,No
+3385,42,Male,Basic,707.88,37,9,Debit Card,3,28.7,No
+3386,50,Female,Standard,619.85,43,2,Credit Card,4,35.5,No
+3387,66,Female,Basic,1521.33,28,6,Net Banking,2,21.0,Yes
+3388,49,Male,Basic,255.4,52,5,Credit Card,3,23.7,No
+3389,66,Male,Basic,1311.43,57,0,Net Banking,5,7.4,No
+3390,52,Female,Standard,1569.19,24,3,Net Banking,3,9.6,Yes
+3391,61,Female,Standard,1065.3,28,5,Debit Card,4,10.2,No
+3392,55,Female,Basic,1876.82,36,10,UPI,2,17.8,Yes
+3393,43,Female,Basic,1474.19,52,5,UPI,3,37.2,No
+3394,28,Female,Premium,1546.26,18,10,Debit Card,1,21.3,Yes
+3395,52,Female,Basic,554.48,25,2,UPI,2,8.5,No
+3396,25,Female,Basic,1599.13,35,5,Debit Card,3,11.4,Yes
+3397,63,Female,Premium,1697.77,4,9,Credit Card,3,16.0,Yes
+3398,31,Male,Premium,850.28,14,5,Net Banking,2,25.3,No
+3399,27,Male,Standard,584.05,39,8,UPI,5,18.2,No
+3400,19,Male,Standard,893.09,26,8,UPI,1,16.3,No
+3401,63,Male,Basic,1531.29,8,1,Credit Card,2,23.0,Yes
+3402,26,Male,Basic,951.75,24,3,Credit Card,1,10.4,No
+3403,20,Male,Standard,1525.97,16,8,UPI,1,4.1,Yes
+3404,38,Female,Basic,404.42,20,3,UPI,2,2.0,No
+3405,43,Female,Standard,1650.82,15,7,Debit Card,3,10.8,Yes
+3406,25,Male,Premium,655.77,7,9,Debit Card,5,4.6,Yes
+3407,65,Male,Premium,648.07,58,2,UPI,1,14.1,No
+3408,19,Female,Basic,1262.69,17,2,Debit Card,1,31.1,No
+3409,23,Female,Standard,326.21,22,8,Credit Card,3,28.9,No
+3410,45,Female,Standard,247.34,22,10,Net Banking,2,24.8,No
+3411,46,Male,Premium,669.85,54,9,Debit Card,5,34.2,No
+3412,43,Female,Basic,1168.52,12,7,Net Banking,1,12.0,No
+3413,42,Male,Basic,1833.71,18,0,Debit Card,1,35.5,Yes
+3414,29,Male,Basic,1723.58,56,9,UPI,2,16.6,Yes
+3415,22,Female,Basic,1082.8,46,1,Debit Card,3,16.6,No
+3416,51,Female,Basic,266.69,47,2,Net Banking,4,16.8,No
+3417,65,Male,Premium,1163.45,15,10,Net Banking,3,4.8,Yes
+3418,54,Female,Standard,1468.63,37,1,UPI,1,39.0,No
+3419,32,Female,Basic,810.5,16,2,Net Banking,1,6.4,No
+3420,61,Male,Standard,399.91,5,7,UPI,5,14.3,No
+3421,53,Female,Basic,701.42,2,10,UPI,3,13.5,No
+3422,32,Male,Premium,1588.86,52,10,Net Banking,4,3.9,Yes
+3423,60,Male,Premium,832.24,28,5,Credit Card,5,6.9,No
+3424,65,Female,Premium,1661.57,57,6,Net Banking,4,2.7,Yes
+3425,40,Male,Premium,775.14,41,9,Net Banking,5,12.4,No
+3426,23,Male,Basic,494.4,54,9,Debit Card,3,34.8,No
+3427,63,Female,Basic,984.53,27,5,Net Banking,1,14.2,No
+3428,67,Female,Standard,1014.09,31,0,Debit Card,4,5.8,No
+3429,61,Female,Premium,228.99,41,10,Debit Card,3,26.2,No
+3430,60,Male,Basic,410.68,36,2,Net Banking,4,39.9,No
+3431,62,Male,Basic,532.87,47,0,UPI,3,10.1,No
+3432,38,Female,Premium,404.46,43,9,Credit Card,5,11.9,No
+3433,40,Male,Basic,814.75,1,8,Net Banking,3,38.9,No
+3434,60,Female,Standard,1936.32,50,8,Net Banking,5,8.0,Yes
+3435,33,Female,Standard,1116.6,29,4,UPI,1,20.9,No
+3436,64,Male,Basic,1329.6,1,3,Debit Card,5,10.3,No
+3437,32,Female,Basic,841.5,8,8,UPI,2,37.4,Yes
+3438,42,Male,Premium,782.28,57,8,UPI,1,39.3,No
+3439,53,Male,Standard,241.66,16,2,Debit Card,3,32.8,No
+3440,28,Female,Premium,1100.6,58,4,Net Banking,3,13.3,No
+3441,68,Male,Basic,1070.5,28,2,UPI,2,16.7,No
+3442,32,Female,Basic,484.1,22,9,UPI,3,10.4,No
+3443,21,Male,Standard,1575.78,18,1,Net Banking,1,35.7,Yes
+3444,38,Male,Standard,1086.81,22,0,Net Banking,1,36.7,No
+3445,30,Male,Basic,810.19,41,9,Credit Card,5,17.3,No
+3446,39,Female,Premium,464.44,12,1,UPI,4,26.6,No
+3447,36,Male,Basic,1193.89,19,7,Credit Card,3,7.5,Yes
+3448,51,Female,Basic,1555.07,25,10,Debit Card,2,18.0,Yes
+3449,31,Male,Basic,707.6,50,7,Net Banking,1,25.6,No
+3450,21,Male,Basic,593.83,59,2,Net Banking,1,16.0,No
+3451,65,Female,Standard,1139.48,5,6,Credit Card,1,14.9,Yes
+3452,69,Female,Standard,479.62,59,6,UPI,4,1.0,No
+3453,63,Female,Standard,1399.9,34,1,Debit Card,4,32.4,No
+3454,44,Female,Premium,1289.62,39,8,UPI,3,35.7,No
+3455,46,Female,Basic,356.75,59,2,UPI,2,38.8,No
+3456,64,Male,Basic,265.74,10,1,Credit Card,4,29.1,No
+3457,45,Male,Basic,1316.52,47,2,UPI,5,22.4,No
+3458,52,Female,Basic,729.73,57,1,Credit Card,4,11.5,No
+3459,25,Male,Standard,355.6,7,7,Net Banking,1,40.0,Yes
+3460,33,Male,Standard,1566.97,60,4,Net Banking,2,24.0,Yes
+3461,59,Male,Premium,765.28,37,2,Net Banking,3,27.6,No
+3462,53,Female,Basic,1027.28,47,4,Debit Card,4,27.6,No
+3463,47,Male,Basic,626.26,52,10,Debit Card,1,34.0,No
+3464,35,Male,Standard,1329.17,60,10,UPI,5,1.4,Yes
+3465,19,Male,Basic,742.68,52,7,Credit Card,5,9.6,Yes
+3466,66,Female,Standard,1942.44,15,6,UPI,3,27.0,Yes
+3467,30,Male,Premium,1465.31,42,5,Net Banking,3,35.9,No
+3468,21,Male,Basic,446.1,24,0,UPI,4,27.7,No
+3469,43,Female,Premium,950.05,26,9,UPI,3,17.1,No
+3470,42,Female,Standard,893.76,26,0,UPI,1,15.1,No
+3471,47,Male,Basic,1161.64,46,0,Net Banking,1,29.8,No
+3472,28,Male,Standard,1715.48,26,9,Credit Card,1,29.9,Yes
+3473,24,Female,Basic,1250.16,58,7,UPI,4,24.7,No
+3474,48,Female,Basic,310.8,10,7,Net Banking,4,12.4,No
+3475,61,Female,Standard,1379.75,17,6,Debit Card,3,37.1,No
+3476,27,Female,Premium,214.88,53,5,Credit Card,4,22.5,No
+3477,56,Female,Basic,1603.93,14,3,Net Banking,1,31.8,Yes
+3478,30,Female,Basic,1399.94,2,0,UPI,2,9.4,Yes
+3479,48,Female,Premium,755.81,48,8,Net Banking,1,14.4,No
+3480,24,Male,Premium,726.4,13,0,Credit Card,2,35.1,No
+3481,66,Female,Standard,1636.89,27,3,UPI,3,3.0,Yes
+3482,59,Female,Basic,1610.01,9,2,Debit Card,5,21.0,Yes
+3483,59,Male,Premium,834.14,7,6,Debit Card,4,19.8,No
+3484,53,Female,Basic,738.11,48,4,Debit Card,4,30.3,No
+3485,37,Female,Standard,1207.68,10,4,Net Banking,1,12.0,Yes
+3486,21,Male,Basic,215.06,56,3,Credit Card,1,9.5,No
+3487,24,Female,Standard,348.8,54,0,Debit Card,2,37.1,No
+3488,18,Male,Basic,427.11,9,4,UPI,4,23.3,No
+3489,61,Male,Standard,533.74,22,3,UPI,3,5.1,No
+3490,62,Male,Basic,1121.63,23,9,UPI,1,8.5,Yes
+3491,59,Male,Basic,1986.04,7,7,Net Banking,4,40.0,Yes
+3492,64,Female,Standard,1374.7,48,1,Credit Card,5,8.6,No
+3493,30,Male,Premium,310.34,9,7,Credit Card,2,24.8,Yes
+3494,39,Male,Premium,1146.04,27,0,Debit Card,1,17.4,No
+3495,38,Female,Basic,1093.96,24,3,Credit Card,1,35.5,No
+3496,39,Male,Standard,459.5,29,2,UPI,3,30.5,No
+3497,45,Male,Standard,1856.49,17,4,UPI,1,24.3,Yes
+3498,26,Male,Basic,993.38,20,4,Net Banking,4,1.4,No
+3499,43,Male,Basic,1990.21,7,4,UPI,4,35.3,Yes
+3500,26,Female,Standard,956.13,43,3,Credit Card,4,18.3,No
+3501,32,Male,Premium,1294.32,40,7,UPI,5,37.3,No
+3502,27,Female,Standard,388.57,7,2,Debit Card,5,20.3,No
+3503,41,Female,Standard,1017.61,28,3,Net Banking,1,28.1,No
+3504,59,Male,Standard,629.78,19,0,Net Banking,5,3.7,No
+3505,25,Male,Basic,1704.02,20,6,Credit Card,5,30.1,Yes
+3506,41,Male,Premium,1611.06,44,0,UPI,3,14.2,Yes
+3507,33,Male,Standard,1683.52,39,1,UPI,5,14.7,Yes
+3508,66,Female,Basic,1502.5,40,10,Credit Card,2,5.6,Yes
+3509,43,Female,Premium,1698.83,7,6,Credit Card,2,6.7,Yes
+3510,44,Female,Basic,561.49,6,0,Debit Card,2,8.2,Yes
+3511,54,Male,Premium,1013.68,25,10,Credit Card,1,13.8,No
+3512,21,Female,Basic,1445.32,41,2,UPI,4,35.8,No
+3513,67,Male,Basic,1347.31,59,5,Debit Card,3,15.4,No
+3514,41,Male,Basic,1489.44,13,5,Net Banking,1,29.3,No
+3515,36,Male,Standard,603.67,39,5,UPI,4,4.2,No
+3516,53,Male,Basic,377.18,40,10,Net Banking,3,24.1,No
+3517,56,Male,Standard,1850.25,22,1,Net Banking,3,19.8,Yes
+3518,27,Female,Standard,1208.31,49,1,Net Banking,3,39.1,No
+3519,42,Female,Standard,476.89,17,5,UPI,2,34.0,No
+3520,35,Male,Basic,1628.19,48,9,Net Banking,2,18.7,Yes
+3521,36,Female,Standard,1846.87,22,4,UPI,2,31.2,Yes
+3522,53,Male,Basic,505.21,34,6,Net Banking,3,8.5,No
+3523,27,Male,Standard,1671.34,8,6,Credit Card,3,22.9,Yes
+3524,50,Male,Basic,1879.81,49,4,Credit Card,2,3.9,Yes
+3525,67,Female,Premium,1889.05,45,7,UPI,3,14.6,Yes
+3526,22,Male,Standard,1845.48,18,9,Net Banking,2,9.8,Yes
+3527,64,Male,Standard,1183.56,24,5,Net Banking,2,29.0,No
+3528,66,Female,Standard,841.18,60,4,Net Banking,2,20.1,No
+3529,52,Female,Basic,213.09,54,3,Credit Card,4,30.3,No
+3530,61,Female,Basic,309.64,60,6,Net Banking,3,21.1,No
+3531,51,Male,Premium,971.91,42,3,Net Banking,1,4.4,No
+3532,50,Male,Premium,918.79,2,4,UPI,2,29.7,Yes
+3533,38,Female,Basic,532.49,2,4,Net Banking,1,33.5,Yes
+3534,34,Male,Standard,911.86,27,0,Credit Card,4,36.2,No
+3535,39,Female,Standard,514.37,14,0,Net Banking,3,23.3,No
+3536,65,Female,Standard,1727.82,48,2,Credit Card,2,30.4,Yes
+3537,54,Male,Basic,736.75,39,10,Credit Card,2,30.3,No
+3538,32,Male,Basic,1277.42,53,2,Debit Card,2,7.1,No
+3539,52,Female,Basic,1105.12,53,1,Credit Card,1,7.4,No
+3540,45,Female,Premium,293.39,56,1,Debit Card,4,3.8,No
+3541,24,Female,Standard,1896.02,12,5,Debit Card,3,13.5,Yes
+3542,49,Female,Standard,1149.01,32,0,Net Banking,4,19.5,No
+3543,28,Male,Premium,785.1,28,5,Debit Card,2,39.9,No
+3544,27,Female,Standard,484.63,55,4,UPI,4,17.8,No
+3545,26,Female,Premium,809.35,28,5,Credit Card,1,29.3,No
+3546,31,Female,Standard,236.92,46,4,UPI,5,28.0,No
+3547,30,Male,Basic,854.4,25,6,Debit Card,5,9.0,No
+3548,42,Male,Premium,1156.67,4,0,Net Banking,3,3.3,No
+3549,19,Female,Standard,1769.36,26,2,Credit Card,3,22.3,Yes
+3550,52,Male,Basic,1437.27,36,5,UPI,4,28.3,No
+3551,24,Male,Basic,400.85,50,0,Net Banking,3,39.9,No
+3552,38,Male,Basic,465.94,3,10,Debit Card,1,15.0,Yes
+3553,35,Female,Standard,970.62,1,10,Net Banking,2,36.0,Yes
+3554,20,Female,Premium,552.27,17,6,UPI,2,15.9,No
+3555,59,Male,Premium,250.13,7,3,Net Banking,4,27.9,No
+3556,56,Female,Premium,1649.03,48,2,UPI,2,24.3,Yes
+3557,58,Female,Basic,235.14,5,9,Net Banking,4,3.1,Yes
+3558,66,Male,Basic,1695.24,19,8,Credit Card,3,4.1,Yes
+3559,28,Male,Basic,459.39,39,0,Net Banking,3,1.8,No
+3560,56,Female,Premium,1954.42,46,7,Credit Card,1,15.5,Yes
+3561,41,Male,Basic,1286.97,34,0,UPI,2,30.1,No
+3562,63,Female,Standard,1522.97,35,4,Credit Card,1,7.7,Yes
+3563,36,Female,Standard,398.87,49,9,Net Banking,5,24.6,No
+3564,21,Male,Standard,1751.79,16,7,Credit Card,1,12.3,Yes
+3565,43,Female,Basic,1710.55,40,5,UPI,4,32.1,Yes
+3566,55,Female,Premium,1375.39,50,6,Net Banking,4,32.1,No
+3567,59,Male,Premium,1104.09,47,10,Credit Card,1,31.2,No
+3568,49,Male,Basic,1498.68,39,7,Credit Card,3,21.5,No
+3569,56,Male,Standard,210.67,27,5,Debit Card,5,12.1,No
+3570,62,Female,Premium,1266.39,41,10,Credit Card,1,32.6,No
+3571,63,Male,Basic,1725.33,38,5,Debit Card,3,8.3,Yes
+3572,53,Male,Standard,842.42,50,10,UPI,1,12.3,No
+3573,57,Male,Basic,394.92,50,5,Debit Card,2,8.2,No
+3574,54,Male,Standard,957.58,25,4,UPI,4,27.3,No
+3575,50,Female,Basic,1508.79,26,7,Credit Card,2,27.8,Yes
+3576,53,Female,Standard,393.14,56,1,Credit Card,2,26.4,No
+3577,20,Male,Basic,570.89,14,6,Debit Card,5,17.2,No
+3578,26,Female,Standard,465.59,14,3,UPI,3,4.9,No
+3579,25,Male,Premium,1634.51,14,0,Credit Card,4,36.5,Yes
+3580,50,Male,Premium,313.21,25,4,Debit Card,2,20.8,No
+3581,23,Female,Premium,1435.86,36,2,Debit Card,4,16.9,No
+3582,58,Female,Standard,859.62,4,3,Debit Card,3,24.0,No
+3583,56,Male,Basic,1560.42,47,6,Credit Card,1,8.5,Yes
+3584,21,Male,Basic,1935.89,15,4,UPI,2,6.2,Yes
+3585,30,Female,Premium,406.18,32,3,Credit Card,3,16.8,No
+3586,66,Male,Basic,765.89,18,0,Net Banking,4,9.9,No
+3587,19,Female,Basic,1658.23,14,5,Net Banking,3,10.5,Yes
+3588,22,Male,Standard,679.09,58,10,Credit Card,1,35.8,No
+3589,61,Male,Basic,587.22,1,9,UPI,3,21.7,No
+3590,44,Female,Basic,1685.68,42,5,Debit Card,4,19.9,Yes
+3591,49,Female,Premium,1976.75,20,6,Net Banking,2,27.9,Yes
+3592,38,Female,Premium,1202.39,10,0,Net Banking,2,38.1,Yes
+3593,25,Female,Standard,700.49,10,3,Credit Card,5,5.4,No
+3594,55,Female,Premium,917.42,59,8,Net Banking,4,33.5,No
+3595,25,Female,Standard,506.23,24,9,Net Banking,5,23.8,No
+3596,67,Female,Standard,1571.4,34,5,Debit Card,5,6.7,Yes
+3597,20,Male,Basic,1592.25,28,1,Debit Card,1,12.6,Yes
+3598,61,Male,Basic,1775.22,27,3,UPI,4,19.8,Yes
+3599,20,Male,Standard,247.88,40,5,Net Banking,2,28.0,No
+3600,39,Female,Premium,1211.57,1,3,UPI,4,10.5,No
+3601,23,Female,Standard,585.66,33,9,UPI,1,21.9,No
+3602,19,Female,Basic,813.59,4,6,Debit Card,4,27.7,No
+3603,40,Male,Basic,1612.92,7,2,Debit Card,4,18.5,Yes
+3604,61,Female,Premium,545.66,9,5,Credit Card,5,34.7,No
+3605,19,Female,Basic,1349.02,16,3,Debit Card,4,34.9,No
+3606,55,Male,Standard,1378.22,5,2,UPI,5,19.4,No
+3607,34,Female,Basic,1917.37,34,2,Net Banking,5,38.9,Yes
+3608,52,Male,Basic,1595.29,60,1,UPI,3,3.9,Yes
+3609,51,Male,Standard,1646.54,23,10,UPI,1,1.1,Yes
+3610,40,Female,Standard,1156.88,43,2,UPI,5,15.8,No
+3611,47,Female,Basic,536.21,50,9,Debit Card,4,24.4,No
+3612,69,Female,Basic,966.01,25,0,UPI,5,25.5,No
+3613,25,Male,Premium,1189.08,57,2,Credit Card,5,19.6,No
+3614,39,Male,Basic,1421.15,51,8,Net Banking,5,5.9,Yes
+3615,61,Male,Standard,1293.88,13,3,Debit Card,2,7.6,No
+3616,53,Female,Premium,909.16,24,2,UPI,2,34.2,No
+3617,22,Female,Basic,677.56,11,7,Credit Card,2,34.8,Yes
+3618,30,Female,Premium,502.82,52,0,Net Banking,2,27.3,No
+3619,46,Female,Basic,1448.92,51,4,UPI,3,26.9,No
+3620,48,Male,Standard,1361.72,17,0,Net Banking,5,24.3,No
+3621,64,Male,Basic,1437.27,37,6,Debit Card,3,8.9,No
+3622,33,Male,Premium,870.55,13,4,Debit Card,4,17.7,No
+3623,59,Male,Basic,672.33,27,1,Credit Card,1,28.1,No
+3624,47,Female,Basic,1567.5,20,0,Debit Card,3,22.0,Yes
+3625,33,Female,Premium,1592.57,33,10,Credit Card,2,1.7,Yes
+3626,29,Female,Standard,1020.11,42,6,UPI,2,38.2,No
+3627,34,Male,Standard,1301.43,32,0,Net Banking,4,33.9,No
+3628,33,Male,Basic,872.34,8,2,Debit Card,5,11.2,No
+3629,29,Female,Standard,1463.5,56,10,Net Banking,1,25.0,No
+3630,25,Female,Basic,1704.3,29,5,Net Banking,3,37.0,Yes
+3631,37,Male,Basic,1438.82,40,5,UPI,5,4.7,No
+3632,20,Female,Standard,1122.65,19,6,UPI,5,20.6,No
+3633,33,Male,Basic,1025.58,6,10,Debit Card,3,18.8,No
+3634,47,Male,Premium,1356.18,44,10,UPI,3,17.0,No
+3635,62,Male,Premium,1423.66,60,0,Net Banking,3,33.6,No
+3636,40,Female,Standard,1205.71,39,6,Credit Card,3,15.8,No
+3637,45,Female,Premium,1324.9,48,1,Credit Card,2,3.5,No
+3638,68,Male,Standard,373.86,41,5,Credit Card,5,3.6,No
+3639,57,Female,Basic,1913.18,21,7,Debit Card,5,2.7,Yes
+3640,22,Male,Premium,1623.39,57,4,UPI,2,17.0,Yes
+3641,37,Male,Basic,873.07,22,9,UPI,5,29.0,No
+3642,57,Male,Basic,1213.06,42,2,UPI,3,8.9,No
+3643,61,Male,Premium,285.18,10,10,UPI,1,26.2,Yes
+3644,18,Female,Standard,274.21,10,7,Net Banking,5,27.8,No
+3645,47,Male,Premium,651.44,52,7,Credit Card,1,11.0,No
+3646,38,Male,Basic,1441.46,29,3,Net Banking,1,24.4,No
+3647,37,Female,Standard,1733.87,16,7,Debit Card,2,27.7,Yes
+3648,23,Male,Basic,1206.53,1,4,Credit Card,4,19.2,No
+3649,39,Male,Standard,1157.84,17,10,Credit Card,5,14.1,No
+3650,35,Female,Premium,924.16,30,4,Net Banking,2,25.1,No
+3651,25,Female,Standard,490.88,26,2,Debit Card,2,39.1,No
+3652,56,Female,Basic,413.04,53,6,Debit Card,1,17.6,No
+3653,49,Male,Basic,1569.22,46,10,Credit Card,5,16.3,Yes
+3654,50,Female,Basic,1869.51,19,10,UPI,2,19.1,Yes
+3655,33,Female,Standard,1024.91,53,8,Debit Card,3,4.0,Yes
+3656,29,Male,Premium,1387.0,21,8,Net Banking,2,22.6,No
+3657,55,Male,Basic,1846.02,17,0,Debit Card,3,13.8,Yes
+3658,69,Male,Standard,362.2,46,0,Credit Card,4,5.7,No
+3659,51,Male,Premium,1586.87,40,9,UPI,3,19.2,Yes
+3660,31,Male,Standard,1310.27,21,10,Debit Card,3,1.1,Yes
+3661,53,Female,Standard,1277.55,53,4,Credit Card,1,16.7,No
+3662,50,Female,Premium,726.57,41,0,Debit Card,2,5.1,No
+3663,40,Female,Basic,1431.01,40,3,UPI,4,1.9,No
+3664,67,Male,Basic,1630.64,45,0,Net Banking,2,33.2,Yes
+3665,62,Male,Basic,403.14,49,1,Credit Card,3,36.7,No
+3666,19,Male,Premium,1160.34,19,1,Credit Card,3,9.1,No
+3667,58,Female,Premium,382.28,60,3,UPI,2,22.0,No
+3668,38,Female,Premium,1770.63,7,7,Credit Card,4,11.8,Yes
+3669,19,Male,Basic,1113.75,17,1,UPI,4,20.2,No
+3670,44,Female,Standard,1654.34,1,8,Credit Card,1,18.0,Yes
+3671,26,Male,Basic,862.55,37,8,UPI,3,11.5,No
+3672,18,Female,Basic,425.14,57,1,Debit Card,3,28.3,No
+3673,28,Female,Standard,274.7,6,0,Debit Card,1,5.9,Yes
+3674,20,Female,Premium,706.72,26,9,Debit Card,2,3.1,Yes
+3675,69,Male,Premium,639.62,2,9,Credit Card,3,30.9,No
+3676,40,Female,Standard,1208.63,59,8,UPI,2,27.0,No
+3677,43,Female,Basic,239.13,32,1,UPI,4,20.4,No
+3678,21,Male,Basic,1137.03,57,7,Net Banking,5,19.2,No
+3679,35,Female,Basic,905.19,48,2,Debit Card,1,20.4,No
+3680,23,Male,Premium,1238.82,54,0,Net Banking,3,18.0,No
+3681,52,Male,Premium,1464.35,5,10,Debit Card,1,16.3,Yes
+3682,39,Male,Basic,1341.37,37,0,Net Banking,4,20.5,No
+3683,60,Male,Standard,1972.36,31,9,Debit Card,4,21.6,Yes
+3684,32,Male,Basic,448.88,12,1,UPI,4,28.0,No
+3685,39,Female,Basic,973.53,35,6,Debit Card,4,28.7,No
+3686,54,Male,Standard,964.7,30,5,Credit Card,5,15.7,No
+3687,69,Male,Basic,950.7,48,10,Debit Card,2,17.1,No
+3688,59,Male,Standard,1394.84,6,1,Debit Card,2,15.6,Yes
+3689,29,Male,Premium,1081.69,15,3,UPI,5,21.9,No
+3690,64,Female,Standard,1131.38,15,1,Credit Card,2,18.7,No
+3691,66,Male,Basic,978.24,16,0,UPI,4,35.7,No
+3692,59,Female,Basic,1985.06,20,2,Net Banking,2,28.2,Yes
+3693,55,Male,Standard,1869.61,13,3,Net Banking,1,36.0,Yes
+3694,35,Female,Basic,753.9,44,9,Credit Card,2,28.7,No
+3695,62,Male,Basic,400.87,42,4,Net Banking,1,38.9,No
+3696,52,Male,Standard,1711.58,46,4,Credit Card,3,25.8,Yes
+3697,47,Female,Standard,1994.91,31,6,Debit Card,1,38.6,Yes
+3698,41,Male,Premium,726.7,34,9,Net Banking,1,7.2,Yes
+3699,59,Female,Basic,844.01,29,7,Debit Card,4,3.0,Yes
+3700,47,Male,Premium,1894.94,3,8,UPI,4,23.6,Yes
+3701,31,Female,Basic,1480.03,9,6,Net Banking,4,39.4,No
+3702,23,Male,Basic,732.15,11,4,UPI,1,17.3,Yes
+3703,20,Male,Standard,1245.88,11,8,UPI,5,9.3,Yes
+3704,33,Female,Standard,1899.61,25,7,Credit Card,4,21.3,Yes
+3705,24,Male,Premium,1661.26,22,9,UPI,4,26.3,Yes
+3706,69,Male,Standard,1535.3,42,8,Credit Card,1,13.3,Yes
+3707,31,Male,Premium,1526.59,58,9,Credit Card,3,28.9,Yes
+3708,26,Male,Premium,520.44,46,7,Credit Card,3,39.0,No
+3709,32,Male,Standard,1684.43,9,5,Credit Card,2,36.0,Yes
+3710,38,Male,Standard,697.01,20,3,Credit Card,3,12.4,No
+3711,52,Female,Standard,1874.66,59,8,Debit Card,4,13.7,Yes
+3712,19,Female,Premium,856.35,21,8,Credit Card,5,15.5,No
+3713,44,Female,Premium,1743.79,10,9,Net Banking,2,16.4,Yes
+3714,19,Male,Basic,679.22,22,9,Credit Card,5,4.9,Yes
+3715,52,Female,Premium,1126.15,29,8,Debit Card,5,30.7,No
+3716,35,Male,Basic,392.39,9,9,Net Banking,4,15.2,No
+3717,31,Male,Standard,1388.21,5,2,Net Banking,1,35.3,Yes
+3718,37,Male,Basic,1704.94,40,10,Debit Card,1,37.2,Yes
+3719,35,Male,Standard,1493.21,11,2,Net Banking,1,2.0,Yes
+3720,27,Female,Premium,1141.87,1,10,Debit Card,3,39.6,No
+3721,42,Male,Basic,281.21,53,5,UPI,1,28.7,No
+3722,19,Female,Basic,1880.19,42,5,UPI,4,21.3,Yes
+3723,42,Male,Basic,1469.88,1,5,Credit Card,3,16.2,No
+3724,50,Female,Standard,1542.56,58,4,Credit Card,1,21.2,Yes
+3725,53,Female,Basic,1630.43,54,4,Credit Card,5,13.7,Yes
+3726,48,Female,Basic,1545.94,39,1,Credit Card,4,25.3,Yes
+3727,31,Female,Basic,994.01,60,6,Debit Card,4,4.6,No
+3728,18,Female,Standard,1520.52,46,3,UPI,2,25.2,Yes
+3729,63,Female,Basic,1325.05,5,2,Debit Card,4,11.7,No
+3730,33,Male,Standard,1737.23,49,7,Net Banking,5,1.7,Yes
+3731,63,Female,Basic,1644.43,22,3,Net Banking,4,22.6,Yes
+3732,69,Male,Standard,274.47,26,10,Net Banking,2,23.6,No
+3733,20,Female,Basic,882.0,53,3,Net Banking,4,17.6,No
+3734,52,Male,Standard,262.49,6,7,Net Banking,4,3.8,Yes
+3735,58,Female,Basic,383.73,32,0,UPI,2,35.8,No
+3736,23,Female,Standard,1282.54,48,8,Debit Card,4,24.8,No
+3737,42,Male,Premium,1772.88,11,6,Net Banking,3,5.5,Yes
+3738,30,Female,Premium,415.68,10,1,Credit Card,4,20.9,No
+3739,51,Female,Standard,1011.96,47,10,UPI,1,20.4,No
+3740,25,Female,Standard,1839.58,39,5,Credit Card,1,3.4,Yes
+3741,38,Male,Premium,1665.74,55,7,UPI,3,24.7,Yes
+3742,51,Female,Standard,1135.4,34,10,UPI,4,32.5,No
+3743,21,Male,Basic,1588.83,31,4,Credit Card,5,30.2,Yes
+3744,42,Female,Premium,1140.85,12,5,Credit Card,4,8.9,No
+3745,32,Female,Standard,484.57,51,9,Net Banking,1,34.6,No
+3746,21,Male,Basic,424.53,44,7,Credit Card,2,14.4,No
+3747,62,Female,Basic,539.06,16,5,Debit Card,3,37.9,No
+3748,29,Female,Basic,831.66,38,8,UPI,2,3.8,Yes
+3749,49,Male,Standard,1874.95,3,8,UPI,5,20.0,Yes
+3750,49,Female,Basic,1639.42,2,8,Net Banking,4,24.3,Yes
+3751,45,Male,Basic,979.04,52,5,UPI,5,10.7,No
+3752,30,Male,Basic,1087.54,5,8,Credit Card,2,31.1,Yes
+3753,48,Male,Standard,678.1,11,2,UPI,4,25.4,No
+3754,31,Female,Standard,1467.84,58,4,UPI,5,1.7,No
+3755,37,Male,Basic,1644.98,25,1,Credit Card,1,24.7,Yes
+3756,35,Male,Basic,630.03,35,7,Credit Card,1,20.2,No
+3757,46,Female,Basic,275.28,35,10,UPI,3,8.6,Yes
+3758,23,Male,Premium,1323.0,22,3,Debit Card,1,39.8,No
+3759,49,Female,Standard,1212.52,37,5,Credit Card,1,36.0,No
+3760,46,Female,Standard,923.84,22,5,Debit Card,2,12.4,No
+3761,60,Female,Basic,1359.01,55,4,Debit Card,1,22.1,No
+3762,19,Female,Standard,1191.1,11,0,Net Banking,1,13.3,Yes
+3763,40,Male,Standard,651.05,32,10,Debit Card,2,31.2,No
+3764,36,Male,Basic,915.91,35,6,Net Banking,1,37.3,No
+3765,48,Male,Basic,970.6,31,9,Debit Card,1,15.0,No
+3766,68,Male,Basic,1784.45,45,7,Net Banking,3,32.4,Yes
+3767,22,Male,Premium,1929.63,53,0,Credit Card,1,20.4,Yes
+3768,36,Female,Premium,1807.4,8,9,UPI,1,16.5,Yes
+3769,51,Male,Standard,1494.52,20,6,UPI,3,37.6,No
+3770,27,Male,Standard,1252.99,42,3,Net Banking,2,20.9,No
+3771,42,Male,Basic,1440.67,34,5,Credit Card,1,19.2,No
+3772,19,Female,Standard,1890.4,4,8,Net Banking,5,27.2,Yes
+3773,28,Female,Standard,650.0,18,4,Net Banking,2,11.2,No
+3774,67,Male,Basic,1163.22,51,7,Credit Card,2,13.7,No
+3775,48,Female,Premium,1441.29,4,4,Debit Card,1,37.3,Yes
+3776,32,Male,Basic,1422.64,20,1,Debit Card,3,27.5,No
+3777,26,Male,Basic,654.1,58,3,Credit Card,2,33.2,No
+3778,40,Female,Standard,1256.12,9,1,Net Banking,3,11.6,No
+3779,36,Female,Standard,1632.64,16,6,UPI,5,22.2,Yes
+3780,26,Male,Standard,1055.14,26,6,Net Banking,3,38.9,No
+3781,52,Male,Basic,1627.94,38,2,Debit Card,4,13.4,Yes
+3782,38,Female,Premium,847.79,25,6,Credit Card,3,7.3,No
+3783,26,Male,Standard,1889.77,4,0,Credit Card,2,20.9,Yes
+3784,45,Female,Standard,1161.07,41,0,Credit Card,3,16.1,No
+3785,63,Male,Premium,1272.71,59,8,Debit Card,3,7.2,Yes
+3786,68,Female,Standard,256.45,45,5,Net Banking,4,35.7,No
+3787,24,Male,Basic,506.48,41,4,Credit Card,4,39.6,No
+3788,33,Male,Premium,1339.28,38,5,UPI,1,23.2,No
+3789,33,Female,Basic,955.77,53,5,Credit Card,2,31.2,No
+3790,50,Male,Basic,1114.69,19,0,Net Banking,1,34.5,No
+3791,21,Male,Standard,313.35,14,4,Debit Card,4,28.3,No
+3792,21,Female,Premium,1701.44,21,8,UPI,3,2.7,Yes
+3793,56,Male,Basic,1612.11,15,3,UPI,4,7.1,Yes
+3794,57,Male,Standard,533.64,3,2,Credit Card,5,3.8,No
+3795,34,Male,Basic,1341.79,37,0,Net Banking,3,1.4,No
+3796,54,Female,Standard,1672.97,53,1,Credit Card,1,12.9,Yes
+3797,56,Female,Standard,1353.54,50,2,UPI,3,16.3,No
+3798,69,Female,Standard,758.72,46,3,Credit Card,5,10.4,No
+3799,46,Male,Basic,1381.0,16,6,Net Banking,4,3.5,No
+3800,69,Male,Standard,578.83,14,5,Debit Card,2,21.7,No
+3801,53,Male,Premium,772.86,9,10,UPI,2,11.7,Yes
+3802,55,Male,Standard,632.13,47,7,Net Banking,2,32.0,No
+3803,56,Female,Standard,1202.47,7,8,Credit Card,4,1.3,Yes
+3804,67,Male,Premium,394.81,14,5,UPI,2,33.9,No
+3805,54,Male,Basic,1879.96,6,6,Credit Card,5,38.2,Yes
+3806,69,Male,Standard,800.32,21,3,Credit Card,4,28.9,No
+3807,52,Female,Premium,594.15,15,1,Debit Card,2,29.6,No
+3808,24,Male,Basic,1093.79,52,8,Credit Card,1,37.4,No
+3809,44,Male,Standard,698.6,8,8,Credit Card,4,9.2,Yes
+3810,45,Male,Basic,1162.83,34,3,Net Banking,4,39.8,No
+3811,39,Male,Standard,827.32,40,2,Credit Card,3,31.2,No
+3812,31,Male,Standard,437.72,1,9,Debit Card,2,29.3,Yes
+3813,24,Female,Basic,678.61,32,10,Credit Card,1,15.1,No
+3814,54,Male,Standard,989.19,58,5,Credit Card,5,22.3,No
+3815,39,Male,Basic,254.53,49,2,Credit Card,4,26.5,No
+3816,22,Male,Basic,1587.16,51,0,UPI,5,25.2,Yes
+3817,19,Male,Basic,1319.28,5,3,Debit Card,5,28.5,No
+3818,44,Male,Premium,1282.45,30,0,UPI,5,4.2,No
+3819,38,Male,Basic,1182.89,22,1,Debit Card,3,14.9,No
+3820,55,Male,Premium,1262.56,20,2,Debit Card,5,17.9,No
+3821,32,Male,Standard,1882.37,16,7,Net Banking,2,11.2,Yes
+3822,38,Male,Basic,215.42,7,9,UPI,2,7.7,Yes
+3823,27,Male,Standard,286.04,7,3,Debit Card,1,6.4,Yes
+3824,40,Female,Standard,544.69,50,3,Debit Card,1,15.3,No
+3825,56,Female,Standard,501.14,50,9,Net Banking,5,20.2,No
+3826,22,Female,Basic,526.15,2,8,UPI,5,3.5,Yes
+3827,18,Female,Basic,1409.5,47,6,Credit Card,3,37.9,No
+3828,30,Male,Basic,1027.07,14,1,Net Banking,5,30.8,No
+3829,38,Female,Basic,1985.2,31,2,Debit Card,5,29.5,Yes
+3830,43,Female,Basic,608.39,50,3,UPI,5,7.7,No
+3831,67,Male,Basic,759.49,41,3,Debit Card,4,24.5,No
+3832,62,Female,Basic,1971.63,14,9,Net Banking,4,21.7,Yes
+3833,38,Female,Basic,1697.16,5,7,Net Banking,3,39.3,Yes
+3834,35,Male,Basic,1045.64,11,9,UPI,3,30.2,No
+3835,54,Male,Basic,1198.27,40,9,Net Banking,2,23.5,No
+3836,62,Male,Premium,1717.72,5,5,Net Banking,3,34.2,Yes
+3837,49,Female,Basic,1065.76,29,2,Credit Card,2,7.0,No
+3838,53,Female,Standard,570.84,11,10,Debit Card,5,1.6,Yes
+3839,34,Male,Basic,1691.2,5,8,Credit Card,3,27.9,Yes
+3840,52,Male,Premium,1167.99,49,9,Credit Card,3,4.8,Yes
+3841,66,Female,Basic,475.48,54,7,UPI,3,5.5,Yes
+3842,28,Male,Premium,1110.05,32,8,Net Banking,2,30.0,No
+3843,38,Female,Standard,943.77,36,4,Debit Card,2,11.6,No
+3844,69,Male,Basic,1778.32,15,2,Debit Card,1,25.5,Yes
+3845,43,Male,Premium,426.9,19,3,Debit Card,2,36.8,No
+3846,21,Female,Standard,1775.38,22,4,Net Banking,2,13.3,Yes
+3847,51,Male,Basic,1121.98,34,8,Debit Card,4,9.5,Yes
+3848,69,Male,Premium,927.86,56,8,Debit Card,3,5.2,Yes
+3849,65,Male,Premium,491.54,17,2,Net Banking,2,6.1,No
+3850,35,Female,Standard,1461.47,12,6,UPI,3,3.4,No
+3851,57,Male,Basic,1868.25,25,5,Debit Card,3,4.4,Yes
+3852,52,Male,Premium,875.68,56,3,Net Banking,4,17.8,No
+3853,58,Male,Standard,634.85,17,4,Credit Card,3,13.5,No
+3854,46,Male,Premium,1198.76,10,9,Net Banking,2,28.6,Yes
+3855,69,Male,Standard,1633.13,28,1,Credit Card,3,34.9,Yes
+3856,46,Male,Basic,206.78,57,10,Net Banking,1,31.6,No
+3857,55,Female,Premium,1336.48,18,6,Debit Card,1,21.7,No
+3858,59,Female,Basic,1273.73,51,3,UPI,4,5.0,No
+3859,38,Male,Basic,772.67,18,1,UPI,2,28.7,No
+3860,59,Female,Standard,1012.56,45,10,Debit Card,4,15.2,No
+3861,30,Female,Standard,644.53,32,5,Credit Card,1,4.3,No
+3862,66,Male,Basic,1621.79,14,10,Net Banking,2,33.9,Yes
+3863,58,Female,Premium,1342.16,56,1,Debit Card,3,14.2,No
+3864,34,Female,Basic,1158.88,16,9,Net Banking,2,9.5,Yes
+3865,26,Female,Standard,906.55,50,1,Debit Card,5,35.0,No
+3866,58,Female,Premium,724.49,58,6,Debit Card,2,36.2,No
+3867,18,Female,Basic,1680.93,18,0,Net Banking,3,14.2,Yes
+3868,19,Female,Basic,1012.53,16,6,UPI,5,14.8,No
+3869,65,Female,Basic,1102.61,17,9,UPI,4,23.6,No
+3870,46,Female,Premium,1137.49,7,4,Credit Card,2,29.6,Yes
+3871,50,Male,Basic,1007.06,12,0,Net Banking,4,3.5,No
+3872,27,Male,Basic,660.96,34,5,Credit Card,2,24.1,No
+3873,67,Female,Standard,416.61,10,6,Debit Card,1,38.2,Yes
+3874,57,Female,Standard,377.37,5,0,Credit Card,1,11.2,Yes
+3875,38,Male,Basic,1563.43,21,8,Debit Card,3,36.4,Yes
+3876,45,Female,Standard,602.35,3,6,Net Banking,1,38.1,Yes
+3877,28,Female,Basic,300.21,19,0,Net Banking,5,11.5,No
+3878,51,Male,Premium,1635.53,45,2,Net Banking,5,30.4,Yes
+3879,25,Male,Basic,477.31,44,4,Net Banking,2,10.3,No
+3880,39,Male,Basic,1325.26,35,3,Credit Card,4,29.8,No
+3881,25,Female,Standard,809.56,6,1,Debit Card,5,32.1,No
+3882,66,Female,Basic,427.66,14,0,UPI,2,10.6,No
+3883,32,Male,Standard,946.07,4,3,Net Banking,4,28.9,No
+3884,34,Male,Basic,226.66,45,6,Net Banking,1,32.7,No
+3885,40,Female,Basic,1713.88,51,10,Debit Card,2,15.0,Yes
+3886,41,Male,Standard,1124.3,18,3,UPI,4,7.5,No
+3887,62,Female,Standard,450.49,29,8,Net Banking,3,4.6,Yes
+3888,36,Female,Standard,626.56,35,7,UPI,3,23.4,No
+3889,22,Male,Basic,1006.36,52,7,Net Banking,5,39.1,No
+3890,49,Male,Basic,539.96,38,4,Credit Card,4,33.1,No
+3891,61,Female,Basic,683.48,16,0,Credit Card,3,18.0,No
+3892,18,Male,Basic,1161.89,20,8,UPI,5,21.9,No
+3893,40,Male,Standard,1698.7,24,1,Debit Card,2,11.9,Yes
+3894,54,Male,Premium,923.31,35,5,Debit Card,2,7.4,No
+3895,25,Male,Basic,1490.56,44,9,Credit Card,4,19.8,No
+3896,30,Female,Basic,1778.03,51,4,Debit Card,4,19.1,Yes
+3897,25,Female,Basic,589.34,19,9,Debit Card,4,21.4,No
+3898,40,Female,Basic,1652.95,56,7,Debit Card,4,38.2,Yes
+3899,60,Female,Basic,1563.32,4,10,UPI,3,24.6,Yes
+3900,18,Male,Premium,842.49,33,2,UPI,3,24.6,No
+3901,62,Male,Standard,1981.14,2,5,Debit Card,5,6.0,Yes
+3902,68,Female,Premium,672.63,13,5,Credit Card,3,39.9,No
+3903,41,Female,Premium,658.65,58,9,Debit Card,2,31.1,No
+3904,52,Male,Standard,1590.07,45,2,Net Banking,5,35.2,Yes
+3905,41,Female,Standard,982.38,30,6,Credit Card,3,17.2,No
+3906,34,Female,Basic,795.43,34,10,UPI,4,20.6,No
+3907,22,Male,Standard,521.59,30,3,Net Banking,3,21.4,No
+3908,37,Female,Premium,1577.6,51,4,Debit Card,1,8.6,Yes
+3909,38,Male,Basic,1615.38,54,8,Debit Card,5,27.9,Yes
+3910,57,Male,Premium,1219.82,24,5,Credit Card,3,36.2,No
+3911,48,Female,Basic,1923.16,48,9,Credit Card,3,7.4,Yes
+3912,63,Male,Premium,772.69,44,3,Debit Card,2,4.4,No
+3913,53,Female,Premium,595.31,33,7,Debit Card,4,29.8,No
+3914,28,Male,Standard,1419.44,41,8,Credit Card,4,11.7,No
+3915,69,Female,Standard,1565.14,49,9,Net Banking,2,25.3,Yes
+3916,32,Female,Standard,604.83,10,4,UPI,2,28.1,Yes
+3917,36,Female,Premium,337.9,18,1,Credit Card,1,13.6,No
+3918,24,Male,Premium,1658.93,19,5,Net Banking,5,32.8,Yes
+3919,68,Male,Premium,1957.7,7,10,Debit Card,4,22.4,Yes
+3920,45,Female,Standard,1360.41,57,7,UPI,2,34.9,No
+3921,68,Male,Standard,700.16,19,4,Net Banking,2,30.8,No
+3922,60,Female,Premium,1994.01,24,0,UPI,5,34.9,Yes
+3923,22,Female,Standard,1807.88,15,7,UPI,2,1.8,Yes
+3924,22,Male,Premium,1124.09,41,8,UPI,1,10.5,No
+3925,47,Female,Standard,1685.58,42,0,Net Banking,5,4.5,Yes
+3926,49,Male,Basic,1668.48,23,7,Net Banking,1,18.2,Yes
+3927,25,Female,Basic,1882.64,52,9,Debit Card,3,35.7,Yes
+3928,27,Male,Standard,1713.66,52,1,UPI,4,19.2,Yes
+3929,55,Female,Basic,1358.62,4,3,Credit Card,2,34.1,Yes
+3930,64,Female,Basic,1296.75,38,1,Credit Card,5,13.8,No
+3931,49,Male,Standard,1041.24,4,1,Credit Card,1,14.2,Yes
+3932,65,Female,Basic,1327.67,5,9,Net Banking,4,35.9,No
+3933,45,Female,Basic,1631.39,41,2,Debit Card,4,17.6,Yes
+3934,34,Male,Standard,1944.27,44,7,Net Banking,2,31.8,Yes
+3935,48,Female,Premium,1041.12,23,3,UPI,4,10.2,No
+3936,25,Male,Standard,1232.58,40,6,Credit Card,2,38.0,No
+3937,57,Female,Premium,1000.65,53,9,Net Banking,3,23.4,No
+3938,42,Male,Standard,1403.28,37,2,Credit Card,2,30.6,No
+3939,26,Female,Basic,1333.86,11,9,Net Banking,1,4.5,Yes
+3940,19,Female,Standard,232.1,55,10,Credit Card,4,20.2,No
+3941,32,Female,Standard,1174.09,11,2,UPI,4,36.1,No
+3942,67,Male,Basic,359.28,13,1,Credit Card,4,35.2,No
+3943,20,Male,Basic,247.49,14,5,UPI,2,2.8,No
+3944,66,Male,Standard,1624.15,60,5,UPI,5,12.8,Yes
+3945,53,Male,Basic,665.57,8,0,Net Banking,2,18.3,Yes
+3946,21,Female,Standard,813.18,25,6,Net Banking,1,7.7,No
+3947,31,Female,Basic,315.35,18,3,Net Banking,2,29.5,No
+3948,58,Male,Standard,523.1,51,10,UPI,4,8.2,Yes
+3949,58,Male,Standard,1578.09,44,2,Debit Card,3,14.5,Yes
+3950,42,Male,Basic,1088.36,44,7,Debit Card,1,26.9,No
+3951,67,Female,Basic,1785.2,18,1,UPI,3,19.8,Yes
+3952,27,Male,Standard,915.04,10,8,UPI,1,29.8,Yes
+3953,38,Male,Premium,683.66,7,7,Net Banking,1,38.5,Yes
+3954,53,Female,Premium,825.68,60,7,Net Banking,4,5.5,Yes
+3955,29,Female,Standard,1482.99,50,2,Net Banking,2,28.7,No
+3956,44,Male,Standard,1199.01,44,3,Debit Card,4,10.0,No
+3957,57,Female,Basic,1827.54,14,1,Debit Card,4,17.2,Yes
+3958,19,Male,Basic,1283.9,15,1,UPI,4,2.3,No
+3959,30,Female,Basic,1087.43,16,3,Debit Card,3,6.3,No
+3960,49,Male,Standard,1614.35,2,5,Net Banking,1,13.5,Yes
+3961,48,Male,Basic,1905.56,30,4,Net Banking,5,14.3,Yes
+3962,33,Male,Basic,840.52,30,0,Net Banking,2,36.1,No
+3963,49,Male,Standard,649.78,18,9,Net Banking,4,29.9,No
+3964,49,Female,Standard,1309.19,31,0,Net Banking,1,38.9,No
+3965,51,Female,Basic,1097.97,44,5,Credit Card,2,24.4,No
+3966,28,Female,Basic,1980.53,48,2,UPI,5,10.4,Yes
+3967,27,Female,Standard,1032.25,13,2,UPI,5,13.8,No
+3968,32,Male,Standard,333.8,20,6,Debit Card,4,13.5,No
+3969,34,Male,Standard,1959.26,49,0,Net Banking,5,13.7,Yes
+3970,57,Female,Basic,1718.46,50,0,Credit Card,5,27.2,Yes
+3971,35,Female,Standard,520.85,35,9,Net Banking,2,21.7,No
+3972,26,Female,Premium,1828.29,23,2,Net Banking,2,16.0,Yes
+3973,42,Female,Basic,813.2,42,7,Debit Card,4,6.8,Yes
+3974,57,Female,Premium,878.8,33,0,Credit Card,1,1.9,No
+3975,31,Male,Basic,1831.5,38,9,Credit Card,4,9.5,Yes
+3976,42,Male,Basic,1154.21,35,3,UPI,3,5.2,No
+3977,67,Male,Standard,447.97,51,8,Net Banking,5,31.6,No
+3978,39,Female,Basic,864.3,36,3,Credit Card,1,5.4,No
+3979,69,Female,Basic,1499.78,20,9,UPI,2,29.2,No
+3980,47,Female,Standard,513.53,55,7,Credit Card,3,16.0,No
+3981,37,Female,Premium,1262.42,3,6,Net Banking,3,3.9,No
+3982,38,Male,Premium,1451.49,8,2,UPI,5,32.7,No
+3983,61,Male,Standard,818.94,40,6,Credit Card,2,23.6,No
+3984,49,Female,Basic,1448.99,59,6,Debit Card,1,10.2,No
+3985,68,Male,Standard,1791.57,32,9,Credit Card,2,35.9,Yes
+3986,63,Male,Standard,1049.81,29,2,Net Banking,5,2.8,No
+3987,66,Female,Premium,889.24,7,1,Debit Card,3,8.9,No
+3988,38,Female,Premium,652.09,2,8,Credit Card,5,30.3,No
+3989,52,Female,Premium,1287.57,21,0,Credit Card,4,28.7,No
+3990,49,Female,Standard,1783.73,6,6,UPI,3,12.3,Yes
+3991,47,Female,Standard,784.39,28,3,Net Banking,5,3.4,No
+3992,56,Female,Basic,913.22,48,1,Credit Card,1,34.5,No
+3993,66,Male,Premium,931.93,42,1,Credit Card,1,13.2,No
+3994,29,Male,Basic,1209.46,36,7,Credit Card,1,8.6,Yes
+3995,58,Female,Basic,611.14,32,6,Net Banking,4,21.1,No
+3996,64,Male,Basic,1679.98,45,6,Debit Card,2,36.5,Yes
+3997,35,Female,Premium,732.08,42,4,Net Banking,1,2.7,No
+3998,38,Female,Standard,1469.65,53,9,UPI,4,30.9,No
+3999,30,Female,Standard,1123.79,46,7,UPI,1,23.3,No
+4000,38,Female,Premium,1254.62,9,1,Net Banking,4,17.6,No
